@@ -49,7 +49,11 @@ const state = {
 };
 let readyPromise = null;
 // One audio element for every recording (iOS unlocks an element, not a page).
-let player = null;
+// Two players take turns: while one says a sentence, the other already holds
+// the next sentence's recording, so the next one starts the moment the first
+// ends. With one player, an iPhone paused between the sentences of a line
+// ("היי! בחרו אי לשחק בו.") while it loaded the next file.
+const players = [];
 
 const speechLanguage = () => languageInfo().speech;
 
@@ -110,7 +114,7 @@ function installUnlock() {
       // Nothing to unlock on this browser.
     }
     try {
-      audio().play().catch(() => {});
+      [0, 1].forEach((slot) => audio(slot).play().catch(() => {}));
     } catch (e) {
       // No audio element support.
     }
@@ -121,9 +125,17 @@ function installUnlock() {
   document.addEventListener('pointerup', unlock, true);
 }
 
-function audio() {
-  if (!player) player = new Audio();
-  return player;
+function audio(slot = 0) {
+  if (!players[slot]) players[slot] = new Audio();
+  return players[slot];
+}
+
+// Puts a recording in a player, unless it is already there (loaded ahead).
+function load(element, src) {
+  if (element.clipSrc === src) return;
+  element.clipSrc = src;
+  element.src = src;
+  element.load();
 }
 
 // Sets everything up once; safe to call from many places.
@@ -156,9 +168,10 @@ function playQueue(sentences, index, token) {
   const sentence = sentences[index];
   const next = () => playQueue(sentences, index + 1, token);
   const url = clipUrl(sentence, getLanguage());
+  const following = index + 1 < sentences.length ? clipUrl(sentences[index + 1], getLanguage()) : null;
   // `ready`: the recording was already downloaded (preloaded) when needed.
   bridge.voice.push({ text: sentence, source: url ? 'recording' : 'device', ready: Boolean(url && downloaded.has(url)) });
-  if (url) playRecording(url, token, next, () => sayWithDevice(sentence, token, next));
+  if (url) playRecording(url, token, next, () => sayWithDevice(sentence, token, next), index % 2, following);
   else sayWithDevice(sentence, token, next);
 }
 
@@ -224,14 +237,22 @@ export function preloadClips(urls, { onProgress = () => {} } = {}) {
   return Promise.all(Array.from({ length: Math.min(PARALLEL_DOWNLOADS, total) }, worker)).then(() => total);
 }
 
-function playRecording(url, token, onDone, onFail) {
+// `following`: the next sentence's recording, loaded into the other player
+// while this one talks.
+function playRecording(url, token, onDone, onFail, slot = 0, following = null) {
   fetchClip(url).then((src) => {
     if (token !== state.token) return;
-    const element = audio();
+    const element = audio(slot);
     element.onended = () => token === state.token && onDone();
     element.onerror = () => token === state.token && onFail();
-    element.src = src;
+    load(element, src);
+    element.currentTime = 0;
     element.play().catch(() => token === state.token && onFail());
+    if (following) {
+      fetchClip(following).then((next) => {
+        if (token === state.token) load(audio(1 - slot), next);
+      });
+    }
   });
 }
 
@@ -304,11 +325,11 @@ function silence() {
   // the page for a moment, and a game calls speak() in the middle of its
   // frame (Letter Catcher, when the ball hits a letter).
   if (synth && (synth.speaking || synth.pending)) synth.cancel();
-  if (player) {
+  players.forEach((player) => {
     player.onended = null;
     player.onerror = null;
     player.pause();
-  }
+  });
 }
 
 export function stop() {
