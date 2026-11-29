@@ -270,6 +270,7 @@ def main():
     parser.add_argument('--workers', type=int, default=4, help='Gemini only: requests sent at once (default 4)')
     parser.add_argument('--batch', type=int, default=80, help='Gemini only: sentences in one request (default 80; 100 requests a day is the limit)')
     parser.add_argument('--model', help='Gemini only: a model, instead of line 1')
+    parser.add_argument('--check', action='store_true', help='Gemini only: transcribe each batch and keep only pieces that say their sentence')
     args = parser.parse_args()
 
     settings, sentences = read_sentences(args.file)
@@ -406,6 +407,14 @@ def main_gemini(args, settings, sentences, export):
                 saved.append((name, text, path, gemini_tts.hebrew_delivery(text)[1], said))
             else:
                 retry.append((name, text))
+        if args.check and saved:
+            heard = gemini_tts.transcribe(gemini.key, {name: path.read_bytes() for name, _, path, _, _ in saved})
+            for entry in list(saved):
+                name, text, path, _, said = entry
+                if not gemini_tts.same_words(said, heard.get(name, ''), hebrew_numbers):
+                    path.unlink()
+                    saved.remove(entry)
+                    retry.append((name, text))
         return saved, retry
 
     # Sentences of one kind share a request (they share its style note). A piece

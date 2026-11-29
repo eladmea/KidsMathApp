@@ -280,3 +280,44 @@ def split_batch(audio, rate, spoken, *, frame=0.01, min_gap=0.15, base=0.3):
 BATCH_STYLE = '. Read each line as its own separate sentence, with a long pause between lines.'
 # A piece is kept when its length is this close to what its letters predict.
 FIT = (0.55, 1.8)
+
+
+# ---- checking a batch by ear (--check) ----
+# A batch's cuts can land on the wrong sentence: the voice sometimes skips or
+# repeats a line, and every piece after that is shifted. With --check, each
+# batch's pieces are transcribed by a Gemini text model, and only pieces that
+# say their own sentence are kept.
+CHECK_MODEL = 'gemini-3.8-flash'
+CHECK_PROMPT = ('Transcribe each Hebrew audio clip exactly as spoken, word for word, without vowel marks. '
+                'Write every number as Hebrew words, never digits, and letter names as spoken. '
+                'If a clip has more than one sentence, write them all. Answer with JSON: {"<id>": "<transcript>"} for every clip.')
+
+
+def transcribe(key, clips):
+    """{id: what was heard} for {id: mp3 bytes}, in one request."""
+    parts = [{'text': CHECK_PROMPT}]
+    for name, data in clips.items():
+        parts += [{'text': f'Clip id {name}:'}, {'inline_data': {'mime_type': 'audio/mp3', 'data': base64.b64encode(data).decode()}}]
+    body = json.dumps({'contents': [{'parts': parts}], 'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0}}).encode()
+    url = f'https://generativelanguage.googleapis.com/v1beta/models/{CHECK_MODEL}:generateContent'
+    for attempt in range(6):
+        try:
+            request = urllib.request.Request(url, data=body, headers={'x-goog-api-key': key, 'Content-Type': 'application/json'})
+            reply = json.load(urllib.request.urlopen(request, timeout=300))
+            return json.loads(reply['candidates'][0]['content']['parts'][0]['text'])
+        except urllib.error.HTTPError as error:
+            if error.code == 429 and re.search(r'per ?day', error.read().decode('utf-8', 'replace'), re.IGNORECASE):
+                raise DailyLimit(f'{CHECK_MODEL} daily limit') from None
+        except (urllib.error.URLError, TimeoutError, ValueError, KeyError):
+            pass
+        time.sleep(10 * (attempt + 1))
+    return {}
+
+
+def same_words(said, heard, hebrew_numbers):
+    """Whether a transcript says the sentence (numbers, signs, vowels and punctuation aside)."""
+    import difflib
+
+    heard = hebrew_numbers(heard.replace('-', ' פחות ').replace('+', ' ועוד ').replace('=', ' שווה ').replace('×', ' כפול '))
+    plain = lambda t: re.sub(r'[\u0591-\u05C7]|<[^>]*>|[\W_]', '', t)
+    return difflib.SequenceMatcher(None, plain(said), plain(heard)).ratio() >= 0.85
