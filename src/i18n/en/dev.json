@@ -3,6 +3,7 @@
   "version": "Version {version}",
   "built": "Built {time}",
   "commit": "Commit {commit}",
+  "sound": "Sound effects: {state}",
   "openAll": "Open all levels",
   "unlimitedTime": "Unlimited time",
   "language": "Language",

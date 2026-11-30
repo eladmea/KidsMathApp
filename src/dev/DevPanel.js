@@ -6,6 +6,7 @@
 import { devFlags, setDevFlag } from './flags';
 import { getLanguage, languages, onLanguageChange, setLanguage, t } from '../i18n/index';
 import { session, updateProfile } from '../services/session';
+import { soundState } from '../services/soundWake';
 
 const VERSION = import.meta.env.VITE_APP_VERSION;
 const BUILT = import.meta.env.VITE_BUILD_TIME;
@@ -85,7 +86,7 @@ export function installDevPanel(game) {
     version.textContent = t('dev.version', { version: VERSION });
     const meta = document.createElement('div');
     meta.className = 'dev-meta';
-    meta.textContent = [t('dev.built', { time: formatTime(BUILT) }), COMMIT && t('dev.commit', { commit: COMMIT })].filter(Boolean).join(' · ');
+    meta.textContent = [t('dev.built', { time: formatTime(BUILT) }), COMMIT && t('dev.commit', { commit: COMMIT }), t('dev.sound', { state: soundState(game) })].filter(Boolean).join(' · ');
     const row = document.createElement('div');
     row.className = 'dev-row';
     row.append(t('dev.language'));

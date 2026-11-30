@@ -6,6 +6,7 @@ import { COLORS } from './ui/theme';
 import { installBridge } from './services/testBridge';
 import { loadSession } from './services/session';
 import { initSpeech } from './services/speech';
+import { installSoundWake } from './services/soundWake';
 import { languageInfo, onLanguageChange, t } from './i18n/index';
 import { SCENES } from './scenes/registry';
 import { installRtlText } from './ui/rtlText';
@@ -52,6 +53,7 @@ async function start() {
     scene: SCENES,
   });
   installBridge(game);
+  installSoundWake(game);
   // The DEV button (version, test switches). Off with VITE_DEV_TOOLS=off.
   if (DEV_TOOLS) installDevPanel(game);
   // The game is up: drop the loading / error message.
