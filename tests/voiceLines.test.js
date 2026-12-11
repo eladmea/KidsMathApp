@@ -28,6 +28,11 @@ describe('sentences to record', () => {
     expect(has('7')).toBe(true);
   });
 
+  it('has the game intros picked into a variable first (const intro = ...; say(t(intro)))', () => {
+    setLanguage('en');
+    ['blockFit.introTurn', 'blockFit.introDigit', 'blockFit.introLetter', 'letterCatcher.introLetter', 'letterCatcher.introWord'].forEach((key) => expect(has(t(key))).toBe(true));
+  });
+
   it('keeps spoken lines free of player names and template gaps', () => {
     setLanguage('en');
     lines.forEach((line) => expect(line.text).not.toMatch(/[{}]/));

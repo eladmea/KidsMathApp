@@ -440,6 +440,7 @@ cup-fa56340f | cup
 dish-4860455d | dish
 divide-within-100-d304db3c | Divide within 100.
 donut-567b2a4f | donut
+drag-each-block-to-where-it-fits-4efc407a | Drag each block to where it fits.
 dress-for-weather-4961c6bb | Dress for Weather.
 duh-eb3117ee | duh
 ee-381a575f | ee
@@ -447,6 +448,7 @@ eh-3b1a5c18 | eh
 fair-play-80f54f7f | Fair Play.
 feelings-faces-037fc646 | Feelings Faces.
 feelings-friends-d38c84c1 | Feelings Friends.
+fill-the-letter-with-blocks-2a7dd5e7 | Fill the letter with blocks!
 fill-the-number-a99cee34 | Fill the Number.
 find-the-pairs-beddbee4 | Find the pairs!
 find-the-shape-9c6edc18 | Find the Shape.
@@ -1012,6 +1014,7 @@ one-groups-of-six-make-six-401bfa88 | 1 groups of 6 make 6.
 one-groups-of-seven-make-seven-3fb7aa22 | 1 groups of 7 make 7.
 one-groups-of-eight-make-eight-e614d6a6 | 1 groups of 8 make 8.
 one-groups-of-nine-make-nine-878a6318 | 1 groups of 9 make 9.
+one-is-the-bigger-number-d32abcd7 | 1 is the bigger number.
 one-minus-one-is-zero-6cb5f1c9 | 1 minus 1 is 0!
 one-mushroom-b063167f | 1 mushroom!
 one-olive-slice-c49d8fd6 | 1 olive slice!
@@ -2322,6 +2325,8 @@ cat-and-bat-rhyme-they-end-with-the-same-df50df59 | cat and bat rhyme: they end 
 cat-and-hat-rhyme-they-end-with-the-same-5ff5969f | cat and hat rhyme: they end with the same sound.
 cat-and-rat-rhyme-they-end-with-the-same-83e3ef69 | cat and rat rhyme: they end with the same sound.
 cat-says-i-stayed-up-so-late-12184ff1 | Cat says: I stayed up so late.
+catch-the-letter-5157f56d | Catch the letter!
+catch-the-letters-of-the-word-in-order-aea73abb | Catch the letters of the word, in order!
 ch-ih-kuh-71930e43 | ch, ih, kuh…
 chair-and-bear-rhyme-they-end-with-the-s-918c7b57 | chair and bear rhyme: they end with the same sound.
 chair-and-pear-rhyme-they-end-with-the-s-c05c6aa1 | chair and pear rhyme: they end with the same sound.
@@ -2443,6 +2448,7 @@ feelings-garden-2e03bbc9 | Feelings Garden
 fff-aw-ks-68d7dcdf | fff, aw, ks…
 fff-ih-shh-bec5a6b7 | fff, ih, shh…
 fill-the-cart-3f722ffb | Fill the cart.
+fill-the-number-with-blocks-e0a6b972 | Fill the number with blocks!
 find-how-long-the-repeating-part-is-305a7ab7 | Find how long the repeating part is.
 find-how-much-it-grows-then-add-it-on-3c4a42d4 | Find how much it grows, then add it on.
 find-it-ad443c83 | Find it!
@@ -3304,6 +3310,8 @@ most-people-would-feel-sleepy-31abf5d2 | Most people would feel sleepy.
 most-people-would-feel-surprised-51dc99e1 | Most people would feel surprised.
 mouse-and-house-rhyme-they-end-with-the-7d2c9f95 | mouse and house rhyme: they end with the same sound.
 mouse-starts-with-mmm-7bec847a | mouse starts with mmm!
+move-with-the-arrows-then-throw-the-ball-6ac5efb4 | Move with the arrows, then throw the ball at it.
+move-with-the-arrows-then-throw-the-ball-56dbc7fa | Move with the arrows, then throw the ball.
 nature-bay-10657502 | Nature Bay
 newspaper-starts-with-nnn-6958de09 | newspaper starts with nnn!
 next-cool-down-0250a747 | Next: Cool-down.
@@ -4140,6 +4148,7 @@ take-the-kite-to-the-park-f77e3d02 | Take the kite to the park.
 take-the-medicine-9bf6fa33 | Take the medicine.
 take-the-second-number-away-from-the-fir-88e83e87 | Take the second number away from the first.
 take-turns-46c54806 | Take turns.
+tap-a-block-to-turn-it-then-drag-it-wher-4c2c7c2f | Tap a block to turn it, then drag it where it fits.
 tap-a-topping-you-like-51c85ce4 | Tap a topping you like.
 tap-its-home-5b30927f | Tap its home.
 tap-that-face-bb50d114 | Tap that face.

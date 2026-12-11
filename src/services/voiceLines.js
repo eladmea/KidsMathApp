@@ -108,8 +108,14 @@ function spokenKeys(language) {
   const keys = keysOf(language);
   const found = new Set(keys.filter((key) => /(^|\.)say[A-Z]?\w*$/.test(key) || /\.say\w*\./.test(key)));
   Object.values(SOURCES).forEach((source) => {
-    source.split('\n').forEach((line) => {
-      if (!/speak\(|\.say\(|\bsay:|resultLine|exampleSpeech/.test(line)) return;
+    const lines = source.split('\n');
+    // say(t(intro)): the keys are on the line that sets `intro`
+    // (const intro = turn ? 'blockFit.introTurn' : ...).
+    const named = lines.flatMap((line) =>
+      [...line.matchAll(/(?:speak|\.say)\(t\((\w+)[,)]/g)].flatMap(([, name]) => lines.filter((other) => new RegExp(`\\b(const|let)\\s+${name}\\s*=`).test(other)))
+    );
+    [...lines, ...named].forEach((line) => {
+      if (!named.includes(line) && !/speak\(|\.say\(|\bsay:|resultLine|exampleSpeech/.test(line)) return;
       // Any key on the line, also those picked by a condition: t(ok ? 'a.b' : 'a.c').
       for (const [, key] of line.matchAll(/'(\w+\.[\w.]+)'/g)) if (has(key)) found.add(key);
       for (const [, template] of line.matchAll(/`(\w+\.[\w.]*\$\{[^}]+\}[\w.]*)`/g)) {
