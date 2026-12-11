@@ -237,6 +237,14 @@ export const TIMED = new Set(['oven', 'stove', 'pot']);
 
 export const prepKind = (action) => PREP_KINDS[action.action];
 
+// What is in the bowl at prep step `index` (stir, whisk...): every
+// ingredient except those still waiting for a step of their own later on
+// (the omelette's eggs are whisked before the onion is cut and goes in).
+export function inBowl(recipe, index) {
+  const later = new Set(recipe.prep.slice(index + 1).map((action) => action.on));
+  return recipe.ingredients.map((ingredient) => ingredient.key).filter((key) => !later.has(key));
+}
+
 // Setting the timer: the dial goes up and down in steps of `timerStep`
 // minutes, so a younger child counts taps.
 export const timerStep = (minutes) => (minutes > 10 && minutes % 5 === 0 ? 5 : 1);

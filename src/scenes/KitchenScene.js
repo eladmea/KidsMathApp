@@ -11,6 +11,7 @@ import { COLORS, textStyle } from '../ui/theme';
 import { drawAppliance, drawCounter, drawCupboard, drawFridge, drawSink, food } from '../ui/KitchenArt';
 import { Jug, Scale } from '../ui/KitchenGauges';
 import Blender from '../ui/Blender';
+import { CUT_MS, crackEgg, cut, grating, mixing } from '../ui/KitchenPrep';
 import { session } from '../services/session';
 import { play } from '../services/audio';
 import { content } from '../content/index';
@@ -37,6 +38,7 @@ import {
   measured,
   pantryStock,
   pickCleanup,
+  inBowl,
   prepKind,
   shoppingList,
   stackCheck,
@@ -759,7 +761,9 @@ export default class KitchenScene extends BaseScene {
     const emoji = ingredient ? ingredient.emoji : { bowl: '🥣', tin: '🧁', burger: '🥣', sausage: '🥣' }[action.on] || '🥣';
     // A bowl (kitchen/bowl) or the muffin tin's emoji when it isn't an ingredient.
     const vessel = emoji === '🥣' ? 'kitchen/bowl' : null;
-    this.focus = own(ingredient ? food(this, STAGE_X, 400, ingredient, 170) : art(this, STAGE_X, 400, { key: vessel, emoji, size: 170 }));
+    // A bowl to stir is drawn big, so what is in it shows.
+    const stirred = Boolean(vessel) && prepKind(action) === 'rub';
+    this.focus = own(ingredient ? food(this, STAGE_X, 400, ingredient, 170) : art(this, STAGE_X, stirred ? 420 : 400, { key: vessel, emoji, size: stirred ? 270 : 170 }));
     this.tag('prep-target', this.focus);
     if (ingredient) this.markRow(ingredient.key, 'current');
     const lines = [this.words.say.kitchen.prep[action.action](action)];
@@ -773,16 +777,39 @@ export default class KitchenScene extends BaseScene {
       this.results = [];
       // Shaping makes what then cooks (patties, sausages): no buns yet.
       const made = { crack: '🍳', fill: '🧁' }[action.action] || emoji;
+      // Cracked eggs and chopped pieces have pictures of their own.
+      const madePicture = { crack: 'kitchen/food/eggCracked', cut: ingredient && `kitchen/food/${ingredient.key}Chopped` }[action.action];
       const perRow = Math.min(action.times, 6);
       for (let i = 0; i < action.times; i++) {
         const x = STAGE_X + ((i % perRow) - (perRow - 1) / 2) * 70;
         const y = 600 + Math.floor(i / perRow) * 64;
-        const piece = action.action === 'shape' ? this.cookedArt(x, y, 50) : action.action === 'peel' && ingredient ? this.peeledArt(x, y, ingredient, 56) : made === emoji && ingredient ? food(this, x, y, ingredient, 50) : glyph(this, x, y, made, 50);
+        const piece =
+          action.action === 'shape'
+            ? this.cookedArt(x, y, 50)
+            : action.action === 'peel' && ingredient
+              ? this.peeledArt(x, y, ingredient, 56)
+              : madePicture
+                ? art(this, x, y, { key: madePicture, emoji: made, size: 50 })
+                : made === emoji && ingredient
+                  ? food(this, x, y, ingredient, 50)
+                  : glyph(this, x, y, made, 50);
         this.results.push(own(piece.setAlpha(0.18)));
       }
       this.focus.setInteractive({ useHandCursor: true }).on('pointerup', () => this.prepTap(action));
     } else {
-      this.rubArea(STAGE_X - 200, 280, 400, 250, () => this.prepDone(), () => this.focus.setAngle(Math.sin(this.rubbed / 60) * 12), own);
+      const area = { left: STAGE_X - 200, top: 280, width: 400, height: 250 };
+      const progress = () => Math.min(1, this.rubbed / RUB_GOAL);
+      // Grating rubs the ingredient on a grater; a bowl shows its mix being
+      // stirred; anything else wobbles.
+      let onRub = () => this.focus.setAngle(Math.sin(this.rubbed / 60) * 12);
+      if (action.action === 'grate' && ingredient) {
+        const grater = grating(this, this.focus, ingredient, own);
+        onRub = (x, y) => grater.rub(x, y, progress());
+      } else if (stirred) {
+        const bowl = mixing(this, this.focus, inBowl(this.recipe, this.prepIndex), own, { tool: action.action === 'whisk' ? 'whisk' : 'spoon', area });
+        onRub = (x, y) => bowl.stir(x, y, progress());
+      }
+      this.rubArea(area.left, area.top, area.width, area.height, () => this.prepDone(), onRub, own);
     }
     this.say(lines);
     this.report(this.snapshot());
@@ -794,12 +821,22 @@ export default class KitchenScene extends BaseScene {
     this.progress += 1;
     if (['cut', 'crack', 'shape'].includes(action.action)) play(this, 'kitchen-chop', { volume: 0.7, detune: 40 * this.progress });
     else play(this, 'star', { volume: 0.4, detune: 80 * this.progress });
+    const more = this.progress < action.times;
+    const ingredient = getIngredient(this.recipe, action.on);
+    // Their pieces go with the step's other things when it ends.
+    const own = (object) => {
+      this.prepObjects.push(object);
+      return object;
+    };
     if (action.action === 'peel') this.peel(result);
+    else if (action.action === 'crack') crackEgg(this, this.focus, result, own, { more });
+    else if (action.action === 'cut' && ingredient) cut(this, this.focus, result, ingredient, own, { more });
     else {
       result.setAlpha(1);
       popIn(this, result);
     }
-    this.tweens.add({ targets: this.focus, scale: this.focus.scale * 0.9, yoyo: true, duration: 90 });
+    // A squeeze for each tap (a cracked or cut one comes apart instead).
+    if (!['crack', 'cut'].includes(action.action)) this.tweens.add({ targets: this.focus, scale: this.focus.scale * 0.9, yoyo: true, duration: 90 });
     this.hint.reset();
     this.report(this.snapshot());
     if (this.progress >= action.times) this.prepDone();
@@ -850,8 +887,8 @@ export default class KitchenScene extends BaseScene {
 
   prepDone() {
     play(this, 'correct');
-    // A peeled one is still on its way down to the row.
-    const settle = this.recipe.prep[this.prepIndex].action === 'peel' ? 1100 : 700;
+    // A peeled, cracked or cut one is still on its way down to the row.
+    const settle = { peel: 1100, crack: 1300, cut: CUT_MS }[this.recipe.prep[this.prepIndex].action] || 700;
     this.prepIndex += 1;
     this.report(this.snapshot());
     this.time.delayedCall(settle, () => this.nextPrep());

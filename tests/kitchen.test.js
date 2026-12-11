@@ -9,6 +9,7 @@ import {
   gatherCheck,
   gatherDone,
   hasVerifiedCard,
+  inBowl,
   jugStep,
   kitchenLevel,
   levelRecipe,
@@ -253,5 +254,16 @@ describe('recipes', () => {
     RECIPES.forEach((recipe) => expect(hasVerifiedCard(recipe)).toBe(Boolean(recipe.verified)));
     expect(hasVerifiedCard({ verified: { date: '2026-11-20', by: 'a grown-up', checkedUrl: 'https://x' } })).toBe(true);
     expect(hasVerifiedCard({ verified: null })).toBe(false);
+  });
+});
+
+describe('what is in the bowl when stirring', () => {
+  it('has everything but what still waits for a step of its own', () => {
+    const omelette = getRecipe('omelette');
+    const whisk = omelette.prep.findIndex((action) => action.action === 'whisk');
+    const stir = omelette.prep.findIndex((action) => action.action === 'stir');
+    expect(inBowl(omelette, whisk)).toContain('egg');
+    expect(inBowl(omelette, whisk)).not.toContain('onion');
+    expect(inBowl(omelette, stir)).toEqual(omelette.ingredients.map((ingredient) => ingredient.key));
   });
 });

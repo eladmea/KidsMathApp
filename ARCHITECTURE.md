@@ -139,6 +139,14 @@ node scripts/comfy-picture.mjs <image key> "<subject>" [--kind food|object|place
 | backdrop `StickerBook` (wash 0.55) | a cosy wooden treehouse room with warm golden light, wooden shelves with little toys along the edges, a plain soft yellow wall in the middle | 2 |
 | backdrop `FunBreak` (wash 0.5) | a bright party lawn with balloons and colourful bunting along the edges, soft pink and blue sky | 2 |
 | backdrop `Adventure` (wash 0.55) | a sunny calm sea with a sailing ship and a small island far away on the horizon, soft blue sky with a few clouds | 4 |
+| `kitchen/grater` (kind `object`) | metal box grater with rows of small sharp holes and a black handle on top, standing upright | 4 |
+| `kitchen/knife` (kind `object`) | small kitchen knife with a shiny silver blade and a wooden handle, lying flat sideways | 1 |
+| `kitchen/whisk` (kind `object`) | metal balloon whisk with a red handle | 4 |
+| `kitchen/eggShell` (kind `object`) | two empty halves of a broken light brown eggshell with jagged edges, side by side | 2 |
+| `kitchen/food/eggCracked` | raw egg cracked open, (round orange yolk in clear runny egg white:1.4), seen from above, lying flat | 1 |
+| `kitchen/food/onionChopped` | (small round pile of tiny diced white onion cubes:1.4), little pale square pieces ("chopped white onion pieces" drew whole onions and garlic in every try) | 7 |
+| `kitchen/food/carrotGrated` | (small heap of grated orange carrot shreds:1.4), thin orange strands | 3 |
+| `kitchen/food/zucchiniGrated` | (small heap of grated green zucchini shreds:1.4), thin pale green strands | 2 |
 | backdrop `Results` (wash 0.55) | a sunny beach celebration with balloons and confetti along the edges, soft blue sky | 2 |
 | `kitchen/food/turkey` | (raw minced meat:1.4) in a small white bowl, soft pale pink, fine crumbly texture | 2 |
 | `kitchen/food/oats` | small wooden bowl of dry rolled oat flakes | 1 |
