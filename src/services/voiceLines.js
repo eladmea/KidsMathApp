@@ -22,6 +22,7 @@ import { createDeck, getVariant } from '../logic/memoryGame';
 import { PREWRITING_PATHS } from '../logic/tracing';
 import { STEP_INFO } from '../logic/adventure';
 import { DIGIT_SHAPES } from '../logic/blockFit';
+import { LEVELS as TEN_LEVELS, allPairs } from '../logic/makeTen';
 import { allLines as letterCatcherLines } from '../logic/letterCatcher';
 import { allLines as letterHideLines } from '../logic/letterHide';
 import { CLEANUP_JOBS, LEVELS, TIMED, isMeasured, levelRecipe } from '../logic/kitchen';
@@ -69,6 +70,7 @@ const SHOWN = new Set([
   'letterCatcher.instructions',
   'letterHide.instructions',
   'blockFit.instructions',
+  'makeTen.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
@@ -94,6 +96,7 @@ function templateValues() {
     'results.sayMastered': titles.map((title) => ({ titles: title })),
     'island.firstPlay': [...new Set(prereqSets)].map((skills) => ({ skills })),
     'roboPath.introLoops': range(1, 5).map((limit) => ({ limit })),
+    'makeTen.sayMerge': Object.values(TEN_LEVELS).flatMap((level) => allPairs(level).map(({ a, b }) => ({ a, b, total: level.target }))),
   };
 }
 

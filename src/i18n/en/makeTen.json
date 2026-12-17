@@ -1,0 +1,7 @@
+{
+  "introTen": "Make 10! Tap a column to drop the number. Two numbers that touch and make 10 together pop!",
+  "introTwenty": "Make 20! Tap a column to drop the number. Two numbers that touch and make 20 together pop!",
+  "introHundred": "Make 100! Tap a column to drop the number. Two numbers that touch and make 100 together pop!",
+  "instructions": "Drop each number next to its partner.",
+  "sayMerge": "{a} and {b} make {total}!"
+}

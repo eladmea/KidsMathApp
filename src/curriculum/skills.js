@@ -39,6 +39,8 @@ export const SKILLS = [
   { id: 'math-sub-10', subject: 'math', band: 'explorers', emoji: '➖', generator: 'sub-10', prereqs: ['math-add-10'] },
   { id: 'math-pairs-10', subject: 'math', band: 'explorers', emoji: '🎴', screen: 'NumberPairs', pairsLevel: 'dots10', prereqs: ['math-next-number'] },
   { id: 'math-block-fit-10', subject: 'math', band: 'explorers', emoji: '🔢', screen: 'BlockFit', fitLevel: 'digits', prereqs: [] },
+  // Make 10: drop numbers into a jar; two that touch and make the target pop (`tenLevel`, logic/makeTen.js).
+  { id: 'math-make-10', subject: 'math', band: 'explorers', emoji: '🔟', screen: 'MakeTen', tenLevel: 'ten', prereqs: ['math-add-10'] },
   { id: 'math-block-tower-10', subject: 'math', band: 'explorers', emoji: '🗼', screen: 'BlockTower', towerLevel: 'big', prereqs: ['math-bigger-number'] },
 
   // ---- Number Island: Builders (7-8) ----
@@ -51,6 +53,8 @@ export const SKILLS = [
   { id: 'math-number-line-100', subject: 'math', band: 'builders', emoji: '🪂', generator: 'number-line-100', prereqs: ['math-number-line-10'] },
   // Balance Scale: make both pans weigh the same (`scaleLevel`, logic/balanceScale.js).
   { id: 'math-pairs-words', subject: 'math', band: 'builders', emoji: '🔠', screen: 'NumberPairs', pairsLevel: 'words', prereqs: [] },
+  { id: 'math-make-20', subject: 'math', band: 'builders', emoji: '🫙', screen: 'MakeTen', tenLevel: 'twenty', prereqs: ['math-add-20'] },
+  { id: 'math-make-100', subject: 'math', band: 'builders', emoji: '💯', screen: 'MakeTen', tenLevel: 'hundred', prereqs: ['math-add-100'] },
   { id: 'math-balance', subject: 'math', band: 'builders', emoji: '⚖️', screen: 'BalanceScale', scaleLevel: 'sum', prereqs: ['math-add-20'] },
 
   // ---- Number Island: Masters (9-10) ----
@@ -140,7 +144,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));

@@ -248,6 +248,9 @@ it-grew-into-a-sprout-efd6ea77 | It grew into a sprout!
 it-grew-into-a-young-plant-cb91bdc7 | It grew into a young plant!
 letter-hide-and-seek-3193b47a | Letter Hide and Seek.
 look-at-your-plant-5cf389b3 | Look at your plant.
+make-ten-0c67ac4c | Make 10.
+make-100-f42e7ec4 | Make 100.
+make-twenty-48777220 | Make 20.
 peel-two-bananas-f8b806b3 | Peel 2 bananas.
 so-apple-goes-there-fd458be1 | So apple goes there.
 so-banana-goes-there-ef722a04 | So banana goes there.
@@ -261,6 +264,7 @@ so-red-square-goes-there-2e69d9cd | So red square goes there.
 so-star-goes-there-3da27a97 | So star goes there.
 something-7e47596b | Something.
 take-nine-off-5a894cab | Take 9 off.
+tap-a-column-to-drop-the-number-ff2c92b1 | Tap a column to drop the number.
 tap-the-line-where-the-number-belongs-ce1cb552 | Tap the line where the number belongs.
 we-have-six-3fb1b985 | We have 6.
 what-does-it-need-081b6d63 | What does it need?
@@ -998,6 +1002,8 @@ take-turns-being-captain-fits-best-c92b6f5f | "Take turns being captain" fits be
 tell-a-grown-up-how-you-feel-would-help-37bc70a6 | "Tell a grown-up how you feel" would help.
 use-words-to-say-how-you-feel-would-help-65170e80 | "Use words to say how you feel" would help.
 zero-is-at-the-start-and-the-end-is-the-7ca52e88 | 0 is at the start and the end is the biggest.
+one-and-nineteen-make-twenty-18740901 | 1 and 19 make 20!
+one-and-nine-make-ten-2fe44613 | 1 and 9 make 10!
 one-and-a-half-teaspoons-d69587e6 | 1 and a half teaspoons.
 one-candle-b917beb0 | 1 candle!
 one-corn-3111952b | 1 corn!
@@ -1023,6 +1029,8 @@ one-teaspoon-6b87d472 | 1 teaspoon.
 one-two-four-seven-eleven-df0e518f | 1, 2, 4, 7, 11.
 one-two-four-eight-c10398d0 | 1, 2, 4, 8.
 one-four-nine-sixteen-4f8deb1b | 1, 4, 9, 16.
+ten-and-ten-make-twenty-06ab61dd | 10 and 10 make 20!
+ten-and-90-make-100-1c4bd54b | 10 and 90 make 100!
 ten-goes-here-the-line-runs-from-zero-to-35adae99 | 10 goes here: the line runs from 0 to 100.
 ten-groups-of-eleven-make-110-86449346 | 10 groups of 11 make 110.
 ten-groups-of-twelve-make-120-ca521e89 | 10 groups of 12 make 120.
@@ -1040,6 +1048,7 @@ ten-seventeen-24-31-fe133b4b | 10, 17, 24, 31.
 ten-nineteen-28-37-d5e110c0 | 10, 19, 28, 37.
 100-grams-f646088c | 100 grams.
 100-is-the-bigger-number-2a6ac656 | 100 is the bigger number.
+eleven-and-nine-make-twenty-484794f4 | 11 and 9 make 20!
 eleven-goes-here-the-line-runs-from-zero-6229ed55 | 11 goes here: the line runs from 0 to 100.
 eleven-groups-of-ten-make-110-cb468126 | 11 groups of 10 make 110.
 eleven-groups-of-eleven-make-121-4cbbd57e | 11 groups of 11 make 121.
@@ -1062,6 +1071,7 @@ eleven-seventeen-23-29-04a601bd | 11, 17, 23, 29.
 eleven-eighteen-25-32-aabf5527 | 11, 18, 25, 32.
 eleven-twenty-29-38-26a75705 | 11, 20, 29, 38.
 eleven-22-33-44-8afd1c76 | 11, 22, 33, 44.
+twelve-and-eight-make-twenty-8768ec89 | 12 and 8 make 20!
 twelve-goes-here-the-line-runs-from-zero-31deca79 | 12 goes here: the line runs from 0 to 100.
 twelve-groups-of-ten-make-120-7f926199 | 12 groups of 10 make 120.
 twelve-groups-of-eleven-make-132-5604989a | 12 groups of 11 make 132.
@@ -1085,6 +1095,7 @@ twelve-nineteen-26-33-888634ee | 12, 19, 26, 33.
 twelve-21-30-39-79547ec0 | 12, 21, 30, 39.
 twelve-23-34-45-edf98e45 | 12, 23, 34, 45.
 twelve-24-36-48-ef12fadd | 12, 24, 36, 48.
+thirteen-and-seven-make-twenty-71938831 | 13 and 7 make 20!
 thirteen-goes-here-the-line-runs-from-ze-7c4a1a83 | 13 goes here: the line runs from 0 to 100.
 thirteen-is-the-bigger-number-f467f994 | 13 is the bigger number.
 thirteen-minus-one-is-twelve-9f5c702b | 13 minus 1 is 12!
@@ -1100,6 +1111,7 @@ thirteen-twenty-27-34-200e9a6d | 13, 20, 27, 34.
 thirteen-22-31-40-dfe876c6 | 13, 22, 31, 40.
 thirteen-24-35-46-bb5ab21e | 13, 24, 35, 46.
 thirteen-25-37-49-c6e0169e | 13, 25, 37, 49.
+fourteen-and-six-make-twenty-5f741617 | 14 and 6 make 20!
 fourteen-goes-here-the-line-runs-from-ze-33e9df12 | 14 goes here: the line runs from 0 to 100.
 fourteen-is-the-bigger-number-3288974d | 14 is the bigger number.
 fourteen-minus-one-is-thirteen-a0c7409e | 14 minus 1 is 13!
@@ -1114,6 +1126,8 @@ fourteen-21-28-35-5066a18c | 14, 21, 28, 35.
 fourteen-23-32-41-025f4a1c | 14, 23, 32, 41.
 fourteen-25-36-47-bb349f58 | 14, 25, 36, 47.
 fourteen-26-38-50-c0cedbef | 14, 26, 38, 50.
+fifteen-and-five-make-twenty-772dbdaa | 15 and 5 make 20!
+fifteen-and-85-make-100-d98b6a13 | 15 and 85 make 100!
 fifteen-goes-here-the-line-runs-from-zer-454881c7 | 15 goes here: the line runs from 0 to 100.
 fifteen-is-the-bigger-number-3ad2d7a8 | 15 is the bigger number.
 fifteen-minus-one-is-fourteen-a940672a | 15 minus 1 is 14!
@@ -1129,6 +1143,7 @@ fifteen-24-33-42-b2ab26e8 | 15, 24, 33, 42.
 fifteen-26-37-48-b503fd48 | 15, 26, 37, 48.
 fifteen-27-39-51-a8db5b0f | 15, 27, 39, 51.
 150-grams-0f6eee85 | 150 grams.
+sixteen-and-four-make-twenty-65bd8c55 | 16 and 4 make 20!
 sixteen-goes-here-the-line-runs-from-zer-16b140c4 | 16 goes here: the line runs from 0 to 100.
 sixteen-is-the-bigger-number-69723bc3 | 16 is the bigger number.
 sixteen-minus-one-is-fifteen-693cc448 | 16 minus 1 is 15!
@@ -1142,6 +1157,7 @@ sixteen-23-30-37-49053475 | 16, 23, 30, 37.
 sixteen-25-34-43-7713af14 | 16, 25, 34, 43.
 sixteen-27-38-49-4fcefc90 | 16, 27, 38, 49.
 sixteen-28-40-52-891d4a74 | 16, 28, 40, 52.
+seventeen-and-three-make-twenty-3e799d50 | 17 and 3 make 20!
 seventeen-goes-here-the-line-runs-from-z-56babfb3 | 17 goes here: the line runs from 0 to 100.
 seventeen-is-the-bigger-number-00213144 | 17 is the bigger number.
 seventeen-minus-one-is-sixteen-dd07f1ae | 17 minus 1 is 16!
@@ -1154,6 +1170,7 @@ seventeen-plus-five-is-22-cd9a9d8a | 17 plus 5 is 22!
 seventeen-26-35-44-26846aea | 17, 26, 35, 44.
 seventeen-28-39-50-b700da35 | 17, 28, 39, 50.
 seventeen-29-41-53-e24c2136 | 17, 29, 41, 53.
+eighteen-and-two-make-twenty-2b73bfa4 | 18 and 2 make 20!
 eighteen-goes-here-the-line-runs-from-ze-8ad25e65 | 18 goes here: the line runs from 0 to 100.
 eighteen-is-the-bigger-number-cc7f95ea | 18 is the bigger number.
 eighteen-minus-one-is-seventeen-d5a7588d | 18 minus 1 is 17!
@@ -1166,6 +1183,7 @@ eighteen-plus-five-is-23-65fdb8d7 | 18 plus 5 is 23!
 eighteen-27-36-45-39efd773 | 18, 27, 36, 45.
 eighteen-29-40-51-5affd4a7 | 18, 29, 40, 51.
 eighteen-30-42-54-98bdd63c | 18, 30, 42, 54.
+nineteen-and-one-make-twenty-11a04c83 | 19 and 1 make 20!
 nineteen-goes-here-the-line-runs-from-ze-21da4362 | 19 goes here: the line runs from 0 to 100.
 nineteen-is-the-bigger-number-a14ad09d | 19 is the bigger number.
 nineteen-minus-one-is-eighteen-cc2f4d48 | 19 minus 1 is 18!
@@ -1177,6 +1195,8 @@ nineteen-plus-two-is-21-658211b4 | 19 plus 2 is 21!
 nineteen-plus-five-is-24-2668a27f | 19 plus 5 is 24!
 nineteen-30-41-52-f83a0516 | 19, 30, 41, 52.
 nineteen-31-43-55-afdc8432 | 19, 31, 43, 55.
+two-and-eighteen-make-twenty-08b6820a | 2 and 18 make 20!
+two-and-eight-make-ten-e4a1402c | 2 and 8 make 10!
 two-candles-274d9c4f | 2 candles!
 two-corn-777e9791 | 2 corn!
 two-dots-58031c0f | 2 dots
@@ -1192,6 +1212,7 @@ two-plus-one-is-three-977c24fd | 2 plus 1 is 3!
 two-three-five-eight-twelve-52170a51 | 2, 3, 5, 8, 12.
 two-four-eight-sixteen-046f939c | 2, 4, 8, 16.
 two-five-four-seven-six-231645b4 | 2, 5, 4, 7, 6.
+twenty-and-80-make-100-4cea5008 | 20 and 80 make 100!
 twenty-goes-here-the-line-runs-from-zero-7bf3f84d | 20 goes here: the line runs from 0 to 100.
 twenty-is-the-bigger-number-011c2d62 | 20 is the bigger number.
 twenty-minus-one-is-nineteen-82a6bd70 | 20 minus 1 is 19!
@@ -1245,6 +1266,7 @@ twenty-32-44-56-c7f48f2e | 20, 32, 44, 56.
 24-plus-ten-is-34-6dccbc79 | 24 plus 10 is 34!
 24-plus-two-is-26-5d074a77 | 24 plus 2 is 26!
 24-plus-five-is-29-5b7ff086 | 24 plus 5 is 29!
+25-and-75-make-100-381b9a28 | 25 and 75 make 100!
 25-goes-here-the-line-runs-from-zero-to-1a0cf2f5 | 25 goes here: the line runs from 0 to 100.
 25-is-the-bigger-number-4ba263ba | 25 is the bigger number.
 25-milliliters-8094f5a2 | 25 milliliters.
@@ -1296,6 +1318,8 @@ twenty-32-44-56-c7f48f2e | 20, 32, 44, 56.
 29-plus-two-is-31-893b8b4e | 29 plus 2 is 31!
 29-plus-five-is-34-7f0b37d3 | 29 plus 5 is 34!
 three-five-is-three-groups-of-five-7d18b071 | 3 × 5 is three groups of five.
+three-and-seventeen-make-twenty-b21bd5fc | 3 and 17 make 20!
+three-and-seven-make-ten-b8b0c100 | 3 and 7 make 10!
 three-apples-is-more-than-one-apple-69ef3010 | 3 apples is more than 1 apple.
 three-balloons-is-more-than-one-balloon-6885c780 | 3 balloons is more than 1 balloon.
 three-candles-19dd814d | 3 candles!
@@ -1329,6 +1353,7 @@ three-stars-is-more-than-one-star-714fc09a | 3 stars is more than 1 star.
 three-four-six-nine-thirteen-f7746042 | 3, 4, 6, 9, 13.
 three-six-twelve-24-d8d40aaa | 3, 6, 12, 24.
 three-six-five-eight-seven-7e3bf373 | 3, 6, 5, 8, 7.
+30-and-70-make-100-85f0a5fb | 30 and 70 make 100!
 30-goes-here-the-line-runs-from-zero-to-d13cbfc3 | 30 goes here: the line runs from 0 to 100.
 30-is-the-bigger-number-360c33d4 | 30 is the bigger number.
 30-minus-ten-is-twenty-89ba7b80 | 30 minus 10 is 20!
@@ -1369,6 +1394,7 @@ three-six-five-eight-seven-7e3bf373 | 3, 6, 5, 8, 7.
 34-plus-ten-is-44-25b6ebf1 | 34 plus 10 is 44!
 34-plus-two-is-36-9182d689 | 34 plus 2 is 36!
 34-plus-five-is-39-e85154e6 | 34 plus 5 is 39!
+35-and-65-make-100-95610aea | 35 and 65 make 100!
 35-goes-here-the-line-runs-from-zero-to-0284d8f6 | 35 goes here: the line runs from 0 to 100.
 35-is-the-bigger-number-a176e441 | 35 is the bigger number.
 35-minus-ten-is-25-49a097cf | 35 minus 10 is 25!
@@ -1409,6 +1435,8 @@ three-six-five-eight-seven-7e3bf373 | 3, 6, 5, 8, 7.
 39-plus-ten-is-49-42f36313 | 39 plus 10 is 49!
 39-plus-two-is-41-8b2bd9ee | 39 plus 2 is 41!
 39-plus-five-is-44-1f287449 | 39 plus 5 is 44!
+four-and-sixteen-make-twenty-42c65507 | 4 and 16 make 20!
+four-and-six-make-ten-400e8c2d | 4 and 6 make 10!
 four-apples-is-more-than-one-apple-4ffb980e | 4 apples is more than 1 apple.
 four-apples-is-more-than-two-apples-a653fe65 | 4 apples is more than 2 apples.
 four-balloons-is-more-than-one-balloon-efc3f9d6 | 4 balloons is more than 1 balloon.
@@ -1452,6 +1480,7 @@ four-five-seven-ten-fourteen-6b9d8987 | 4, 5, 7, 10, 14.
 four-seven-six-nine-eight-749528cb | 4, 7, 6, 9, 8.
 four-eight-twelve-sixteen-3400207f | 4, 8, 12, 16.
 four-nine-sixteen-25-d79f6dec | 4, 9, 16, 25.
+40-and-60-make-100-53ce43e7 | 40 and 60 make 100!
 40-goes-here-the-line-runs-from-zero-to-00f46a2a | 40 goes here: the line runs from 0 to 100.
 40-is-the-bigger-number-08627f95 | 40 is the bigger number.
 40-minus-ten-is-30-b690716d | 40 minus 10 is 30!
@@ -1492,6 +1521,7 @@ four-nine-sixteen-25-d79f6dec | 4, 9, 16, 25.
 44-plus-ten-is-54-d0eebdc1 | 44 plus 10 is 54!
 44-plus-two-is-46-2ca4a60b | 44 plus 2 is 46!
 44-plus-five-is-49-7279610e | 44 plus 5 is 49!
+45-and-55-make-100-621e32b4 | 45 and 55 make 100!
 45-goes-here-the-line-runs-from-zero-to-261ead0f | 45 goes here: the line runs from 0 to 100.
 45-is-the-bigger-number-3211e9a0 | 45 is the bigger number.
 45-minus-ten-is-35-bb85bcf1 | 45 minus 10 is 35!
@@ -1532,6 +1562,9 @@ four-nine-sixteen-25-d79f6dec | 4, 9, 16, 25.
 49-plus-ten-is-59-b295d9c3 | 49 plus 10 is 59!
 49-plus-two-is-51-9a0501ca | 49 plus 2 is 51!
 49-plus-five-is-54-3138619f | 49 plus 5 is 54!
+five-and-fifteen-make-twenty-a2a46c66 | 5 and 15 make 20!
+five-and-five-make-ten-0795c005 | 5 and 5 make 10!
+five-and-95-make-100-e4e2a9a7 | 5 and 95 make 100!
 five-apples-is-more-than-one-apple-04492a3e | 5 apples is more than 1 apple.
 five-apples-is-more-than-two-apples-bb8af495 | 5 apples is more than 2 apples.
 five-apples-is-more-than-three-apples-dab047ef | 5 apples is more than 3 apples.
@@ -1575,6 +1608,7 @@ five-stars-is-more-than-three-stars-cb995c2d | 5 stars is more than 3 stars.
 five-six-eight-eleven-fifteen-3cc14cae | 5, 6, 8, 11, 15.
 five-eight-seven-ten-nine-d73a5438 | 5, 8, 7, 10, 9.
 five-nine-thirteen-seventeen-6f06eb67 | 5, 9, 13, 17.
+50-and-50-make-100-ce42317b | 50 and 50 make 100!
 50-goes-here-the-line-runs-from-zero-to-bc2f8ff5 | 50 goes here: the line runs from 0 to 100.
 50-is-the-bigger-number-d727f0ba | 50 is the bigger number.
 50-minus-ten-is-40-03afca23 | 50 minus 10 is 40!
@@ -1615,6 +1649,7 @@ five-nine-thirteen-seventeen-6f06eb67 | 5, 9, 13, 17.
 54-plus-ten-is-64-c0f97761 | 54 plus 10 is 64!
 54-plus-two-is-56-56c9f4b9 | 54 plus 2 is 56!
 54-plus-five-is-59-65c281b6 | 54 plus 5 is 59!
+55-and-45-make-100-d48619aa | 55 and 45 make 100!
 55-goes-here-the-line-runs-from-zero-to-dfa16498 | 55 goes here: the line runs from 0 to 100.
 55-is-the-bigger-number-0e6564a7 | 55 is the bigger number.
 55-minus-ten-is-45-a3c84b27 | 55 minus 10 is 45!
@@ -1655,6 +1690,8 @@ five-nine-thirteen-seventeen-6f06eb67 | 5, 9, 13, 17.
 59-plus-ten-is-69-9972619b | 59 plus 10 is 69!
 59-plus-two-is-61-5cd3279a | 59 plus 2 is 61!
 59-plus-five-is-64-25d57a51 | 59 plus 5 is 64!
+six-and-fourteen-make-twenty-8fcdf2ad | 6 and 14 make 20!
+six-and-four-make-ten-f0b1c617 | 6 and 4 make 10!
 six-apples-is-more-than-one-apple-7b389648 | 6 apples is more than 1 apple.
 six-apples-is-more-than-two-apples-5b97c7c7 | 6 apples is more than 2 apples.
 six-apples-is-more-than-three-apples-2ba8edbd | 6 apples is more than 3 apples.
@@ -1710,6 +1747,7 @@ six-stars-is-more-than-four-stars-71c27a83 | 6 stars is more than 4 stars.
 six-ten-fourteen-eighteen-76b257b9 | 6, 10, 14, 18.
 six-twelve-eighteen-24-7f32c2f5 | 6, 12, 18, 24.
 six-nine-eight-eleven-ten-1f0a1284 | 6, 9, 8, 11, 10.
+60-and-40-make-100-01861e3f | 60 and 40 make 100!
 60-goes-here-the-line-runs-from-zero-to-e31f2bd4 | 60 goes here: the line runs from 0 to 100.
 60-is-the-bigger-number-9b644413 | 60 is the bigger number.
 60-milliliters-20f905a5 | 60 milliliters.
@@ -1751,6 +1789,7 @@ six-nine-eight-eleven-ten-1f0a1284 | 6, 9, 8, 11, 10.
 64-plus-ten-is-74-d99e47a1 | 64 plus 10 is 74!
 64-plus-two-is-66-dfb862a7 | 64 plus 2 is 66!
 64-plus-five-is-69-a823aeae | 64 plus 5 is 69!
+65-and-35-make-100-af3449e0 | 65 and 35 make 100!
 65-goes-here-the-line-runs-from-zero-to-b36f43b9 | 65 goes here: the line runs from 0 to 100.
 65-is-the-bigger-number-7e4d4e2e | 65 is the bigger number.
 65-minus-ten-is-55-cf5615d5 | 65 minus 10 is 55!
@@ -1791,6 +1830,8 @@ six-nine-eight-eleven-ten-1f0a1284 | 6, 9, 8, 11, 10.
 69-plus-ten-is-79-222d077b | 69 plus 10 is 79!
 69-plus-two-is-71-ea55baa6 | 69 plus 2 is 71!
 69-plus-five-is-74-fb71eb6b | 69 plus 5 is 74!
+seven-and-thirteen-make-twenty-cf36f741 | 7 and 13 make 20!
+seven-and-three-make-ten-cf4b4794 | 7 and 3 make 10!
 seven-apples-is-more-than-one-apple-7106308d | 7 apples is more than 1 apple.
 seven-apples-is-more-than-two-apples-be314004 | 7 apples is more than 2 apples.
 seven-apples-is-more-than-three-apples-893af8ca | 7 apples is more than 3 apples.
@@ -1854,6 +1895,7 @@ seven-ten-nine-twelve-eleven-2772ad9d | 7, 10, 9, 12, 11.
 seven-eleven-fifteen-nineteen-792209fe | 7, 11, 15, 19.
 seven-thirteen-nineteen-25-72ad3e0c | 7, 13, 19, 25.
 seven-fourteen-21-28-0f9ceea7 | 7, 14, 21, 28.
+70-and-30-make-100-b752e5cb | 70 and 30 make 100!
 70-goes-here-the-line-runs-from-zero-to-7034b01f | 70 goes here: the line runs from 0 to 100.
 70-is-the-bigger-number-d24c9770 | 70 is the bigger number.
 70-minus-ten-is-60-8fcab847 | 70 minus 10 is 60!
@@ -1894,6 +1936,7 @@ seven-fourteen-21-28-0f9ceea7 | 7, 14, 21, 28.
 74-plus-ten-is-84-baeefc29 | 74 plus 10 is 84!
 74-plus-two-is-76-140d6541 | 74 plus 2 is 76!
 74-plus-five-is-79-3b7b584e | 74 plus 5 is 79!
+75-and-25-make-100-71cf73b2 | 75 and 25 make 100!
 75-goes-here-the-line-runs-from-zero-to-c0731dfa | 75 goes here: the line runs from 0 to 100.
 75-is-the-bigger-number-901b43e5 | 75 is the bigger number.
 75-minus-ten-is-65-9979ab6f | 75 minus 10 is 65!
@@ -1934,6 +1977,8 @@ seven-fourteen-21-28-0f9ceea7 | 7, 14, 21, 28.
 79-plus-ten-is-89-07bb760b | 79 plus 10 is 89!
 79-plus-two-is-81-16b25386 | 79 plus 2 is 81!
 79-plus-five-is-84-4437a051 | 79 plus 5 is 84!
+eight-and-twelve-make-twenty-a20f51c9 | 8 and 12 make 20!
+eight-and-two-make-ten-1ab091a8 | 8 and 2 make 10!
 eight-apples-is-more-than-one-apple-296313bb | 8 apples is more than 1 apple.
 eight-apples-is-more-than-two-apples-9202b06a | 8 apples is more than 2 apples.
 eight-apples-is-more-than-three-apples-b4c3be24 | 8 apples is more than 3 apples.
@@ -2004,6 +2049,7 @@ eight-stars-is-more-than-six-stars-9fcce6d6 | 8 stars is more than 6 stars.
 eight-twelve-sixteen-twenty-c04c30c6 | 8, 12, 16, 20.
 eight-fourteen-twenty-26-b2030e03 | 8, 14, 20, 26.
 eight-fifteen-22-29-27580c98 | 8, 15, 22, 29.
+80-and-twenty-make-100-bdf4a312 | 80 and 20 make 100!
 80-goes-here-the-line-runs-from-zero-to-60623bf6 | 80 goes here: the line runs from 0 to 100.
 80-is-the-bigger-number-15f15741 | 80 is the bigger number.
 80-milliliters-a896d2e7 | 80 milliliters.
@@ -2041,6 +2087,7 @@ eight-fifteen-22-29-27580c98 | 8, 15, 22, 29.
 84-plus-ten-is-94-d083fbc9 | 84 plus 10 is 94!
 84-plus-two-is-86-78fef183 | 84 plus 2 is 86!
 84-plus-five-is-89-d42734e6 | 84 plus 5 is 89!
+85-and-fifteen-make-100-7a20ecc3 | 85 and 15 make 100!
 85-goes-here-the-line-runs-from-zero-to-2f1a22c3 | 85 goes here: the line runs from 0 to 100.
 85-is-the-bigger-number-aa86a6d4 | 85 is the bigger number.
 85-minus-two-is-83-0b6ecda1 | 85 minus 2 is 83!
@@ -2076,6 +2123,8 @@ eight-fifteen-22-29-27580c98 | 8, 15, 22, 29.
 89-plus-ten-is-99-2f20076b | 89 plus 10 is 99!
 89-plus-two-is-91-7e78641a | 89 plus 2 is 91!
 89-plus-five-is-94-55b1759f | 89 plus 5 is 94!
+nine-and-one-make-ten-1392b5d9 | 9 and 1 make 10!
+nine-and-eleven-make-twenty-c44ee022 | 9 and 11 make 20!
 nine-candles-13ea46db | 9 candles!
 nine-corn-f076ce95 | 9 corn!
 nine-goes-here-the-line-runs-from-zero-t-4dd88b2a | 9 goes here: the line runs from 0 to 10.
@@ -2100,6 +2149,7 @@ nine-fifteen-21-27-a9ffa114 | 9, 15, 21, 27.
 nine-sixteen-23-30-69ffb753 | 9, 16, 23, 30.
 nine-sixteen-25-36-86fbf5a3 | 9, 16, 25, 36.
 nine-eighteen-27-36-f30045c2 | 9, 18, 27, 36.
+90-and-ten-make-100-97693e53 | 90 and 10 make 100!
 90-goes-here-the-line-runs-from-zero-to-877ab2a1 | 90 goes here: the line runs from 0 to 100.
 90-is-the-bigger-number-a5273e06 | 90 is the bigger number.
 90-minus-two-is-88-c3a909ca | 90 minus 2 is 88!
@@ -2127,6 +2177,7 @@ nine-eighteen-27-36-f30045c2 | 9, 18, 27, 36.
 94-minus-two-is-92-5f9b1405 | 94 minus 2 is 92!
 94-plus-two-is-96-c74d34a1 | 94 plus 2 is 96!
 94-plus-five-is-99-1ad0700e | 94 plus 5 is 99!
+95-and-five-make-100-3d4d33d3 | 95 and 5 make 100!
 95-goes-here-the-line-runs-from-zero-to-9314e67c | 95 goes here: the line runs from 0 to 100.
 95-is-the-bigger-number-1bfda58b | 95 is the bigger number.
 95-minus-two-is-93-4fdea221 | 95 minus 2 is 93!
@@ -4654,6 +4705,9 @@ tv-4b45564f | TV.
 two-cookies-each-5b74747b | Two cookies each.
 two-kids-both-want-the-slide-7fc139f7 | Two kids both want the slide.
 two-letters-can-make-one-sound-like-sh-i-f35c91ce | Two letters can make one sound, like sh in ship.
+two-numbers-that-touch-and-make-ten-toge-97407280 | Two numbers that touch and make 10 together pop!
+two-numbers-that-touch-and-make-100-toge-09b426bc | Two numbers that touch and make 100 together pop!
+two-numbers-that-touch-and-make-twenty-t-3b6fb882 | Two numbers that touch and make 20 together pop!
 two-slices-ab9ea610 | Two slices!
 u-f00c3c10 | U!
 use-repeat-blocks-you-can-use-one-blocks-ffb73381 | Use repeat blocks: you can use 1 blocks.
@@ -5627,6 +5681,9 @@ you-mastered-letter-puzzle-af053deb | You mastered Letter Puzzle!
 you-mastered-letter-sounds-e92eb71b | You mastered Letter Sounds!
 you-mastered-life-cycles-0c4d4c82 | You mastered Life Cycles!
 you-mastered-logic-grids-6785d430 | You mastered Logic Grids!
+you-mastered-make-ten-7813d8e8 | You mastered Make 10!
+you-mastered-make-100-4fc95d58 | You mastered Make 100!
+you-mastered-make-twenty-7de4bf44 | You mastered Make 20!
 you-mastered-more-patterns-25a21def | You mastered More Patterns!
 you-mastered-my-amazing-body-6e7b62d0 | You mastered My Amazing Body!
 you-mastered-number-line-drop-100-506dc4b4 | You mastered Number Line Drop: 100!

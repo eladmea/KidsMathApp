@@ -4,7 +4,9 @@
 // down). Balance Scale for ages 7-8 (sums; too heavy, take blocks back,
 // drag) and 9-10 (equal groups, a missing block). Number Pairs alone on the
 // island (a miss, a memory slip, number words) and from the Games list against
-// a friend and the buddy. Block Fit with digits (ages 3-4 and 5-6).
+// a friend and the buddy. Block Fit with digits (ages 3-4 and 5-6). Make 10
+// (ages 5-6: a drop that makes no pair, pairs that pop, a whole round) and
+// Make 20 (ages 7-8).
 //   node e2e/numbers.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, open, seedPlayers, sleep } from './helpers.mjs';
 
@@ -16,7 +18,7 @@ const results = () => waitFor(() => window.__mathplay.scene === 'Results' && win
 await seedPlayers(
   t,
   [{ name: 'Mia', age: 4, avatar: '🦁' }, { name: 'Leo', age: 6, avatar: '🐯' }, { name: 'Sam', age: 8, avatar: '🦊' }, { name: 'Ada', age: 10, avatar: '🦉' }],
-  { Mia: { 'math-more-less': PASSED, 'math-count-5': PASSED, 'math-write-1-5': PASSED }, Leo: { 'math-bigger-number': PASSED }, Sam: { 'math-add-20': PASSED }, Ada: { 'math-mult-10': PASSED } },
+  { Mia: { 'math-more-less': PASSED, 'math-count-5': PASSED, 'math-write-1-5': PASSED }, Leo: { 'math-bigger-number': PASSED, 'math-add-10': PASSED }, Sam: { 'math-add-20': PASSED }, Ada: { 'math-mult-10': PASSED } },
   '?fast'
 );
 await t.waitScene('Profiles');
@@ -479,4 +481,58 @@ await fillRest(0);
 await results();
 s = await state();
 check('fit 5-6: every digit filled cleanly', s.score === s.total, `${s.score}/${s.total}`);
+await tap('map');
+await t.waitScene('Island');
+await tap('back');
+await t.waitScene('WorldMap');
+
+// ---- Make 10 (ages 5-6) ----
+// Taps the column where the waiting number pops, or else the emptiest one.
+async function dropNext() {
+  const s = await state();
+  const column = s.popColumns.length ? s.popColumns[0] : s.jar.map((col, i) => [col.length, i]).sort((a, b) => a[0] - b[0])[0][1];
+  await tap(`column:${column}`);
+  await waitFor((n) => window.__mathplay.scene !== 'MakeTen' || window.__mathplay.state.step === 'done' || (window.__mathplay.state.step === 'play' && window.__mathplay.state.dropsLeft === n), s.dropsLeft - 1, 8000);
+}
+
+await openSkill('Leo', 'math-make-10', 'MakeTen');
+await waitFor(() => window.__mathplay.state.step === 'play', null, 8000);
+await sleep(300);
+await t.shot(dir, 'n-make-ten');
+s = await state();
+check('make 10: a few numbers wait in the jar, none a pair yet', s.target === 10 && s.jar.flat().length === 4 && s.made === 0 && s.next >= 1 && s.next <= 9, JSON.stringify(s.jar));
+{
+  // A column where the number does not pop (there is always one: 5 columns,
+  // and a number has at most a few partners next to it).
+  const quiet = [0, 1, 2, 3, 4].find((c) => !s.popColumns.includes(c) && s.jar[c].length < 5);
+  await tap(`column:${quiet}`);
+  await waitFor((n) => window.__mathplay.state.step === 'play' && window.__mathplay.state.dropsLeft === n, s.dropsLeft - 1, 8000);
+  const after = await state();
+  check('make 10: a number with no partner beside it stays in the jar', after.made === 0 && after.jar[quiet].length === s.jar[quiet].length + 1, JSON.stringify(after.jar));
+}
+for (let guard = 0; guard < 25 && (await t.scene()) === 'MakeTen' && (await state()).step === 'play'; guard++) await dropNext();
+{
+  const spoken = await t.spoken();
+  const merges = spoken.filter((line) => /^\d+ and \d+ make 10!$/.test(line));
+  check('make 10: each pair that pops says its sum', merges.length >= 1 && merges.every((line) => line.match(/\d+/g).slice(0, 2).reduce((a, b) => a + Number(b), 0) === 10), merges.slice(0, 3).join(' | '));
+}
+await results();
+s = await state();
+check('make 10: the round ends on Results with a point for each pair', s.score >= 1 && s.total === 6, `${s.score}/${s.total}`);
+await tap('map');
+await t.waitScene('Island');
+await tap('back');
+await t.waitScene('WorldMap');
+
+// ---- Make 20 (ages 7-8) ----
+await openSkill('Sam', 'math-make-20', 'MakeTen');
+await waitFor(() => window.__mathplay.state.step === 'play', null, 8000);
+await sleep(300);
+await t.shot(dir, 'n-make-twenty');
+s = await state();
+check('make 20: numbers up to 19 that make 20', s.target === 20 && [...s.jar.flat(), s.next].every((n) => n >= 1 && n <= 19), JSON.stringify(s.jar));
+if (s.popColumns.length) {
+  await dropNext();
+  check('make 20: a number dropped by its partner pops', (await state()).made >= 1);
+}
 process.exit(await t.finish());
