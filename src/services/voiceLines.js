@@ -23,6 +23,7 @@ import { PREWRITING_PATHS } from '../logic/tracing';
 import { STEP_INFO } from '../logic/adventure';
 import { DIGIT_SHAPES } from '../logic/blockFit';
 import { LEVELS as TEN_LEVELS, allPairs } from '../logic/makeTen';
+import { LEVELS as DOT_LEVELS, allLabels } from '../logic/connectDots';
 import { allLines as letterCatcherLines } from '../logic/letterCatcher';
 import { allLines as letterHideLines } from '../logic/letterHide';
 import { CLEANUP_JOBS, LEVELS, TIMED, isMeasured, levelRecipe } from '../logic/kitchen';
@@ -71,6 +72,7 @@ const SHOWN = new Set([
   'letterHide.instructions',
   'blockFit.instructions',
   'makeTen.instructions',
+  'dots.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
@@ -155,6 +157,7 @@ const GAME_GROUPS = {
   'game: block fit': 'say:blockFit',
   'game: letter catcher': 'say:letterCatcher',
   'game: letter hide': 'say:letterHide',
+  'game: dots': 'say:dots',
   'island name': 'islands',
   number: 'numbers',
   'letter sound': 'letters',
@@ -275,6 +278,14 @@ export function voiceLines(language, { samples = SAMPLES } = {}) {
   }
   if (literacy && literacy.BLOCK_LETTERS) Object.keys(literacy.BLOCK_LETTERS).forEach((letter) => add(literacy.say.blockFit.letter({ letter }), 'game: block fit'));
   if (hasContent('kitchen', language)) kitchenPhrases(content('kitchen', language), add);
+  // Connect the Dots: every dot's number or letter, and each picture's name.
+  if (hasContent('dots', language)) {
+    const { ALPHABET, PICTURES, say } = content('dots', language);
+    Object.values(DOT_LEVELS).forEach((level) =>
+      allLabels(level, ALPHABET).forEach((label) => add(level.kind === 'letters' ? say.dots.letter({ letter: label }) : say.dots.number({ number: label }), 'game: dots'))
+    );
+    PICTURES.forEach(([, name]) => add(say.dots.picture({ name }), 'game: dots'));
+  }
 
   // ---- questions ----
   // Every question, except the older children's skills where nearly every

@@ -212,3 +212,21 @@ export async function answerQuestion(t, { wrong = false } = {}) {
     await t.tap(`choice:${wrong ? s.choices.find((c) => c !== s.answer) : s.answer}`);
   }
 }
+
+// Connect the Dots: taps the dots of every picture left in order, until
+// Results. Returns the lines said as each picture appeared.
+export async function drawAllDots(t) {
+  const shown = [];
+  for (let guard = 0; guard < 12 && (await t.scene()) === 'ConnectDots'; guard++) {
+    await t.waitFor(() => window.__mathplay.scene !== 'ConnectDots' || window.__mathplay.state.step === 'play', null, 8000);
+    if ((await t.scene()) !== 'ConnectDots') break;
+    const { index, labels, next } = await t.state();
+    for (let i = next; i < labels.length; i++) {
+      await t.tap(`dot:${i}`);
+      await t.waitFor((n) => window.__mathplay.state.next >= n || window.__mathplay.state.step === 'drawn', i + 1, 4000);
+    }
+    await t.waitFor((n) => window.__mathplay.scene !== 'ConnectDots' || window.__mathplay.state.index !== n, index, 8000);
+    shown.push((await t.spoken()).slice(-1)[0]);
+  }
+  return shown;
+}

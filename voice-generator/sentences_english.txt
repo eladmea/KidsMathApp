@@ -7,11 +7,20 @@ it-bloomed-8288b91a | It bloomed!
 rub-round-and-round-94a63d33 | Rub round and round.
 yes-4e9f3590 | Yes!
 tap-each-one-45dd122b | Tap each one.
+nine-16266f55 | 9
 tap-it-4ebd030b | Tap it.
+two-be248829 | 2
 zero-8b6fe763 | Zero!
-nine-16266f55 | 9.
+one-ba2719ef | 1
+three-888603c3 | 3
+four-2f69f5a5 | 4
+five-aeb44395 | 5
+six-ca3007ab | 6
+eight-d4fa8470 | 8
+cat-06745c07 | Cat.
 come-back-tomorrow-to-help-it-grow-more-c5cfa6c8 | Come back tomorrow to help it grow more.
 cut-the-onion-a8b806d1 | Cut the onion.
+dog-e668bd09 | Dog.
 not-quite-d38abfb0 | Not quite!
 rub-it-up-and-down-4adeed8f | Rub it up and down.
 stir-it-all-together-77d96ae9 | Stir it all together.
@@ -25,22 +34,14 @@ we-need-six-7eefbbf3 | We need 6.
 we-need-seven-d7e9bdf6 | We need 7.
 we-need-eight-0c0d6818 | We need 8.
 we-need-nine-7709d65d | We need 9.
-two-be248829 | 2
-three-888603c3 | 3
-cat-06745c07 | Cat.
-dog-e668bd09 | Dog.
-one-ba2719ef | One!
-start-at-the-traffic-light-9d51eeca | Start at the traffic light.
-four-2f69f5a5 | 4
-five-aeb44395 | 5
-six-ca3007ab | 6
-fff-b3095351 | fff.
+seven-3583acfe | 7
 fox-b6f3934e | fox
+start-at-the-traffic-light-9d51eeca | Start at the traffic light.
+fff-b3095351 | fff.
+frog-9bcd89e7 | frog
 fun-fact-09e4ef50 | Fun fact!
 puh-55727a72 | puh.
 watch-me-then-start-at-the-green-dot-433801e9 | Watch me, then start at the green dot.
-seven-3583acfe | 7.
-eight-d4fa8470 | 8.
 add-one-more-3139b991 | Add 1 more!
 banana-d9889f50 | Banana.
 bear-wants-a-pizza-1ff6db59 | Bear wants a pizza!
@@ -50,7 +51,6 @@ bunny-wants-a-pizza-f50f1a3d | Bunny wants a pizza!
 drag-them-from-the-tray-9c048d9a | Drag them from the tray.
 follow-the-dots-59b1457d | Follow the dots.
 fox-wants-a-pizza-a9eeac8c | Fox wants a pizza!
-frog-9bcd89e7 | frog
 frog-wants-a-pizza-45457445 | Frog wants a pizza!
 it-s-bear-s-birthday-e070a1f9 | It's Bear's birthday!
 it-s-bunny-s-birthday-9cdab9f5 | It's Bunny's birthday!
@@ -72,13 +72,18 @@ oops-the-sauce-went-everywhere-caf93ef2 | Oops, the sauce went everywhere!
 panda-wants-a-pizza-bd483e21 | Panda wants a pizza!
 pick-a-topping-1a745c18 | Pick a topping.
 pig-wants-a-pizza-5fa3202d | Pig wants a pizza!
+star-d13b2f71 | Star.
 take-one-off-a50efcab | Take 1 off.
 take-two-off-d13f3385 | Take 2 off.
 take-three-off-af166943 | Take 3 off.
 tap-each-candle-c8768db4 | Tap each candle!
 we-have-zero-5c5fdfb9 | We have 0.
 what-comes-next-f0d3bd57 | What comes next?
+ten-bd01f454 | 10
 add-two-more-cf38f0eb | Add 2 more!
+apple-10bc2abf | Apple.
+bear-8a524c53 | bear
+car-047458e1 | car
 eight-candles-today-441ee2bf | Eight candles today!
 eight-toppings-please-7cabeb72 | Eight toppings, please!
 five-candles-today-2dd192aa | Five candles today!
@@ -94,11 +99,11 @@ nine-toppings-please-9f44c32b | Nine toppings, please!
 one-candle-today-4d90b0f1 | One candle today!
 one-topping-please-2af43c7a | One topping, please!
 only-boop-the-bunny-fb83bef2 | Only boop the bunny!
+pig-6840fb8f | pig
 seven-candles-today-f366121d | Seven candles today!
 seven-toppings-please-d0590634 | Seven toppings, please!
 six-candles-today-a308d378 | Six candles today!
 six-toppings-please-d0eae93d | Six toppings, please!
-star-d13b2f71 | Star.
 take-four-off-36437043 | Take 4 off.
 tap-the-bowl-five-times-28f88da3 | Tap the bowl 5 times.
 three-candles-today-892fc9d0 | Three candles today!
@@ -117,12 +122,10 @@ write-seven-on-the-cake-with-icing-abcc2f71 | Write seven on the cake with icing
 write-six-on-the-cake-with-icing-84c0478e | Write six on the cake with icing.
 write-three-on-the-cake-with-icing-e434b2a6 | Write three on the cake with icing.
 write-two-on-the-cake-with-icing-088e4c6c | Write two on the cake with icing.
+twelve-f5352bb4 | 12
 add-three-more-f79f3f25 | Add 3 more!
-apple-10bc2abf | Apple.
-bear-8a524c53 | bear
-car-047458e1 | car
 crack-two-eggs-into-the-bowl-33e2d63c | Crack 2 eggs into the bowl.
-pig-6840fb8f | pig
+fish-afad8963 | fish
 pizza-97a76a65 | pizza
 sock-0d523ad5 | sock
 sss-c33f0730 | sss.
@@ -130,9 +133,15 @@ start-at-the-honey-pot-ef043acb | Start at the honey pot.
 sun-e04e3f61 | Sun.
 take-five-off-2541b31b | Take 5 off.
 we-have-two-b9e699ff | We have 2.
+eleven-8ff53680 | 11
+fourteen-01a53a61 | 14
+fifteen-07cc2b2a | 15
+sixteen-c5d13fab | 16
+eighteen-a57e9c10 | 18
+twenty-00500da8 | 20
 add-four-more-13c0c591 | Add 4 more!
 cake-8aea8859 | cake
-fish-afad8963 | fish
+duck-bb323378 | duck
 help-the-robot-reach-the-cookie-a3fb2915 | Help the robot reach the cookie.
 lll-365991eb | lll
 monkey-6a164f08 | monkey
@@ -141,42 +150,46 @@ panda-ebfc3e7b | panda
 snake-aff5e25b | snake
 take-six-off-59c20a53 | Take 6 off.
 we-have-three-b2980c75 | We have 3.
-ten-bd01f454 | 10.
-eleven-8ff53680 | 11.
-twelve-f5352bb4 | 12.
+thirteen-63374a36 | 13.
+seventeen-a4c6ff66 | 17.
+nineteen-e21ee631 | 19.
 add-five-more-48f36875 | Add 5 more!
 bee-51ae487f | bee
+boat-dcb746fb | boat
+bus-5fd56df9 | bus
 crack-four-eggs-into-the-bowl-653b2398 | Crack 4 eggs into the bowl.
-duck-bb323378 | duck
 good-soil-gives-plants-nutrients-f1fc0911 | Good soil gives plants nutrients.
 here-is-the-recipe-f45ae1e0 | Here is the recipe.
 hmm-not-that-69bfe29d | Hmm, not that.
+house-0cfb455b | house
+lion-f2dead7f | lion
 milk-888e7aa2 | milk
+penguin-2efc387f | penguin
 plants-drink-water-through-their-roots-94f11b3e | Plants drink water through their roots.
 plants-use-sunlight-to-make-their-food-9fa105b5 | Plants use sunlight to make their food.
+rabbit-cb619ce5 | rabbit
 read-the-clue-again-7891ca63 | Read the clue again!
 rrr-38deadf5 | rrr
 take-seven-off-d08351b2 | Take 7 off.
+tree-6d8b34d5 | tree
+turtle-b5bda71f | turtle
 we-have-four-78a873c3 | We have 4.
-thirteen-63374a36 | 13.
-fourteen-01a53a61 | 14.
-fifteen-07cc2b2a | 15.
-sixteen-c5d13fab | 16.
-seventeen-a4c6ff66 | 17.
-eighteen-a57e9c10 | 18.
-nineteen-e21ee631 | 19.
 two-tablespoons-9bd5b7d7 | 2 tablespoons.
-twenty-00500da8 | 20.
+22-8ff29ca5 | 22.
+24-89f29333 | 24.
+25-88f291a0 | 25.
+26-8bf29659 | 26.
+28-95f2a617 | 28.
+30-87f05176 | 30.
 aah-3d45e18d | aah
 add-six-more-fc49c9ad | Add 6 more!
 bat-70b773a8 | bat
 blend-it-smooth-b1f0048d | Blend it smooth.
 blue-82fbf5cd | Blue.
-boat-dcb746fb | boat
 book-c1948a38 | book
 box-70c67e32 | box
-bus-5fd56df9 | bus
 clock-15a40f5d | clock
+cow-f78ddc50 | cow
 fill-the-twelve-muffin-cups-7ee76bde | Fill the 12 muffin cups.
 fire-8eab16d9 | fire
 goat-0e6f5bde | goat
@@ -185,10 +198,8 @@ grate-the-zucchini-1cfb8cdc | Grate the zucchini.
 green-square-4fb8c353 | Green square.
 guh-38351db3 | guh
 guitar-af274f0f | guitar
-house-0cfb455b | house
 huh-ee8d74aa | huh
 lemon-c8c141d0 | lemon
-lion-f2dead7f | lion
 log-3f515151 | log
 mash-the-bananas-089153dd | Mash the bananas.
 newspaper-20093d88 | newspaper
@@ -196,8 +207,6 @@ nose-918d404a | nose
 now-decorate-it-7c646ddf | Now decorate it.
 nut-257281e8 | nut
 one-scoop-in-each-125fdeab | One scoop in each.
-penguin-2efc387f | penguin
-rabbit-cb619ce5 | rabbit
 rat-40ff0e38 | rat
 red-square-6a568373 | Red square.
 red-40f480dc | Red.
@@ -210,8 +219,6 @@ take-eight-off-8fa02bdc | Take 8 off.
 tent-aa134e60 | tent
 tiger-f270b0b8 | tiger
 tomato-35a2e5c3 | tomato
-tree-6d8b34d5 | tree
-turtle-b5bda71f | turtle
 we-have-five-be470e27 | We have 5.
 whisk-the-egg-d0f71b79 | Whisk the egg.
 ten-groups-of-ten-make-100-253a87cb | 10 groups of 10 make 100.
@@ -220,27 +227,35 @@ ten-groups-of-six-make-60-9a495729 | 10 groups of 6 make 60.
 ten-groups-of-seven-make-70-6968bc69 | 10 groups of 7 make 70.
 ten-groups-of-eight-make-80-e1a9c2fc | 10 groups of 8 make 80.
 ten-groups-of-nine-make-90-f6a12f74 | 10 groups of 9 make 90.
+100-6733d49c | 100.
 21-8cf297ec | 21.
-22-8ff29ca5 | 22.
 23-8ef29b12 | 23.
-24-89f29333 | 24.
-25-88f291a0 | 25.
-26-8bf29659 | 26.
 27-8af294c6 | 27.
-28-95f2a617 | 28.
 29-94f2a484 | 29.
-30-87f05176 | 30.
+35-8cf05955 | 35.
+40-89e388a9 | 40.
+45-8ce38d62 | 45.
 five-groups-of-ten-make-50-fd4aae20 | 5 groups of 10 make 50.
 five-groups-of-five-make-25-da751813 | 5 groups of 5 make 25.
 five-groups-of-six-make-30-b5d0758d | 5 groups of 6 make 30.
 five-groups-of-seven-make-35-f8d9a77b | 5 groups of 7 make 35.
 five-groups-of-eight-make-40-907872a5 | 5 groups of 8 make 40.
 five-groups-of-nine-make-45-f160f7a1 | 5 groups of 9 make 45.
+50-83e140a0 | 50.
+55-88e1487f | 55.
+60-15e8e23b | 60.
+65-18e8e6f4 | 65.
+70-8fe5d0b2 | 70.
+75-8ce5cbf9 | 75.
+80-9201aa55 | 80.
+90-0bfe98cc | 90.
 add-seven-more-24a6424e | Add 7 more!
-cow-f78ddc50 | cow
+chick-f697ec5b | chick
+connect-the-dots-7d9e81f6 | Connect the Dots.
 crack-the-egg-into-the-bowl-149ae98c | Crack the egg into the bowl.
 drum-c26f9aed | drum
 half-a-teaspoon-f8f4a6ba | Half a teaspoon.
+heart-0eaa25e3 | heart
 how-would-you-feel-28026ea1 | How Would You Feel?.
 it-grew-into-a-bud-0827049d | It grew into a bud!
 it-grew-into-a-leafy-plant-4839cd48 | It grew into a leafy plant!
@@ -251,7 +266,9 @@ look-at-your-plant-5cf389b3 | Look at your plant.
 make-ten-0c67ac4c | Make 10.
 make-100-f42e7ec4 | Make 100.
 make-twenty-48777220 | Make 20.
+pear-d01fc26d | pear
 peel-two-bananas-f8b806b3 | Peel 2 bananas.
+rocket-e67c0055 | rocket
 so-apple-goes-there-fd458be1 | So apple goes there.
 so-banana-goes-there-ef722a04 | So banana goes there.
 so-blue-goes-there-7779f72b | So blue goes there.
@@ -288,7 +305,6 @@ ten-groups-of-one-make-ten-081b226e | 10 groups of 1 make 10.
 ten-groups-of-two-make-twenty-bd764f68 | 10 groups of 2 make 20.
 ten-groups-of-three-make-30-21cae9b4 | 10 groups of 3 make 30.
 ten-groups-of-four-make-40-c579d325 | 10 groups of 4 make 40.
-100-6733d49c | 100.
 two-groups-of-one-make-two-0e0f7064 | 2 groups of 1 make 2.
 two-groups-of-ten-make-twenty-12efc164 | 2 groups of 10 make 20.
 two-groups-of-two-make-four-9372981c | 2 groups of 2 make 4.
@@ -303,17 +319,14 @@ two-groups-of-nine-make-eighteen-51af6bbb | 2 groups of 9 make 18.
 32-85f04e50 | 32.
 33-86f04fe3 | 33.
 34-8bf057c2 | 34.
-35-8cf05955 | 35.
 36-89f0549c | 36.
 37-8af0562f | 37.
 38-8ff05e0e | 38.
 39-90f05fa1 | 39.
-40-89e388a9 | 40.
 41-88e38716 | 41.
 42-87e38583 | 42.
 43-86e383f0 | 43.
 44-8de38ef5 | 44.
-45-8ce38d62 | 45.
 46-8be38bcf | 46.
 47-8ae38a3c | 47.
 48-91e39541 | 48.
@@ -322,13 +335,11 @@ five-groups-of-one-make-five-3e3777da | 5 groups of 1 make 5.
 five-groups-of-two-make-ten-2007f54b | 5 groups of 2 make 10.
 five-groups-of-three-make-fifteen-18032fd7 | 5 groups of 3 make 15.
 five-groups-of-four-make-twenty-607782a7 | 5 groups of 4 make 20.
-50-83e140a0 | 50.
 500-grams-782bbba0 | 500 grams.
 51-84e14233 | 51.
 52-85e143c6 | 52.
 53-86e14559 | 53.
 54-87e146ec | 54.
-55-88e1487f | 55.
 56-89e14a12 | 56.
 57-8ae14ba5 | 57.
 58-8be14d38 | 58.
@@ -339,12 +350,10 @@ six-groups-of-six-make-36-6aef50c9 | 6 groups of 6 make 36.
 six-groups-of-seven-make-42-e0694253 | 6 groups of 7 make 42.
 six-groups-of-eight-make-48-6828e0c3 | 6 groups of 8 make 48.
 six-groups-of-nine-make-54-a188d12d | 6 groups of 9 make 54.
-60-15e8e23b | 60.
 61-14e8e0a8 | 61.
 62-17e8e561 | 62.
 63-16e8e3ce | 63.
 64-19e8e887 | 64.
-65-18e8e6f4 | 65.
 66-1be8ebad | 66.
 67-1ae8ea1a | 67.
 68-0de8d5a3 | 68.
@@ -355,12 +364,10 @@ seven-groups-of-six-make-42-f388139f | 7 groups of 6 make 42.
 seven-groups-of-seven-make-49-56c2fe17 | 7 groups of 7 make 49.
 seven-groups-of-eight-make-56-0f8334dd | 7 groups of 8 make 56.
 seven-groups-of-nine-make-63-9c622138 | 7 groups of 9 make 63.
-70-8fe5d0b2 | 70.
 71-90e5d245 | 71.
 72-8de5cd8c | 72.
 73-8ee5cf1f | 73.
 74-8be5ca66 | 74.
-75-8ce5cbf9 | 75.
 76-89e5c740 | 76.
 77-8ae5c8d3 | 77.
 78-97e5dd4a | 78.
@@ -371,7 +378,6 @@ eight-groups-of-six-make-48-4a3350bf | 8 groups of 6 make 48.
 eight-groups-of-seven-make-56-3b38ba91 | 8 groups of 7 make 56.
 eight-groups-of-eight-make-64-880b57d2 | 8 groups of 8 make 64.
 eight-groups-of-nine-make-72-d735a360 | 8 groups of 9 make 72.
-80-9201aa55 | 80.
 81-9101a8c2 | 81.
 82-9001a72f | 82.
 83-8f01a59c | 83.
@@ -387,7 +393,6 @@ nine-groups-of-six-make-54-bd424d07 | 9 groups of 6 make 54.
 nine-groups-of-seven-make-63-47539e20 | 9 groups of 7 make 63.
 nine-groups-of-eight-make-72-d26634c8 | 9 groups of 8 make 72.
 nine-groups-of-nine-make-81-bf565a89 | 9 groups of 9 make 81.
-90-0bfe98cc | 90.
 91-0cfe9a5f | 91.
 92-0dfe9bf2 | 92.
 93-0efe9d85 | 93.
@@ -399,6 +404,7 @@ nine-groups-of-nine-make-81-bf565a89 | 9 groups of 9 make 81.
 99-14fea6f7 | 99.
 a-big-block-can-t-sit-on-a-small-one-e2cb66ae | A big block can't sit on a small one.
 a-grown-up-puts-the-pan-on-the-stove-62944dcd | A grown-up puts the pan on the stove.
+a-e40c292c | A!
 add-eight-more-4a564ee8 | Add 8 more!
 add-within-ten-308c55c0 | Add within 10.
 add-within-100-0b4cb080 | Add within 100.
@@ -428,11 +434,11 @@ bucket-f3788f37 | bucket
 bug-73d58d75 | bug
 bunny-feels-scared-2e8728e6 | Bunny feels scared.
 bunny-pop-fa1f3278 | Bunny Pop.
+c-e60c2c52 | C!
 carrot-b720bb72 | carrot
 cat-feels-sleepy-4e9856a8 | Cat feels sleepy.
 ch-5f299f4e | ch
 chair-5cb49d8a | chair
-chick-f697ec5b | chick
 coat-dc398e12 | coat
 compound-words-4bed151d | Compound Words.
 count-them-one-by-one-one-two-three-four-f4623cbd | Count them one by one: 1, 2, 3, 4, 5.
@@ -444,11 +450,15 @@ cup-fa56340f | cup
 dish-4860455d | dish
 divide-within-100-d304db3c | Divide within 100.
 donut-567b2a4f | donut
+dots-to-twenty-9bbac57f | Dots to 20.
 drag-each-block-to-where-it-fits-4efc407a | Drag each block to where it fits.
 dress-for-weather-4961c6bb | Dress for Weather.
 duh-eb3117ee | duh
+e-e00c22e0 | E!
 ee-381a575f | ee
 eh-3b1a5c18 | eh
+elephant-e5f12404 | elephant
+f-e30c2799 | F!
 fair-play-80f54f7f | Fair Play.
 feelings-faces-037fc646 | Feelings Faces.
 feelings-friends-d38c84c1 | Feelings Friends.
@@ -463,8 +473,8 @@ freeze-zoo-5dd3d88a | Freeze Zoo.
 frog-feels-scared-c7d4c8ee | Frog feels scared.
 gift-8a7324ef | gift
 growing-patterns-a11548f1 | Growing Patterns.
+h-ed0c3757 | H!
 half-a-cup-7f54863f | Half a cup.
-heart-0eaa25e3 | heart
 hi-683af69a | Hi!
 hmm-that-wouldn-t-help-bear-8f1683b0 | Hmm, that wouldn't help Bear.
 hmm-that-wouldn-t-help-bunny-8c9bc792 | Hmm, that wouldn't help Bunny.
@@ -502,13 +512,16 @@ how-many-ladybugs-8b4bcd33 | How many ladybugs?
 how-many-stars-100ca7b9 | How many stars?
 ih-43387dc4 | ih
 in-their-shoes-66d0a08a | In Their Shoes.
+j-ef0c3a7d | J!
 juh-dbbc27d0 | juh
 key-6815c86c | key
 king-da13e3d6 | king
 ks-563d18db | ks
 kwuh-f6a3905a | kwuh
+l-e90c310b | L!
 leaf-2648cd55 | leaf
 letter-catcher-5c86a845 | Letter Catcher.
+letter-dots-760673e3 | Letter Dots.
 letter-puzzle-6e1b290f | Letter Puzzle.
 letter-sounds-5e84df37 | Letter Sounds.
 life-cycles-4e37fd2e | Life Cycles.
@@ -551,10 +564,10 @@ or-pizza-2bfff892 | Or pizza?
 or-ring-a2241846 | Or ring?
 or-snake-cb137214 | Or snake?
 or-sock-825ca5bc | Or sock?
+p-f50c43ef | P!
 pairs-to-ten-b6ed9954 | Pairs to 10.
 pattern-detective-62cd291a | Pattern Detective.
 pattern-play-c2951121 | Pattern Play.
-pear-d01fc26d | pear
 pen-6f4b93f0 | pen
 pig-feels-happy-9a2d7600 | Pig feels happy.
 pizza-shop-aa087413 | Pizza Shop.
@@ -570,7 +583,6 @@ robo-path-42855d24 | Robo Path.
 robot-ce1430df | robot
 robot-loops-ab263970 | Robot Loops.
 rock-3a1b4ab4 | rock
-rocket-e67c0055 | rocket
 same-pattern-new-look-4f7a0ac6 | Same Pattern, New Look.
 scale-master-bafbe3c1 | Scale Master.
 see-you-tomorrow-d1132f12 | See you tomorrow!
@@ -616,6 +628,7 @@ shell-11e1fc01 | shell
 shh-e42df202 | shh
 ship-ac56f17f | ship
 sight-words-ff0df757 | Sight Words.
+skip-count-dots-11ee60fb | Skip Count Dots.
 skip-counting-e066464b | Skip Counting.
 solid-liquid-gas-a4fc50d9 | Solid, Liquid, Gas.
 sound-catcher-b0296710 | Sound Catcher.
@@ -722,6 +735,7 @@ strawberry-smoothie-5ae968ac | Strawberry Smoothie.
 subtract-within-100-e2d324e3 | Subtract within 100.
 subtract-within-twenty-2f467585 | Subtract within 20.
 switch-93e05f71 | Switch!
+t-f10c3da3 | T!
 take-ten-off-cb7ada80 | Take 10 off.
 take-away-within-ten-04513ffc | Take Away within 10.
 tall-tower-a7a532d7 | Tall Tower.
@@ -778,6 +792,7 @@ tricky-patterns-27e0070e | Tricky Patterns.
 turkey-burgers-9eb60741 | Turkey Burgers.
 turn-fit-6352ff75 | Turn & Fit.
 turn-over-two-cards-fe04e291 | Turn over two cards.
+u-f00c3c10 | U!
 uh-5b4330e8 | uh
 van-9625faa2 | van
 vegetable-omelette-98111c23 | Vegetable Omelette.
@@ -971,6 +986,7 @@ word-catcher-0de122e5 | Word Catcher.
 word-parts-fef143cb | Word Parts.
 write-one-to-five-58ad5f3b | Write 1 to 5.
 write-six-to-nine-and-zero-2c656898 | Write 6 to 9 and 0.
+y-fc0c4ef4 | Y!
 yellow-05bf6449 | Yellow.
 you-found-the-treasure-f7521a98 | You found the treasure!
 yuh-697850a1 | yuh
@@ -1071,6 +1087,7 @@ eleven-seventeen-23-29-04a601bd | 11, 17, 23, 29.
 eleven-eighteen-25-32-aabf5527 | 11, 18, 25, 32.
 eleven-twenty-29-38-26a75705 | 11, 20, 29, 38.
 eleven-22-33-44-8afd1c76 | 11, 22, 33, 44.
+110-6d361ca5 | 110
 twelve-and-eight-make-twenty-8768ec89 | 12 and 8 make 20!
 twelve-goes-here-the-line-runs-from-zero-31deca79 | 12 goes here: the line runs from 0 to 100.
 twelve-groups-of-ten-make-120-7f926199 | 12 groups of 10 make 120.
@@ -1095,6 +1112,7 @@ twelve-nineteen-26-33-888634ee | 12, 19, 26, 33.
 twelve-21-30-39-79547ec0 | 12, 21, 30, 39.
 twelve-23-34-45-edf98e45 | 12, 23, 34, 45.
 twelve-24-36-48-ef12fadd | 12, 24, 36, 48.
+120-733864ae | 120
 thirteen-and-seven-make-twenty-71938831 | 13 and 7 make 20!
 thirteen-goes-here-the-line-runs-from-ze-7c4a1a83 | 13 goes here: the line runs from 0 to 100.
 thirteen-is-the-bigger-number-f467f994 | 13 is the bigger number.
@@ -1111,6 +1129,7 @@ thirteen-twenty-27-34-200e9a6d | 13, 20, 27, 34.
 thirteen-22-31-40-dfe876c6 | 13, 22, 31, 40.
 thirteen-24-35-46-bb5ab21e | 13, 24, 35, 46.
 thirteen-25-37-49-c6e0169e | 13, 25, 37, 49.
+130-793aacb7 | 130
 fourteen-and-six-make-twenty-5f741617 | 14 and 6 make 20!
 fourteen-goes-here-the-line-runs-from-ze-33e9df12 | 14 goes here: the line runs from 0 to 100.
 fourteen-is-the-bigger-number-3288974d | 14 is the bigger number.
@@ -1126,6 +1145,7 @@ fourteen-21-28-35-5066a18c | 14, 21, 28, 35.
 fourteen-23-32-41-025f4a1c | 14, 23, 32, 41.
 fourteen-25-36-47-bb349f58 | 14, 25, 36, 47.
 fourteen-26-38-50-c0cedbef | 14, 26, 38, 50.
+140-6f2953d8 | 140
 fifteen-and-five-make-twenty-772dbdaa | 15 and 5 make 20!
 fifteen-and-85-make-100-d98b6a13 | 15 and 85 make 100!
 fifteen-goes-here-the-line-runs-from-zer-454881c7 | 15 goes here: the line runs from 0 to 100.
@@ -1142,6 +1162,7 @@ fifteen-22-29-36-8ae20da4 | 15, 22, 29, 36.
 fifteen-24-33-42-b2ab26e8 | 15, 24, 33, 42.
 fifteen-26-37-48-b503fd48 | 15, 26, 37, 48.
 fifteen-27-39-51-a8db5b0f | 15, 27, 39, 51.
+150-f52c6561 | 150
 150-grams-0f6eee85 | 150 grams.
 sixteen-and-four-make-twenty-65bd8c55 | 16 and 4 make 20!
 sixteen-goes-here-the-line-runs-from-zer-16b140c4 | 16 goes here: the line runs from 0 to 100.
@@ -2237,7 +2258,6 @@ a-tadpole-swims-with-its-tail-b18b6ab6 | A tadpole swims with its tail.
 a-teddy-bear-3a247a64 | A teddy bear.
 a-tooth-feels-wobbly-506bff54 | A tooth feels wobbly.
 a-warm-coat-fd0937d8 | A warm coat.
-a-e40c292c | A!
 add-nine-more-387c1045 | Add 9 more!
 add-more-0fb55065 | Add more.
 add-the-tens-then-add-the-ones-2ed1b161 | Add the tens, then add the ones.
@@ -2266,6 +2286,7 @@ are-the-numbers-going-up-or-down-b507ebe4 | Are the numbers going up or down?
 arrive-at-the-beach-6f4c6297 | Arrive at the beach.
 ask-a-grown-up-to-help-with-this-fb944c73 | Ask a grown-up to help with this.
 ava-s-friend-made-her-a-card-when-she-wa-e19f86c2 | Ava's friend made her a card when she was sick.
+b-e70c2de5 | B!
 baby-turtles-hatch-4268e7c8 | Baby turtles hatch.
 bake-it-in-the-oven-f627ef2b | Bake it in the oven.
 baking-powder-f69ac58c | Baking powder.
@@ -2291,6 +2312,7 @@ ben-has-the-fish-73473669 | Ben has the fish.
 ben-has-the-rabbit-4ab727df | Ben has the rabbit.
 ben-has-the-turtle-7c12d3c9 | Ben has the turtle.
 ben-worked-hard-on-a-drawing-but-it-isn-84a2b311 | Ben worked hard on a drawing, but it isn't very neat.
+bird-977128b2 | Bird!
 bite-into-an-apple-b2e7b38a | Bite into an apple.
 boat-and-coat-rhyme-they-end-with-the-sa-3d29fdf1 | boat and coat rhyme: they end with the same sound.
 boat-and-goat-rhyme-they-end-with-the-sa-a9928f5d | boat and goat rhyme: they end with the same sound.
@@ -2355,8 +2377,9 @@ bump-623c0fb5 | Bump!
 bunny-says-there-is-a-big-thunder-storm-826a90f0 | Bunny says: There is a big thunder storm outside!
 but-when-you-see-the-owl-freeze-a97fe9fc | But when you see the owl, freeze!
 butterflies-taste-with-their-feet-063d45bb | Butterflies taste with their feet.
+butterfly-03d5b964 | Butterfly!
 buy-the-tickets-7698bd95 | Buy the tickets.
-c-e60c2c52 | C!
+cactus-d8701ee6 | Cactus!
 cake-and-snake-rhyme-they-end-with-the-s-d2d62fc2 | cake and snake rhyme: they end with the same sound.
 cake-and-steak-rhyme-they-end-with-the-s-d3997e4c | cake and steak rhyme: they end with the same sound.
 cal-does-not-have-the-cat-5c47e40a | Cal does not have the cat.
@@ -2396,9 +2419,13 @@ coconut-oil-9cd814bc | Coconut oil.
 cold-things-go-in-the-fridge-ceb8d9f7 | Cold things go in the fridge.
 collect-every-star-then-get-the-cookie-78d4b00c | Collect every star, then get the cookie!
 come-back-tomorrow-d55bf163 | Come back tomorrow!
+connect-the-letters-in-order-a-b-c-and-s-5e158669 | Connect the letters in order, A, B, C, and see what you draw.
 cook-hot-dogs-on-the-fire-57ea5b6b | Cook hot dogs on the fire.
 cornflour-47f64545 | Cornflour.
 correct-15e39af1 | Correct!
+count-by-fives-a84180f0 | Count by fives!
+count-by-tens-7f163df3 | Count by tens!
+count-by-twos-8afcc050 | Count by twos!
 count-the-pictures-one-by-one-then-tap-h-25f5558c | Count the pictures one by one, then tap how many there are.
 count-the-pictures-then-tap-the-number-t-c77eaa6e | Count the pictures, then tap the number that tells how many.
 count-the-squares-80a5db77 | Count the squares!
@@ -2420,7 +2447,9 @@ cover-the-whole-three-40d439e0 | Cover the whole three.
 cover-the-whole-two-d03790f2 | Cover the whole two.
 cows-have-best-friends-dcedd194 | Cows have best friends.
 crack-eight-eggs-into-the-bowl-6dcef56b | Crack 8 eggs into the bowl.
+crown-34ea9c90 | Crown!
 cut-the-lemons-c1072ce8 | Cut the lemons.
+d-e10c2473 | D!
 dee-does-not-have-the-cat-aa184898 | Dee does not have the cat.
 dee-does-not-have-the-dog-a2f1879e | Dee does not have the dog.
 dee-does-not-have-the-fish-03c25c16 | Dee does not have the fish.
@@ -2431,6 +2460,7 @@ dee-has-the-dog-c0e8d324 | Dee has the dog.
 dee-has-the-fish-45fc9d80 | Dee has the fish.
 dee-has-the-rabbit-5c48457a | Dee has the rabbit.
 dee-has-the-turtle-72d48084 | Dee has the turtle.
+dinosaur-774a915a | Dinosaur!
 divide-means-share-equally-5d2a069a | Divide means share equally.
 dog-and-frog-rhyme-they-end-with-the-sam-26badc90 | dog and frog rhyme: they end with the same sound.
 dog-and-log-rhyme-they-end-with-the-same-5be0279c | dog and log rhyme: they end with the same sound.
@@ -2454,7 +2484,6 @@ drop-it-in-the-mailbox-b4484ebf | Drop it in the mailbox.
 duh-aw-guh-5804473e | duh, aw, guh…
 duh-ih-shh-c22992be | duh, ih, shh…
 duh-uh-kuh-f556bad7 | duh, uh, kuh…
-e-e00c22e0 | E!
 each-friend-has-a-different-pet-38a65eaf | Each friend has a different pet.
 each-letter-hides-in-something-that-star-eb814fc7 | Each letter hides in something that starts with its sound.
 each-letter-says-its-sound-1c6d6085 | Each letter says its sound.
@@ -2463,7 +2492,6 @@ each-step-grows-by-the-same-amount-42a40c66 | Each step grows by the same amount
 eat-breakfast-4dc91c38 | Eat breakfast.
 eat-it-up-f16c24bb | Eat it up!
 egg-597d11c6 | egg
-elephant-e5f12404 | elephant
 eli-does-not-have-the-cat-c555fcf2 | Eli does not have the cat.
 eli-does-not-have-the-dog-8ec1d3dc | Eli does not have the dog.
 eli-does-not-have-the-fish-9a49eff8 | Eli does not have the fish.
@@ -2476,7 +2504,6 @@ eli-has-the-rabbit-65466088 | Eli has the rabbit.
 eli-has-the-turtle-eb97cfda | Eli has the turtle.
 energy-starts-with-the-sun-9f2f148f | Energy starts with the sun.
 everyone-cheers-8943139a | Everyone cheers.
-f-e30c2799 | F!
 fair-means-everyone-gets-a-chance-bdc9c920 | Fair means everyone gets a chance.
 fay-does-not-have-the-cat-ba35dd66 | Fay does not have the cat.
 fay-does-not-have-the-dog-ca730000 | Fay does not have the dog.
@@ -2563,6 +2590,7 @@ first-play-pattern-play-c86e0b5f | First, play Pattern Play.
 first-play-push-or-pull-efcaaa8b | First, play Push or Pull?.
 first-play-quick-look-a39befb9 | First, play Quick Look.
 first-play-sh-ch-th-wh-bbf90718 | First, play sh ch th wh.
+first-play-skip-counting-f1e159a9 | First, play Skip Counting.
 first-play-sound-snack-e9aca724 | First, play Sound Snack.
 first-play-subtract-within-twenty-and-ad-3a9444ef | First, play Subtract within 20 and Add within 100.
 first-play-subtract-within-twenty-0ea2e83b | First, play Subtract within 20.
@@ -2587,6 +2615,7 @@ frog-and-log-rhyme-they-end-with-the-sam-fa8907ee | frog and log rhyme: they end
 frog-eggs-float-in-a-pond-b07022e2 | Frog eggs float in a pond.
 frog-says-my-first-day-at-a-brand-new-sc-82dffae9 | Frog says: My first day at a brand new school is tomorrow.
 frog-starts-with-fff-06f0848a | frog starts with fff!
+g-e20c2606 | G!
 get-a-big-ice-cream-d3cbacdb | Get a big ice cream.
 get-dressed-8e1bcf41 | Get dressed.
 get-out-the-paints-3bb03379 | Get out the paints.
@@ -2616,7 +2645,6 @@ great-playing-today-2e12519d | Great playing today!
 great-tossing-557f9f1b | Great tossing!
 great-work-f03f2f8f | Great work!
 ground-turkey-28c68884 | Ground turkey.
-h-ed0c3757 | H!
 halfway-is-50-e7e0905e | Halfway is 50.
 halfway-is-500-74835d2a | Halfway is 500.
 hang-it-on-the-wall-0c502e64 | Hang it on the wall.
@@ -2989,6 +3017,8 @@ how-might-zoe-feel-4a4c6540 | How might Zoe feel?
 how-would-you-feel-or-what-would-help-a724bec4 | How would you feel, or what would help?
 huh-aah-tuh-bbf2e3fd | huh, aah, tuh…
 i-will-read-to-you-636905b6 | I will read to you.
+i-ec0c35c4 | I!
+ice-cream-6f531b1e | Ice cream!
 imagine-you-are-the-person-in-the-story-0b5e5a8b | Imagine you are the person in the story.
 imagine-you-were-there-c899c347 | Imagine you were there.
 into-the-blender-c821de30 | Into the blender!
@@ -3055,7 +3085,6 @@ it-s-ready-50eb0282 | It’s ready!
 it-s-snowy-today-440b566a | It's snowy today!
 it-s-sunny-today-1ebecea7 | It's sunny today!
 it-s-time-for-a-break-7e594d3d | It's time for a break.
-j-ef0c3a7d | J!
 jump-two-at-a-time-number-ten-lands-on-b-2d11d846 | Jump 2 at a time: number 10 lands on banana.
 jump-two-at-a-time-number-ten-lands-on-b-2c7f229b | Jump 2 at a time: number 10 lands on blue.
 jump-two-at-a-time-number-ten-lands-on-c-8baff651 | Jump 2 at a time: number 10 lands on cat.
@@ -3258,6 +3287,7 @@ jump-three-at-a-time-number-nine-lands-o-390bb93a | Jump 3 at a time: number 9 l
 jump-three-at-a-time-number-nine-lands-o-c0b83c14 | Jump 3 at a time: number 9 lands on yellow.
 jump-that-many-at-a-time-to-reach-the-nu-1385c854 | Jump that many at a time to reach the number.
 just-right-7091821d | Just right!
+k-ee0c38ea | K!
 kai-and-mia-both-want-to-be-the-team-cap-87718b0b | Kai and Mia both want to be the team captain.
 keep-going-all-the-way-to-the-end-04facc34 | Keep going all the way to the end.
 keep-holding-4d73a30b | Keep holding!
@@ -3271,7 +3301,6 @@ kitchen-cove-b6f9281a | Kitchen Cove
 koalas-sleep-up-to-twenty-hours-a-day-7dbe06ca | Koalas sleep up to 20 hours a day.
 kuh-aah-tuh-a6d6a27c | kuh, aah, tuh…
 kuh-uh-puh-1c47fc95 | kuh, uh, puh…
-l-e90c310b | L!
 land-on-a-sunny-island-cbe5abf2 | Land on a sunny island.
 leave-the-other-animals-alone-fef8d5e3 | Leave the other animals alone.
 leaves-grow-in-the-sun-0022fd12 | Leaves grow in the sun.
@@ -3339,7 +3368,9 @@ look-fast-then-tap-how-many-you-saw-2d39c8f9 | Look fast, then tap how many you 
 look-for-something-that-starts-with-this-12d2c325 | Look for something that starts with this letter.
 look-for-the-smallest-part-that-repeats-85676f0f | Look for the smallest part that repeats again and again from the start.
 look-under-the-bed-4701deb4 | Look under the bed.
+look-what-you-drew-05a20adb | Look what you drew!
 look-e6ef5696 | Look!
+m-e80c2f78 | M!
 make-a-sandwich-bfa95795 | Make a sandwich.
 make-double-two-times-every-amount-on-th-f123b55d | Make double: two times every amount on the recipe.
 match-each-number-to-its-word-9ee747fd | Match each number to its word.
@@ -3363,6 +3394,8 @@ mouse-and-house-rhyme-they-end-with-the-7d2c9f95 | mouse and house rhyme: they e
 mouse-starts-with-mmm-7bec847a | mouse starts with mmm!
 move-with-the-arrows-then-throw-the-ball-6ac5efb4 | Move with the arrows, then throw the ball at it.
 move-with-the-arrows-then-throw-the-ball-56dbc7fa | Move with the arrows, then throw the ball.
+mushroom-ced2c937 | Mushroom!
+n-eb0c3431 | N!
 nature-bay-10657502 | Nature Bay
 newspaper-starts-with-nnn-6958de09 | newspaper starts with nnn!
 next-cool-down-0250a747 | Next: Cool-down.
@@ -3410,6 +3443,7 @@ now-write-three-with-the-sauce-2a8a2fb0 | Now write three with the sauce.
 now-write-two-with-the-sauce-564173c2 | Now write two with the sauce.
 number-island-c239cfcd | Number Island
 nut-starts-with-nnn-eb96ade9 | nut starts with nnn!
+o-ea0c329e | O!
 oh-no-the-tower-fell-375bc368 | Oh no, the tower fell!
 olive-oil-b1d682ac | Olive oil.
 one-more-cut-30d8a028 | One more cut.
@@ -3583,7 +3617,7 @@ or-tree-b480c7fc | Or tree?
 or-turtle-0b071e76 | Or turtle?
 or-tv-e72ba2da | Or TV?
 or-water-50ece88b | Or water?
-p-f50c43ef | P!
+owl-a715b2e5 | Owl!
 pack-a-bag-for-the-beach-0a8f69de | Pack a bag for the beach.
 pack-a-suitcase-0bab71f8 | Pack a suitcase.
 paint-a-picture-e4a9288a | Paint a picture.
@@ -3611,6 +3645,7 @@ play-one-more-learning-round-to-earn-a-t-34ac251c | Play 1 more learning round t
 play-two-more-learning-rounds-to-earn-a-0f8ee9b1 | Play 2 more learning rounds to earn a Fun Break!
 play-two-more-learning-rounds-to-earn-a-67ca1695 | Play 2 more learning rounds to earn a ticket.
 pop-as-many-bubbles-as-you-can-ff8481b5 | Pop as many bubbles as you can!
+present-1e801cec | Present!
 puh-eh-nnn-de4ce6cd | puh, eh, nnn…
 puh-ih-guh-042c5b7b | puh, ih, guh…
 push-harder-f06551b5 | Push harder.
@@ -3667,7 +3702,9 @@ put-two-olive-slices-on-the-pizza-921b4fc6 | Put two olive slices on the pizza.
 put-two-pineapples-on-the-pizza-51399cfd | Put two pineapples on the pizza.
 put-up-the-tent-276d3c95 | Put up the tent.
 puzzle-peak-e9702408 | Puzzle Peak
+q-f40c425c | Q!
 quick-f739c3bc | Quick!
+r-f70c4715 | R!
 rat-and-bat-rhyme-they-end-with-the-same-1ee3e14c | rat and bat rhyme: they end with the same sound.
 rat-and-cat-rhyme-they-end-with-the-same-8943dc39 | rat and cat rhyme: they end with the same sound.
 rat-and-hat-rhyme-they-end-with-the-same-293e0862 | rat and hat rhyme: they end with the same sound.
@@ -3689,6 +3726,7 @@ rub-until-it-shines-5338e3c1 | Rub until it shines.
 rub-your-finger-all-over-the-pizza-to-sp-cc2cce1c | Rub your finger all over the pizza to spread the sauce.
 rub-your-finger-all-over-the-pizza-to-sp-fb489a93 | Rub your finger all over the pizza to sprinkle the cheese.
 run-into-the-wind-1742cbcb | Run into the wind.
+s-f60c4582 | S!
 sam-has-to-speak-in-front-of-the-whole-s-225bbaa5 | Sam has to speak in front of the whole school tomorrow.
 say-come-join-us-fa3170ec | Say "Come join us!".
 say-good-game-1201d9b5 | Say "Good game!".
@@ -3803,6 +3841,7 @@ shorts-aa2f7652 | Shorts.
 shrimp-eat-the-tiny-plants-0c191707 | Shrimp eat the tiny plants.
 sit-together-ca835037 | Sit together.
 sleep-under-the-stars-9fb4feac | Sleep under the stars.
+snail-8afbb84a | Snail!
 snake-and-cake-rhyme-they-end-with-the-s-8c3bfdd0 | snake and cake rhyme: they end with the same sound.
 snake-and-steak-rhyme-they-end-with-the-43e87032 | snake and steak rhyme: they end with the same sound.
 snake-starts-with-sss-0e35dc7f | snake starts with sss!
@@ -4182,6 +4221,7 @@ step-one-has-two-step-two-has-five-step-4688c7b6 | Step one has 2, step two has 
 step-one-has-three-step-two-has-six-step-c5137733 | Step one has 3, step two has 6, step three has 9.
 stop-it-on-the-target-eb8a9c95 | Stop it on the target!
 strawberries-c994c148 | Strawberries.
+strawberry-843a155c | Strawberry!
 sun-starts-with-sss-5c0dad31 | sun starts with sss!
 sunglasses-6e85d6c7 | Sunglasses.
 sunlight-33e09bcb | Sunlight.
@@ -4189,7 +4229,6 @@ super-aim-c3f48c85 | Super aim!
 swipe-all-the-way-across-131866ab | Swipe all the way across!
 swipe-to-cut-it-53d97fdb | Swipe to cut it.
 swipe-your-finger-across-the-pizza-to-cu-cef021f1 | Swipe your finger across the pizza to cut it.
-t-f10c3da3 | T!
 take-eleven-off-08f440ba | Take 11 off.
 take-a-bath-dbff1892 | Take a bath.
 take-a-block-off-007f78e1 | Take a block off.
@@ -4199,6 +4238,7 @@ take-the-kite-to-the-park-f77e3d02 | Take the kite to the park.
 take-the-medicine-9bf6fa33 | Take the medicine.
 take-the-second-number-away-from-the-fir-88e83e87 | Take the second number away from the first.
 take-turns-46c54806 | Take turns.
+tap-one-then-two-then-three-and-see-what-38666901 | Tap 1, then 2, then 3, and see what you draw.
 tap-a-block-to-turn-it-then-drag-it-wher-4c2c7c2f | Tap a block to turn it, then drag it where it fits.
 tap-a-topping-you-like-51c85ce4 | Tap a topping you like.
 tap-its-home-5b30927f | Tap its home.
@@ -4709,7 +4749,7 @@ two-numbers-that-touch-and-make-ten-toge-97407280 | Two numbers that touch and m
 two-numbers-that-touch-and-make-100-toge-09b426bc | Two numbers that touch and make 100 together pop!
 two-numbers-that-touch-and-make-twenty-t-3b6fb882 | Two numbers that touch and make 20 together pop!
 two-slices-ab9ea610 | Two slices!
-u-f00c3c10 | U!
+umbrella-f590e1e5 | Umbrella!
 use-repeat-blocks-you-can-use-one-blocks-ffb73381 | Use repeat blocks: you can use 1 blocks.
 use-repeat-blocks-you-can-use-two-blocks-d91ede23 | Use repeat blocks: you can use 2 blocks.
 use-repeat-blocks-you-can-use-three-bloc-76c9a4b1 | Use repeat blocks: you can use 3 blocks.
@@ -4717,8 +4757,10 @@ use-repeat-blocks-you-can-use-four-block-9c28df9f | Use repeat blocks: you can u
 use-repeat-blocks-you-can-use-five-block-d3a4993b | Use repeat blocks: you can use 5 blocks.
 use-the-facts-you-know-8a2eac1a | Use the facts you know.
 use-the-times-tables-you-know-to-build-t-3a7a39e5 | Use the times tables you know to build the big ones.
+v-f30c40c9 | V!
 vanilla-extract-0a053f21 | Vanilla extract.
 vvv-aah-nnn-430ed679 | vvv, aah, nnn…
+w-f20c3f36 | W!
 wait-for-the-paint-to-dry-15cfb09c | Wait for the paint to dry.
 wait-for-your-turn-df43b08d | Wait for your turn.
 want-to-talk-fits-best-adda7ffc | Want to talk?" fits best.
@@ -4730,6 +4772,7 @@ we-have-everything-d5ac8eba | We have everything!
 we-re-cooking-for-a-party-0bd6013e | We’re cooking for a party!
 welcome-27e17df3 | Welcome!
 well-played-7b97e318 | Well played!
+whale-670001f6 | Whale!
 what-a-bubble-champion-9639c539 | What a bubble champion!
 what-a-tower-7f5f83b1 | What a tower!
 what-comes-first-b9ab5860 | What comes first?
@@ -5527,7 +5570,7 @@ write-the-six-with-your-finger-cb0d4a9d | Write the six with your finger.
 write-the-three-with-your-finger-824a4be5 | Write the three with your finger.
 write-the-two-with-your-finger-97fbf9c3 | Write the two with your finger.
 wuh-eh-buh-781b2e4f | wuh, eh, buh…
-y-fc0c4ef4 | Y!
+x-fd0c5087 | X!
 yogurt-8cd37893 | Yogurt.
 you-both-want-the-red-crayon-22e8e747 | You both want the red crayon.
 you-can-do-this-any-time-you-need-to-fee-5076505d | You can do this any time you need to feel calm.
@@ -5660,9 +5703,11 @@ you-mastered-birthday-cake-3b5e3614 | You mastered Birthday Cake!
 you-mastered-block-tower-da3c486f | You mastered Block Tower!
 you-mastered-bunny-pop-16b1d124 | You mastered Bunny Pop!
 you-mastered-compound-words-45084f89 | You mastered Compound Words!
+you-mastered-connect-the-dots-8d8a8f9a | You mastered Connect the Dots!
 you-mastered-count-to-ten-767585b2 | You mastered Count to 10!
 you-mastered-count-to-five-5e60d703 | You mastered Count to 5!
 you-mastered-divide-within-100-7f8f6510 | You mastered Divide within 100!
+you-mastered-dots-to-twenty-3ca42ed3 | You mastered Dots to 20!
 you-mastered-dress-for-weather-09923e67 | You mastered Dress for Weather!
 you-mastered-fair-play-501ad5fb | You mastered Fair Play!
 you-mastered-feelings-faces-81d812ca | You mastered Feelings Faces!
@@ -5676,6 +5721,7 @@ you-mastered-hot-dogs-663d392b | You mastered Hot Dogs!
 you-mastered-how-would-you-feel-a18b474d | You mastered How Would You Feel?!
 you-mastered-in-their-shoes-eecab8f6 | You mastered In Their Shoes!
 you-mastered-letter-catcher-07241271 | You mastered Letter Catcher!
+you-mastered-letter-dots-2958835f | You mastered Letter Dots!
 you-mastered-letter-hide-and-seek-59740e76 | You mastered Letter Hide and Seek!
 you-mastered-letter-puzzle-af053deb | You mastered Letter Puzzle!
 you-mastered-letter-sounds-e92eb71b | You mastered Letter Sounds!
@@ -5709,6 +5755,7 @@ you-mastered-same-pattern-new-look-7f6c0442 | You mastered Same Pattern, New Loo
 you-mastered-scale-master-9c6ff29d | You mastered Scale Master!
 you-mastered-sh-ch-th-wh-a06df87e | You mastered sh ch th wh!
 you-mastered-sight-words-7a7c7adb | You mastered Sight Words!
+you-mastered-skip-count-dots-89fe3f4f | You mastered Skip Count Dots!
 you-mastered-skip-counting-3f9714b7 | You mastered Skip Counting!
 you-mastered-solid-liquid-gas-87bf26a5 | You mastered Solid, Liquid, Gas!
 you-mastered-sound-catcher-97bd40cc | You mastered Sound Catcher!
@@ -5752,4 +5799,5 @@ your-team-scores-a-goal-2044f0e0 | Your team scores a goal.
 your-teddy-bear-is-lost-56c480b0 | Your teddy bear is lost.
 your-turn-b174e055 | Your turn.
 yum-6c78555a | Yum!
+z-ff0c53ad | Z!
 zoe-spills-juice-on-her-shirt-in-front-o-56aaa5f4 | Zoe spills juice on her shirt in front of everyone.

@@ -4,7 +4,7 @@
 // a wrong hit first), words for 5-6, letter pairs for 7-8. Block Fit with
 // letters for 5-6, and for 7-8 with blocks to turn.
 //   node e2e/letters.mjs <screenshotDir> <width> <height> <label>
-import { PASSED, open, seedPlayers, sleep } from './helpers.mjs';
+import { PASSED, drawAllDots, open, seedPlayers, sleep } from './helpers.mjs';
 
 const [dir, width, height, label] = [process.argv[2] || '.', Number(process.argv[3] || 844), Number(process.argv[4] || 390), process.argv[5] || 'phone'];
 const t = await open({ width, height, label });
@@ -364,5 +364,29 @@ await fillRest(0);
 await results();
 s = await state();
 check('fit 7-8: every letter filled with turned blocks', s.score === s.total, `${s.score}/${s.total}`);
+
+// ---- Letter Dots (ages 5-6): the alphabet in order over two pictures ----
+await toMap();
+await tap('player:Leo');
+await t.waitScene('WorldMap');
+await tap('island:literacy');
+await t.waitScene('Island');
+await sleep(200);
+check('lit-dots is open on Word Woods', (await state()).skills.find((x) => x.id === 'lit-dots').status === 'ready');
+await tap('skill:lit-dots');
+await t.waitScene('ConnectDots');
+await waitFor(() => window.__mathplay.state.step === 'play', null, 8000);
+await sleep(300);
+await t.shot(dir, 'l-dots');
+s = await state();
+check('letter dots: the first picture is a to m', s.labels.join('') === 'abcdefghijklm', s.labels.join(''));
+await tap('dot:0');
+await waitFor(() => window.__mathplay.state.next === 1, null, 4000);
+check('letter dots: a letter dot says its name', (await t.spoken()).at(-1) === 'A!', (await t.spoken()).at(-1));
+await drawAllDots(t);
+await results();
+s = await state();
+check('letter dots: both pictures drawn', s.score === 2 && s.total === 2, `${s.score}/${s.total}`);
+
 
 process.exit(await t.finish());

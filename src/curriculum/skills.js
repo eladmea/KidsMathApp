@@ -28,6 +28,8 @@ export const SKILLS = [
   { id: 'math-pairs', subject: 'math', band: 'sprouts', emoji: '🃏', screen: 'NumberPairs', pairsLevel: 'dots5', prereqs: ['math-count-5'] },
   // Block Fit: cover a digit (here) or a letter (Word Woods) with blocks (`fitLevel`, logic/blockFit.js).
   { id: 'math-block-fit', subject: 'math', band: 'sprouts', emoji: '🧩', screen: 'BlockFit', fitLevel: 'small', prereqs: ['math-write-1-5'] },
+  // Connect the Dots: tap numbered dots in order to draw a picture (`dotsLevel`, logic/connectDots.js).
+  { id: 'math-dots', subject: 'math', band: 'sprouts', emoji: '✏️', screen: 'ConnectDots', dotsLevel: 'ten', prereqs: [] },
   { id: 'math-block-tower', subject: 'math', band: 'sprouts', emoji: '🧱', screen: 'BlockTower', towerLevel: 'small', prereqs: ['math-more-less'] },
 
   // ---- Number Island: Explorers (5-6) ----
@@ -40,6 +42,7 @@ export const SKILLS = [
   { id: 'math-pairs-10', subject: 'math', band: 'explorers', emoji: '🎴', screen: 'NumberPairs', pairsLevel: 'dots10', prereqs: ['math-next-number'] },
   { id: 'math-block-fit-10', subject: 'math', band: 'explorers', emoji: '🔢', screen: 'BlockFit', fitLevel: 'digits', prereqs: [] },
   // Make 10: drop numbers into a jar; two that touch and make the target pop (`tenLevel`, logic/makeTen.js).
+  { id: 'math-dots-20', subject: 'math', band: 'explorers', emoji: '⭐', screen: 'ConnectDots', dotsLevel: 'twenty', prereqs: ['math-next-number'] },
   { id: 'math-make-10', subject: 'math', band: 'explorers', emoji: '🔟', screen: 'MakeTen', tenLevel: 'ten', prereqs: ['math-add-10'] },
   { id: 'math-block-tower-10', subject: 'math', band: 'explorers', emoji: '🗼', screen: 'BlockTower', towerLevel: 'big', prereqs: ['math-bigger-number'] },
 
@@ -53,6 +56,7 @@ export const SKILLS = [
   { id: 'math-number-line-100', subject: 'math', band: 'builders', emoji: '🪂', generator: 'number-line-100', prereqs: ['math-number-line-10'] },
   // Balance Scale: make both pans weigh the same (`scaleLevel`, logic/balanceScale.js).
   { id: 'math-pairs-words', subject: 'math', band: 'builders', emoji: '🔠', screen: 'NumberPairs', pairsLevel: 'words', prereqs: [] },
+  { id: 'math-dots-skip', subject: 'math', band: 'builders', emoji: '🌟', screen: 'ConnectDots', dotsLevel: 'skip', prereqs: ['math-skip-count'] },
   { id: 'math-make-20', subject: 'math', band: 'builders', emoji: '🫙', screen: 'MakeTen', tenLevel: 'twenty', prereqs: ['math-add-20'] },
   { id: 'math-make-100', subject: 'math', band: 'builders', emoji: '💯', screen: 'MakeTen', tenLevel: 'hundred', prereqs: ['math-add-100'] },
   { id: 'math-balance', subject: 'math', band: 'builders', emoji: '⚖️', screen: 'BalanceScale', scaleLevel: 'sum', prereqs: ['math-add-20'] },
@@ -78,6 +82,7 @@ export const SKILLS = [
   { id: 'lit-letter-sounds', subject: 'literacy', band: 'explorers', emoji: '🔤', generator: 'letter-sounds', prereqs: ['lit-first-sound'] },
   { id: 'lit-sight-words', subject: 'literacy', band: 'explorers', emoji: '👀', generator: 'sight-words', prereqs: [] },
   { id: 'lit-catch-word', subject: 'literacy', band: 'explorers', emoji: '⚾', screen: 'LetterCatcher', catchLevel: 'word', prereqs: ['lit-letter-sounds'] },
+  { id: 'lit-dots', subject: 'literacy', band: 'explorers', emoji: '🖊️', screen: 'ConnectDots', dotsLevel: 'letters', prereqs: [] },
   { id: 'lit-block-fit', subject: 'literacy', band: 'explorers', emoji: '🔡', screen: 'BlockFit', fitLevel: 'letters', prereqs: ['lit-letter-sounds'] },
   { id: 'lit-word-builder', subject: 'literacy', band: 'explorers', emoji: '🧱', generator: 'word-builder', prereqs: ['lit-letter-sounds'] },
   { id: 'lit-digraphs', subject: 'literacy', band: 'builders', emoji: '🚢', generator: 'digraph-starts', prereqs: [] },
@@ -144,7 +149,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));

@@ -6,9 +6,10 @@
 // island (a miss, a memory slip, number words) and from the Games list against
 // a friend and the buddy. Block Fit with digits (ages 3-4 and 5-6). Make 10
 // (ages 5-6: a drop that makes no pair, pairs that pop, a whole round) and
-// Make 20 (ages 7-8).
+// Make 20 (ages 7-8). Connect the Dots for ages 3-4 (a wrong dot, a finger
+// sliding from dot to dot, a whole round) and skip counting (ages 7-8).
 //   node e2e/numbers.mjs <screenshotDir> <width> <height> <label>
-import { PASSED, open, seedPlayers, sleep } from './helpers.mjs';
+import { PASSED, drawAllDots, open, seedPlayers, sleep } from './helpers.mjs';
 
 const [dir, width, height, label] = [process.argv[2] || '.', Number(process.argv[3] || 844), Number(process.argv[4] || 390), process.argv[5] || 'phone'];
 const t = await open({ width, height, label });
@@ -18,7 +19,7 @@ const results = () => waitFor(() => window.__mathplay.scene === 'Results' && win
 await seedPlayers(
   t,
   [{ name: 'Mia', age: 4, avatar: '🦁' }, { name: 'Leo', age: 6, avatar: '🐯' }, { name: 'Sam', age: 8, avatar: '🦊' }, { name: 'Ada', age: 10, avatar: '🦉' }],
-  { Mia: { 'math-more-less': PASSED, 'math-count-5': PASSED, 'math-write-1-5': PASSED }, Leo: { 'math-bigger-number': PASSED, 'math-add-10': PASSED }, Sam: { 'math-add-20': PASSED }, Ada: { 'math-mult-10': PASSED } },
+  { Mia: { 'math-more-less': PASSED, 'math-count-5': PASSED, 'math-write-1-5': PASSED }, Leo: { 'math-bigger-number': PASSED, 'math-add-10': PASSED }, Sam: { 'math-add-20': PASSED, 'math-skip-count': PASSED }, Ada: { 'math-mult-10': PASSED } },
   '?fast'
 );
 await t.waitScene('Profiles');
@@ -535,4 +536,52 @@ if (s.popColumns.length) {
   await dropNext();
   check('make 20: a number dropped by its partner pops', (await state()).made >= 1);
 }
+await tap('back');
+await t.waitScene('Island');
+await tap('back');
+await t.waitScene('WorldMap');
+
+// ---- Connect the Dots (ages 3-4) ----
+await openSkill('Mia', 'math-dots', 'ConnectDots');
+await waitFor(() => window.__mathplay.state.step === 'play', null, 8000);
+await sleep(300);
+await t.shot(dir, 'n-dots');
+s = await state();
+check('dots 3-4: ten dots numbered 1 to 10', s.labels.join(',') === '1,2,3,4,5,6,7,8,9,10' && s.total === 4, s.labels.join(','));
+await tap('dot:0');
+await waitFor(() => window.__mathplay.state.next === 1, null, 4000);
+await tap('dot:3');
+await waitFor(() => window.__mathplay.state.misses === 1, null, 4000);
+s = await state();
+{
+  const spoken = await t.spoken();
+  check('dots: a dot out of order does not join, and the one to find is said', s.next === 1 && spoken.at(-1) === '2', spoken.slice(-2).join(' | '));
+}
+{
+  // A finger slides from dot 2 to dot 3: both join.
+  const [a, b] = [await t.box('dot:1'), await t.box('dot:2')];
+  await t.page.mouse.move(a.x + a.width / 2, a.y + a.height / 2);
+  await t.page.mouse.down();
+  await t.page.mouse.move(b.x + b.width / 2, b.y + b.height / 2, { steps: 10 });
+  await t.page.mouse.up();
+  await waitFor(() => window.__mathplay.state.next === 3, null, 4000);
+  check('dots: sliding a finger from dot to dot joins them', true);
+}
+{
+  const shown = await drawAllDots(t);
+  check('dots: each finished picture is named', shown.length === 4 && shown.every((line) => /^Look what you drew! .+!$/.test(line)), shown.join(' | '));
+}
+await results();
+s = await state();
+check('dots 3-4: a point for each picture drawn without a wrong dot', s.score === 3 && s.total === 4, `${s.score}/${s.total}`);
+await tap('map');
+await t.waitScene('Island');
+await tap('back');
+await t.waitScene('WorldMap');
+
+// ---- Skip Count Dots (ages 7-8) ----
+await openSkill('Sam', 'math-dots-skip', 'ConnectDots');
+await waitFor(() => window.__mathplay.state.step === 'play', null, 8000);
+s = await state();
+check('dots 7-8: the first picture counts by twos', s.labels.slice(0, 3).join(',') === '2,4,6' && s.labels.length === 15, s.labels.join(','));
 process.exit(await t.finish());
