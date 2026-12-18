@@ -59,6 +59,8 @@ export const SKILLS = [
   { id: 'math-dots-skip', subject: 'math', band: 'builders', emoji: '🌟', screen: 'ConnectDots', dotsLevel: 'skip', prereqs: ['math-skip-count'] },
   { id: 'math-make-20', subject: 'math', band: 'builders', emoji: '🫙', screen: 'MakeTen', tenLevel: 'twenty', prereqs: ['math-add-20'] },
   { id: 'math-make-100', subject: 'math', band: 'builders', emoji: '💯', screen: 'MakeTen', tenLevel: 'hundred', prereqs: ['math-add-100'] },
+  // Number Defense: build times-table towers to stop numbered bugs (`defenseLevel`, logic/numberDefense.js).
+  { id: 'math-defense', subject: 'math', band: 'builders', emoji: '🏰', screen: 'NumberDefense', defenseLevel: 'twoFive', prereqs: ['math-mult-2-5-10'] },
   { id: 'math-balance', subject: 'math', band: 'builders', emoji: '⚖️', screen: 'BalanceScale', scaleLevel: 'sum', prereqs: ['math-add-20'] },
 
   // ---- Number Island: Masters (9-10) ----
@@ -67,6 +69,7 @@ export const SKILLS = [
   { id: 'math-mult-12', subject: 'math', band: 'masters', emoji: '🚀', generator: 'mult-12', prereqs: ['math-mult-10'] },
   { id: 'math-div-12', subject: 'math', band: 'masters', emoji: '🪐', generator: 'div-12', prereqs: ['math-div-10', 'math-mult-12'] },
   { id: 'math-number-line-1000', subject: 'math', band: 'masters', emoji: '🪂', generator: 'number-line-1000', prereqs: ['math-number-line-100'] },
+  { id: 'math-defense-tables', subject: 'math', band: 'masters', emoji: '🛡️', screen: 'NumberDefense', defenseLevel: 'tables', prereqs: ['math-mult-10'] },
   { id: 'math-balance-times', subject: 'math', band: 'masters', emoji: '🏋️', screen: 'BalanceScale', scaleLevel: 'times', prereqs: ['math-mult-10'] },
 
   // ---- Word Woods ----
@@ -149,7 +152,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));

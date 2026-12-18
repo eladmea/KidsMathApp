@@ -432,6 +432,7 @@ blue-square-f0bea580 | Blue square.
 boop-the-bunny-49622882 | Boop the bunny!
 bucket-f3788f37 | bucket
 bug-73d58d75 | bug
+bugs-are-marching-to-the-castle-b989af83 | Bugs are marching to the castle!
 bunny-feels-scared-2e8728e6 | Bunny feels scared.
 bunny-pop-fa1f3278 | Bunny Pop.
 c-e60c2c52 | C!
@@ -528,6 +529,7 @@ life-cycles-4e37fd2e | Life Cycles.
 lion-feels-angry-34cb269b | Lion feels angry.
 logic-grids-061b472c | Logic Grids.
 lollipop-89ceec8a | lollipop
+look-at-the-numbers-coming-then-tap-go-1986b33d | Look at the numbers coming, then tap Go!
 make-the-scale-balance-323e53a6 | Make the scale balance!
 map-dfa2efb1 | map
 monkey-feels-sad-2c8cc859 | Monkey feels sad.
@@ -535,6 +537,7 @@ more-patterns-b1c337cb | More Patterns.
 my-amazing-body-840d4b94 | My Amazing Body.
 my-eyes-keep-closing-557b2ca7 | My eyes keep closing.
 nice-1231a1fc | Nice!
+number-defense-067208ec | Number Defense.
 number-line-drop-100-c2fea9c8 | Number Line Drop: 100.
 number-line-drop-1000-eee59168 | Number Line Drop: 1000.
 number-line-drop-7aa27933 | Number Line Drop.
@@ -739,6 +742,7 @@ t-f10c3da3 | T!
 take-ten-off-cb7ada80 | Take 10 off.
 take-away-within-ten-04513ffc | Take Away within 10.
 tall-tower-a7a532d7 | Tall Tower.
+tap-a-stone-to-build-a-tower-f67f1c1b | Tap a stone to build a tower.
 tap-the-animals-d6a6c0f0 | Tap the animals!
 tap-where-one-goes-on-the-line-fe7ae549 | Tap where 1 goes on the line.
 tap-where-two-goes-on-the-line-7404c13f | Tap where 2 goes on the line.
@@ -785,6 +789,7 @@ there-were-four-dots-8a5e322a | There were 4 dots.
 there-were-five-dots-8982b652 | There were 5 dots.
 times-two-five-ten-4dc56156 | Times 2, 5 & 10.
 times-means-groups-of-57f1c97e | Times means groups of.
+times-table-defense-61606c99 | Times Table Defense.
 times-tables-to-ten-61b291e4 | Times Tables to 10.
 to-build-a-stable-tower-put-the-big-bloc-50e4258e | To build a stable tower, put the big blocks at the bottom.
 train-78556c69 | train
@@ -1050,6 +1055,9 @@ ten-and-90-make-100-1c4bd54b | 10 and 90 make 100!
 ten-goes-here-the-line-runs-from-zero-to-35adae99 | 10 goes here: the line runs from 0 to 100.
 ten-groups-of-eleven-make-110-86449346 | 10 groups of 11 make 110.
 ten-groups-of-twelve-make-120-ca521e89 | 10 groups of 12 make 120.
+ten-is-ten-times-one-91b30271 | 10 is 10 times 1!
+ten-is-two-times-five-91543160 | 10 is 2 times 5!
+ten-is-five-times-two-187e305c | 10 is 5 times 2!
 ten-is-the-bigger-number-14e7988e | 10 is the bigger number.
 ten-minus-one-is-nine-dfa3b3e8 | 10 minus 1 is 9!
 ten-minus-ten-is-zero-099529b5 | 10 minus 10 is 0!
@@ -1063,6 +1071,9 @@ ten-sixteen-22-28-db034866 | 10, 16, 22, 28.
 ten-seventeen-24-31-fe133b4b | 10, 17, 24, 31.
 ten-nineteen-28-37-d5e110c0 | 10, 19, 28, 37.
 100-grams-f646088c | 100 grams.
+100-is-ten-times-ten-4e571112 | 100 is 10 times 10!
+100-is-two-times-50-dedc5405 | 100 is 2 times 50!
+100-is-five-times-twenty-7a3c200b | 100 is 5 times 20!
 100-is-the-bigger-number-2a6ac656 | 100 is the bigger number.
 eleven-and-nine-make-twenty-484794f4 | 11 and 9 make 20!
 eleven-goes-here-the-line-runs-from-zero-6229ed55 | 11 goes here: the line runs from 0 to 100.
@@ -1098,6 +1109,9 @@ twelve-groups-of-six-make-72-eb8b8ca6 | 12 groups of 6 make 72.
 twelve-groups-of-seven-make-84-385be9ca | 12 groups of 7 make 84.
 twelve-groups-of-eight-make-96-f37dabf3 | 12 groups of 8 make 96.
 twelve-groups-of-nine-make-108-6827baec | 12 groups of 9 make 108.
+twelve-is-two-times-six-2e940398 | 12 is 2 times 6!
+twelve-is-three-times-four-c1b28c06 | 12 is 3 times 4!
+twelve-is-four-times-three-a24998fa | 12 is 4 times 3!
 twelve-is-the-bigger-number-b0bed6ee | 12 is the bigger number.
 twelve-minus-one-is-eleven-0aff6ced | 12 minus 1 is 11!
 twelve-minus-ten-is-two-d9a97fcb | 12 minus 10 is 2!
@@ -1132,6 +1146,8 @@ thirteen-25-37-49-c6e0169e | 13, 25, 37, 49.
 130-793aacb7 | 130
 fourteen-and-six-make-twenty-5f741617 | 14 and 6 make 20!
 fourteen-goes-here-the-line-runs-from-ze-33e9df12 | 14 goes here: the line runs from 0 to 100.
+fourteen-is-two-times-seven-569aee7a | 14 is 2 times 7!
+fourteen-is-seven-times-two-2e9e0522 | 14 is 7 times 2!
 fourteen-is-the-bigger-number-3288974d | 14 is the bigger number.
 fourteen-minus-one-is-thirteen-a0c7409e | 14 minus 1 is 13!
 fourteen-minus-ten-is-four-519506b6 | 14 minus 10 is 4!
@@ -1149,6 +1165,8 @@ fourteen-26-38-50-c0cedbef | 14, 26, 38, 50.
 fifteen-and-five-make-twenty-772dbdaa | 15 and 5 make 20!
 fifteen-and-85-make-100-d98b6a13 | 15 and 85 make 100!
 fifteen-goes-here-the-line-runs-from-zer-454881c7 | 15 goes here: the line runs from 0 to 100.
+fifteen-is-three-times-five-7651e660 | 15 is 3 times 5!
+fifteen-is-five-times-three-40ab8b78 | 15 is 5 times 3!
 fifteen-is-the-bigger-number-3ad2d7a8 | 15 is the bigger number.
 fifteen-minus-one-is-fourteen-a940672a | 15 minus 1 is 14!
 fifteen-minus-ten-is-five-f002dd59 | 15 minus 10 is 5!
@@ -1166,6 +1184,8 @@ fifteen-27-39-51-a8db5b0f | 15, 27, 39, 51.
 150-grams-0f6eee85 | 150 grams.
 sixteen-and-four-make-twenty-65bd8c55 | 16 and 4 make 20!
 sixteen-goes-here-the-line-runs-from-zer-16b140c4 | 16 goes here: the line runs from 0 to 100.
+sixteen-is-two-times-eight-11ebfbae | 16 is 2 times 8!
+sixteen-is-four-times-four-f15bb9ab | 16 is 4 times 4!
 sixteen-is-the-bigger-number-69723bc3 | 16 is the bigger number.
 sixteen-minus-one-is-fifteen-693cc448 | 16 minus 1 is 15!
 sixteen-minus-ten-is-six-8bab03f0 | 16 minus 10 is 6!
@@ -1193,6 +1213,9 @@ seventeen-28-39-50-b700da35 | 17, 28, 39, 50.
 seventeen-29-41-53-e24c2136 | 17, 29, 41, 53.
 eighteen-and-two-make-twenty-2b73bfa4 | 18 and 2 make 20!
 eighteen-goes-here-the-line-runs-from-ze-8ad25e65 | 18 goes here: the line runs from 0 to 100.
+eighteen-is-two-times-nine-71210504 | 18 is 2 times 9!
+eighteen-is-three-times-six-675680ca | 18 is 3 times 6!
+eighteen-is-nine-times-two-3e4c4230 | 18 is 9 times 2!
 eighteen-is-the-bigger-number-cc7f95ea | 18 is the bigger number.
 eighteen-minus-one-is-seventeen-d5a7588d | 18 minus 1 is 17!
 eighteen-minus-ten-is-eight-b1ccb09a | 18 minus 10 is 8!
@@ -1223,6 +1246,7 @@ two-corn-777e9791 | 2 corn!
 two-dots-58031c0f | 2 dots
 two-goes-here-the-line-runs-from-zero-to-189cca06 | 2 goes here: the line runs from 0 to 10.
 two-goes-here-the-line-runs-from-zero-to-f80c30aa | 2 goes here: the line runs from 0 to 100.
+two-is-two-times-one-add39a4b | 2 is 2 times 1!
 two-is-the-bigger-number-e6063e15 | 2 is the bigger number.
 two-minus-one-is-one-0b48f48f | 2 minus 1 is 1!
 two-minus-two-is-zero-3fb8dc25 | 2 minus 2 is 0!
@@ -1235,6 +1259,10 @@ two-four-eight-sixteen-046f939c | 2, 4, 8, 16.
 two-five-four-seven-six-231645b4 | 2, 5, 4, 7, 6.
 twenty-and-80-make-100-4cea5008 | 20 and 80 make 100!
 twenty-goes-here-the-line-runs-from-zero-7bf3f84d | 20 goes here: the line runs from 0 to 100.
+twenty-is-ten-times-two-fac3067f | 20 is 10 times 2!
+twenty-is-two-times-ten-b7dbccd3 | 20 is 2 times 10!
+twenty-is-four-times-five-36db0cd6 | 20 is 4 times 5!
+twenty-is-five-times-four-d7c6242a | 20 is 5 times 4!
 twenty-is-the-bigger-number-011c2d62 | 20 is the bigger number.
 twenty-minus-one-is-nineteen-82a6bd70 | 20 minus 1 is 19!
 twenty-minus-ten-is-ten-ef6007be | 20 minus 10 is 10!
@@ -1247,6 +1275,8 @@ twenty-plus-five-is-25-12a5b159 | 20 plus 5 is 25!
 twenty-31-42-53-0530bf26 | 20, 31, 42, 53.
 twenty-32-44-56-c7f48f2e | 20, 32, 44, 56.
 21-goes-here-the-line-runs-from-zero-to-7bef2c41 | 21 goes here: the line runs from 0 to 100.
+21-is-three-times-seven-2f45e59b | 21 is 3 times 7!
+21-is-seven-times-three-f2f3f02f | 21 is 7 times 3!
 21-is-the-bigger-number-1c89f326 | 21 is the bigger number.
 21-minus-one-is-twenty-a792b1ed | 21 minus 1 is 20!
 21-minus-ten-is-eleven-861a460e | 21 minus 10 is 11!
@@ -1278,6 +1308,8 @@ twenty-32-44-56-c7f48f2e | 20, 32, 44, 56.
 23-plus-two-is-25-cb27b775 | 23 plus 2 is 25!
 23-plus-five-is-28-6cdce0a0 | 23 plus 5 is 28!
 24-goes-here-the-line-runs-from-zero-to-17a3879c | 24 goes here: the line runs from 0 to 100.
+24-is-three-times-eight-9c927644 | 24 is 3 times 8!
+24-is-four-times-six-3c064a95 | 24 is 4 times 6!
 24-is-the-bigger-number-586916ab | 24 is the bigger number.
 24-minus-one-is-23-026f9df8 | 24 minus 1 is 23!
 24-minus-ten-is-fourteen-95e4bcb8 | 24 minus 10 is 14!
@@ -1289,6 +1321,7 @@ twenty-32-44-56-c7f48f2e | 20, 32, 44, 56.
 24-plus-five-is-29-5b7ff086 | 24 plus 5 is 29!
 25-and-75-make-100-381b9a28 | 25 and 75 make 100!
 25-goes-here-the-line-runs-from-zero-to-1a0cf2f5 | 25 goes here: the line runs from 0 to 100.
+25-is-five-times-five-bf4dd2aa | 25 is 5 times 5!
 25-is-the-bigger-number-4ba263ba | 25 is the bigger number.
 25-milliliters-8094f5a2 | 25 milliliters.
 25-minus-one-is-24-47a5f562 | 25 minus 1 is 24!
@@ -1310,6 +1343,8 @@ twenty-32-44-56-c7f48f2e | 20, 32, 44, 56.
 26-plus-two-is-28-bbd03f67 | 26 plus 2 is 28!
 26-plus-five-is-31-de17f2b5 | 26 plus 5 is 31!
 27-goes-here-the-line-runs-from-zero-to-e5883a13 | 27 goes here: the line runs from 0 to 100.
+27-is-three-times-nine-07b44624 | 27 is 3 times 9!
+27-is-nine-times-three-4f0134cc | 27 is 9 times 3!
 27-is-the-bigger-number-2fb31324 | 27 is the bigger number.
 27-minus-one-is-26-dd2fe106 | 27 minus 1 is 26!
 27-minus-ten-is-seventeen-f00ed3de | 27 minus 10 is 17!
@@ -1320,6 +1355,8 @@ twenty-32-44-56-c7f48f2e | 20, 32, 44, 56.
 27-plus-two-is-29-302fa375 | 27 plus 2 is 29!
 27-plus-five-is-32-7499e7a7 | 27 plus 5 is 32!
 28-goes-here-the-line-runs-from-zero-to-dfa500e0 | 28 goes here: the line runs from 0 to 100.
+28-is-four-times-seven-ccf5ecfc | 28 is 4 times 7!
+28-is-seven-times-four-9b7cda2a | 28 is 7 times 4!
 28-is-the-bigger-number-0ef7ebbf | 28 is the bigger number.
 28-minus-one-is-27-fccfebd0 | 28 minus 1 is 27!
 28-minus-ten-is-eighteen-cd1d9255 | 28 minus 10 is 18!
@@ -1376,6 +1413,10 @@ three-six-twelve-24-d8d40aaa | 3, 6, 12, 24.
 three-six-five-eight-seven-7e3bf373 | 3, 6, 5, 8, 7.
 30-and-70-make-100-85f0a5fb | 30 and 70 make 100!
 30-goes-here-the-line-runs-from-zero-to-d13cbfc3 | 30 goes here: the line runs from 0 to 100.
+30-is-ten-times-three-6823b7af | 30 is 10 times 3!
+30-is-two-times-fifteen-760fe793 | 30 is 2 times 15!
+30-is-three-times-ten-e99b9dab | 30 is 3 times 10!
+30-is-five-times-six-23552974 | 30 is 5 times 6!
 30-is-the-bigger-number-360c33d4 | 30 is the bigger number.
 30-minus-ten-is-twenty-89ba7b80 | 30 minus 10 is 20!
 30-minus-two-is-28-2cd833aa | 30 minus 2 is 28!
@@ -1392,6 +1433,7 @@ three-six-five-eight-seven-7e3bf373 | 3, 6, 5, 8, 7.
 31-plus-two-is-33-be54d583 | 31 plus 2 is 33!
 31-plus-five-is-36-ed8e4fc0 | 31 plus 5 is 36!
 32-goes-here-the-line-runs-from-zero-to-907143a5 | 32 goes here: the line runs from 0 to 100.
+32-is-four-times-eight-c211de81 | 32 is 4 times 8!
 32-is-the-bigger-number-21abc52a | 32 is the bigger number.
 32-minus-ten-is-22-e983d17f | 32 minus 10 is 22!
 32-minus-two-is-30-6a73cea5 | 32 minus 2 is 30!
@@ -1417,6 +1459,8 @@ three-six-five-eight-seven-7e3bf373 | 3, 6, 5, 8, 7.
 34-plus-five-is-39-e85154e6 | 34 plus 5 is 39!
 35-and-65-make-100-95610aea | 35 and 65 make 100!
 35-goes-here-the-line-runs-from-zero-to-0284d8f6 | 35 goes here: the line runs from 0 to 100.
+35-is-five-times-seven-b733cac2 | 35 is 5 times 7!
+35-is-seven-times-five-76793b9c | 35 is 7 times 5!
 35-is-the-bigger-number-a176e441 | 35 is the bigger number.
 35-minus-ten-is-25-49a097cf | 35 minus 10 is 25!
 35-minus-two-is-33-f12a6fc5 | 35 minus 2 is 33!
@@ -1425,6 +1469,9 @@ three-six-five-eight-seven-7e3bf373 | 3, 6, 5, 8, 7.
 35-plus-two-is-37-bca4aae3 | 35 plus 2 is 37!
 35-plus-five-is-40-5659d269 | 35 plus 5 is 40!
 36-goes-here-the-line-runs-from-zero-to-046dea31 | 36 goes here: the line runs from 0 to 100.
+36-is-three-times-twelve-2e2ac463 | 36 is 3 times 12!
+36-is-four-times-nine-50e1c44a | 36 is 4 times 9!
+36-is-nine-times-four-c7bdbe2e | 36 is 9 times 4!
 36-is-the-bigger-number-17e04656 | 36 is the bigger number.
 36-minus-ten-is-26-999e58a7 | 36 minus 10 is 26!
 36-minus-two-is-34-8b09dc8d | 36 minus 2 is 34!
@@ -1485,6 +1532,7 @@ four-groups-of-six-make-24-f7df1648 | 4 groups of 6 make 24.
 four-groups-of-seven-make-28-b5172435 | 4 groups of 7 make 28.
 four-groups-of-eight-make-32-a85ba1b4 | 4 groups of 8 make 32.
 four-groups-of-nine-make-36-68519a53 | 4 groups of 9 make 36.
+four-is-two-times-two-cd3a7071 | 4 is 2 times 2!
 four-is-the-bigger-number-e7391351 | 4 is the bigger number.
 four-ladybugs-is-more-than-one-ladybug-f7be1692 | 4 ladybugs is more than 1 ladybug.
 four-ladybugs-is-more-than-two-ladybugs-29f46b01 | 4 ladybugs is more than 2 ladybugs.
@@ -1503,6 +1551,10 @@ four-eight-twelve-sixteen-3400207f | 4, 8, 12, 16.
 four-nine-sixteen-25-d79f6dec | 4, 9, 16, 25.
 40-and-60-make-100-53ce43e7 | 40 and 60 make 100!
 40-goes-here-the-line-runs-from-zero-to-00f46a2a | 40 goes here: the line runs from 0 to 100.
+40-is-ten-times-four-17fab95e | 40 is 10 times 4!
+40-is-two-times-twenty-4252b06c | 40 is 2 times 20!
+40-is-four-times-ten-274fc7ec | 40 is 4 times 10!
+40-is-five-times-eight-e2dc5388 | 40 is 5 times 8!
 40-is-the-bigger-number-08627f95 | 40 is the bigger number.
 40-minus-ten-is-30-b690716d | 40 minus 10 is 30!
 40-minus-two-is-38-0cd51348 | 40 minus 2 is 38!
@@ -1519,6 +1571,8 @@ four-nine-sixteen-25-d79f6dec | 4, 9, 16, 25.
 41-plus-two-is-43-cba4ad15 | 41 plus 2 is 43!
 41-plus-five-is-46-9f144170 | 41 plus 5 is 46!
 42-goes-here-the-line-runs-from-zero-to-e44075ec | 42 goes here: the line runs from 0 to 100.
+42-is-three-times-fourteen-56104fed | 42 is 3 times 14!
+42-is-seven-times-six-bda4c7a6 | 42 is 7 times 6!
 42-is-the-bigger-number-4496bf3b | 42 is the bigger number.
 42-minus-ten-is-32-a991ea21 | 42 minus 10 is 32!
 42-minus-two-is-40-114c627d | 42 minus 2 is 40!
@@ -1544,6 +1598,9 @@ four-nine-sixteen-25-d79f6dec | 4, 9, 16, 25.
 44-plus-five-is-49-7279610e | 44 plus 5 is 49!
 45-and-55-make-100-621e32b4 | 45 and 55 make 100!
 45-goes-here-the-line-runs-from-zero-to-261ead0f | 45 goes here: the line runs from 0 to 100.
+45-is-three-times-fifteen-bd6e9ad9 | 45 is 3 times 15!
+45-is-five-times-nine-7ec09338 | 45 is 5 times 9!
+45-is-nine-times-five-13619588 | 45 is 9 times 5!
 45-is-the-bigger-number-3211e9a0 | 45 is the bigger number.
 45-minus-ten-is-35-bb85bcf1 | 45 minus 10 is 35!
 45-minus-two-is-43-5d097e71 | 45 minus 2 is 43!
@@ -1576,6 +1633,7 @@ four-nine-sixteen-25-d79f6dec | 4, 9, 16, 25.
 48-plus-two-is-50-f49c1998 | 48 plus 2 is 50!
 48-plus-five-is-53-404ec6e5 | 48 plus 5 is 53!
 49-goes-here-the-line-runs-from-zero-to-8965004b | 49 goes here: the line runs from 0 to 100.
+49-is-seven-times-seven-950f4140 | 49 is 7 times 7!
 49-is-the-bigger-number-d6c2826c | 49 is the bigger number.
 49-minus-ten-is-39-fbf9ab81 | 49 minus 10 is 39!
 49-minus-two-is-47-ed9ae4f9 | 49 minus 2 is 47!
@@ -1611,6 +1669,7 @@ five-goes-here-the-line-runs-from-zero-t-bf1aa6ea | 5 goes here: the line runs f
 five-goes-here-the-line-runs-from-zero-t-2b20c636 | 5 goes here: the line runs from 0 to 100.
 five-groups-of-eleven-make-55-ac83b0c9 | 5 groups of 11 make 55.
 five-groups-of-twelve-make-60-9ea00d49 | 5 groups of 12 make 60.
+five-is-five-times-one-da00e32b | 5 is 5 times 1!
 five-is-the-bigger-number-97643b81 | 5 is the bigger number.
 five-ladybugs-is-more-than-one-ladybug-bb350ec2 | 5 ladybugs is more than 1 ladybug.
 five-ladybugs-is-more-than-two-ladybugs-03457c31 | 5 ladybugs is more than 2 ladybugs.
@@ -1631,6 +1690,9 @@ five-eight-seven-ten-nine-d73a5438 | 5, 8, 7, 10, 9.
 five-nine-thirteen-seventeen-6f06eb67 | 5, 9, 13, 17.
 50-and-50-make-100-ce42317b | 50 and 50 make 100!
 50-goes-here-the-line-runs-from-zero-to-bc2f8ff5 | 50 goes here: the line runs from 0 to 100.
+50-is-ten-times-five-6a2158ef | 50 is 10 times 5!
+50-is-two-times-25-166a8f4d | 50 is 2 times 25!
+50-is-five-times-ten-36ebf551 | 50 is 5 times 10!
 50-is-the-bigger-number-d727f0ba | 50 is the bigger number.
 50-minus-ten-is-40-03afca23 | 50 minus 10 is 40!
 50-minus-two-is-48-69074302 | 50 minus 2 is 48!
@@ -1663,6 +1725,8 @@ five-nine-thirteen-seventeen-6f06eb67 | 5, 9, 13, 17.
 53-plus-two-is-55-f92616cf | 53 plus 2 is 55!
 53-plus-five-is-58-8195ad1c | 53 plus 5 is 58!
 54-goes-here-the-line-runs-from-zero-to-1e11c941 | 54 goes here: the line runs from 0 to 100.
+54-is-three-times-eighteen-75dec477 | 54 is 3 times 18!
+54-is-nine-times-six-21ddcc3e | 54 is 9 times 6!
 54-is-the-bigger-number-a80f8026 | 54 is the bigger number.
 54-minus-ten-is-44-e939fd9b | 54 minus 10 is 44!
 54-minus-two-is-52-5e0687ad | 54 minus 2 is 52!
@@ -1680,6 +1744,8 @@ five-nine-thirteen-seventeen-6f06eb67 | 5, 9, 13, 17.
 55-plus-two-is-57-95a0b7a3 | 55 plus 2 is 57!
 55-plus-five-is-60-5294d571 | 55 plus 5 is 60!
 56-goes-here-the-line-runs-from-zero-to-d1b5dc7f | 56 goes here: the line runs from 0 to 100.
+56-is-four-times-fourteen-21c04c18 | 56 is 4 times 14!
+56-is-seven-times-eight-8597f626 | 56 is 7 times 8!
 56-is-the-bigger-number-781819d0 | 56 is the bigger number.
 56-minus-ten-is-46-1bee6c23 | 56 minus 10 is 46!
 56-minus-two-is-54-757ccf5d | 56 minus 2 is 54!
@@ -1748,6 +1814,8 @@ six-groups-of-twelve-make-72-f74fe9fc | 6 groups of 12 make 72.
 six-groups-of-two-make-twelve-2c3d732b | 6 groups of 2 make 12.
 six-groups-of-three-make-eighteen-fc3222c5 | 6 groups of 3 make 18.
 six-groups-of-four-make-24-efdb3222 | 6 groups of 4 make 24.
+six-is-two-times-three-01569801 | 6 is 2 times 3!
+six-is-three-times-two-c99269d5 | 6 is 3 times 2!
 six-is-the-bigger-number-b26293c3 | 6 is the bigger number.
 six-ladybugs-is-more-than-one-ladybug-980a44b4 | 6 ladybugs is more than 1 ladybug.
 six-ladybugs-is-more-than-two-ladybugs-cbdda29b | 6 ladybugs is more than 2 ladybugs.
@@ -1770,6 +1838,9 @@ six-twelve-eighteen-24-7f32c2f5 | 6, 12, 18, 24.
 six-nine-eight-eleven-ten-1f0a1284 | 6, 9, 8, 11, 10.
 60-and-40-make-100-01861e3f | 60 and 40 make 100!
 60-goes-here-the-line-runs-from-zero-to-e31f2bd4 | 60 goes here: the line runs from 0 to 100.
+60-is-ten-times-six-ceec1bd4 | 60 is 10 times 6!
+60-is-two-times-30-08718110 | 60 is 2 times 30!
+60-is-five-times-twelve-b9de683a | 60 is 5 times 12!
 60-is-the-bigger-number-9b644413 | 60 is the bigger number.
 60-milliliters-20f905a5 | 60 milliliters.
 60-minus-ten-is-50-14d54015 | 60 minus 10 is 50!
@@ -1795,6 +1866,9 @@ six-nine-eight-eleven-ten-1f0a1284 | 6, 9, 8, 11, 10.
 62-plus-two-is-64-6a58b4bf | 62 plus 2 is 64!
 62-plus-five-is-67-877741ae | 62 plus 5 is 67!
 63-goes-here-the-line-runs-from-zero-to-be204d6b | 63 goes here: the line runs from 0 to 100.
+63-is-three-times-21-46b3d019 | 63 is 3 times 21!
+63-is-seven-times-nine-de7a9b4f | 63 is 7 times 9!
+63-is-nine-times-seven-d09d7d49 | 63 is 9 times 7!
 63-is-the-bigger-number-c52f668c | 63 is the bigger number.
 63-minus-ten-is-53-b7c4dd59 | 63 minus 10 is 53!
 63-minus-two-is-61-daddf851 | 63 minus 2 is 61!
@@ -1918,6 +1992,10 @@ seven-thirteen-nineteen-25-72ad3e0c | 7, 13, 19, 25.
 seven-fourteen-21-28-0f9ceea7 | 7, 14, 21, 28.
 70-and-30-make-100-b752e5cb | 70 and 30 make 100!
 70-goes-here-the-line-runs-from-zero-to-7034b01f | 70 goes here: the line runs from 0 to 100.
+70-is-ten-times-seven-5edb73b6 | 70 is 10 times 7!
+70-is-two-times-35-92e254de | 70 is 2 times 35!
+70-is-five-times-fourteen-c1ecc130 | 70 is 5 times 14!
+70-is-seven-times-ten-43079642 | 70 is 7 times 10!
 70-is-the-bigger-number-d24c9770 | 70 is the bigger number.
 70-minus-ten-is-60-8fcab847 | 70 minus 10 is 60!
 70-minus-two-is-68-6fac5922 | 70 minus 2 is 68!
@@ -1934,6 +2012,9 @@ seven-fourteen-21-28-0f9ceea7 | 7, 14, 21, 28.
 71-plus-two-is-73-5ab63b43 | 71 plus 2 is 73!
 71-plus-five-is-76-322c4110 | 71 plus 5 is 76!
 72-goes-here-the-line-runs-from-zero-to-e9e42961 | 72 goes here: the line runs from 0 to 100.
+72-is-three-times-24-735997c8 | 72 is 3 times 24!
+72-is-four-times-eighteen-fc480313 | 72 is 4 times 18!
+72-is-nine-times-eight-7a2478e9 | 72 is 9 times 8!
 72-is-the-bigger-number-b11cb2c6 | 72 is the bigger number.
 72-minus-ten-is-62-1059b4cf | 72 minus 10 is 62!
 72-minus-two-is-70-57677095 | 72 minus 2 is 70!
@@ -2046,6 +2127,8 @@ eight-groups-of-twelve-make-96-b80bd5bb | 8 groups of 12 make 96.
 eight-groups-of-two-make-sixteen-e5da871f | 8 groups of 2 make 16.
 eight-groups-of-three-make-24-968e3655 | 8 groups of 3 make 24.
 eight-groups-of-four-make-32-a9d82668 | 8 groups of 4 make 32.
+eight-is-two-times-four-329e6430 | 8 is 2 times 4!
+eight-is-four-times-two-8c505b7c | 8 is 4 times 2!
 eight-is-the-bigger-number-4f3ef1ca | 8 is the bigger number.
 eight-ladybugs-is-more-than-one-ladybug-50bc5797 | 8 ladybugs is more than 1 ladybug.
 eight-ladybugs-is-more-than-two-ladybugs-008f0fbe | 8 ladybugs is more than 2 ladybugs.
@@ -2072,6 +2155,9 @@ eight-fourteen-twenty-26-b2030e03 | 8, 14, 20, 26.
 eight-fifteen-22-29-27580c98 | 8, 15, 22, 29.
 80-and-twenty-make-100-bdf4a312 | 80 and 20 make 100!
 80-goes-here-the-line-runs-from-zero-to-60623bf6 | 80 goes here: the line runs from 0 to 100.
+80-is-ten-times-eight-22faa475 | 80 is 10 times 8!
+80-is-two-times-40-aca71801 | 80 is 2 times 40!
+80-is-five-times-sixteen-286bee3f | 80 is 5 times 16!
 80-is-the-bigger-number-15f15741 | 80 is the bigger number.
 80-milliliters-a896d2e7 | 80 milliliters.
 80-minus-ten-is-70-c234529d | 80 minus 10 is 70!
@@ -2081,6 +2167,8 @@ eight-fifteen-22-29-27580c98 | 8, 15, 22, 29.
 80-plus-two-is-82-7f4ed37b | 80 plus 2 is 82!
 80-plus-five-is-85-38ff7d36 | 80 plus 5 is 85!
 81-goes-here-the-line-runs-from-zero-to-ccc73fef | 81 goes here: the line runs from 0 to 100.
+81-is-three-times-27-1a81ac1b | 81 is 3 times 27!
+81-is-nine-times-nine-7ca0d6a8 | 81 is 9 times 9!
 81-is-the-bigger-number-a2ab6300 | 81 is the bigger number.
 81-minus-two-is-79-2b7a3258 | 81 minus 2 is 79!
 81-minus-five-is-76-bcffeb9b | 81 minus 5 is 76!
@@ -2156,6 +2244,8 @@ nine-groups-of-twelve-make-108-7ce09caa | 9 groups of 12 make 108.
 nine-groups-of-two-make-eighteen-ba406a8d | 9 groups of 2 make 18.
 nine-groups-of-three-make-27-e231ddd1 | 9 groups of 3 make 27.
 nine-groups-of-four-make-36-c56a3f67 | 9 groups of 4 make 36.
+nine-is-three-times-three-2d505efd | 9 is 3 times 3!
+nine-is-nine-times-one-aa66c6eb | 9 is 9 times 1!
 nine-is-the-bigger-number-03782641 | 9 is the bigger number.
 nine-minus-one-is-eight-aeb7938c | 9 minus 1 is 8!
 nine-minus-two-is-seven-ece8aeb0 | 9 minus 2 is 7!
@@ -2172,6 +2262,11 @@ nine-sixteen-25-36-86fbf5a3 | 9, 16, 25, 36.
 nine-eighteen-27-36-f30045c2 | 9, 18, 27, 36.
 90-and-ten-make-100-97693e53 | 90 and 10 make 100!
 90-goes-here-the-line-runs-from-zero-to-877ab2a1 | 90 goes here: the line runs from 0 to 100.
+90-is-ten-times-nine-6d697d53 | 90 is 10 times 9!
+90-is-two-times-45-fce21893 | 90 is 2 times 45!
+90-is-three-times-30-9f29675d | 90 is 3 times 30!
+90-is-five-times-eighteen-f0d7b097 | 90 is 5 times 18!
+90-is-nine-times-ten-f072e8a5 | 90 is 9 times 10!
 90-is-the-bigger-number-a5273e06 | 90 is the bigger number.
 90-minus-two-is-88-c3a909ca | 90 minus 2 is 88!
 90-minus-five-is-85-a6e18963 | 90 minus 5 is 85!
@@ -2218,6 +2313,7 @@ nine-eighteen-27-36-f30045c2 | 9, 18, 27, 36.
 99-is-the-bigger-number-c1ea431f | 99 is the bigger number.
 a-baby-is-born-715804af | A baby is born.
 a-bean-seed-is-planted-in-soil-54711297 | A bean seed is planted in soil.
+a-big-bug-ad792b64 | A big bug!
 a-big-spider-crawls-onto-your-shoe-609be055 | A big spider crawls onto your shoe.
 a-bird-eats-the-caterpillar-14406ad2 | A bird eats the caterpillar.
 a-butterfly-comes-out-0ca5c016 | A butterfly comes out.
@@ -2242,6 +2338,7 @@ a-larva-hatches-34bcc9c0 | A larva hatches.
 a-loud-thunder-storm-booms-outside-at-ni-99e6230b | A loud thunder storm booms outside at night.
 a-mouse-eats-the-grain-3fcc577e | A mouse eats the grain.
 a-new-kid-wants-to-join-your-puzzle-bf36e893 | A new kid wants to join your puzzle.
+a-new-map-is-open-649081e0 | A new map is open!
 a-new-player-ac50a7cf | A new player!
 a-pull-brings-it-closer-0a68e571 | A pull brings it closer.
 a-push-moves-something-away-from-you-b7aad1fb | A push moves something away from you.
@@ -2256,6 +2353,9 @@ a-snake-eats-the-mouse-2cd92a1f | A snake eats the mouse.
 a-sprout-pushes-up-312a1e30 | A sprout pushes up.
 a-tadpole-swims-with-its-tail-b18b6ab6 | A tadpole swims with its tail.
 a-teddy-bear-3a247a64 | A teddy bear.
+a-times-two-tower-stops-every-number-in-93376888 | A times 2 tower stops every number in the 2 times table.
+a-times-three-tower-stops-every-number-i-2d72fb4c | A times 3 tower stops every number in the 3 times table.
+a-times-four-tower-stops-fewer-numbers-b-7135de66 | A times 4 tower stops fewer numbers, but it hits twice as hard!
 a-tooth-feels-wobbly-506bff54 | A tooth feels wobbly.
 a-warm-coat-fd0937d8 | A warm coat.
 add-nine-more-387c1045 | Add 9 more!
@@ -2667,6 +2767,7 @@ help-the-bee-fly-a-rainbow-to-the-flower-c1bb0518 | Help the bee fly a rainbow t
 help-the-bee-fly-a-slide-to-the-flower-727994bf | Help the bee fly a slide to the flower.
 help-the-bee-fly-straight-across-to-the-e260a9ee | Help the bee fly straight across to the flower.
 help-the-bee-fly-straight-down-to-the-fl-d4d641cf | Help the bee fly straight down to the flower.
+here-they-come-908c55c5 | Here they come!
 high-five-your-team-d1c36287 | High-five your team.
 hold-the-button-and-breathe-in-813f20d4 | Hold the button and breathe in.
 hold-the-button-to-push-the-ball-59fab80e | Hold the button to push the ball.
@@ -3063,6 +3164,7 @@ it-grows-into-a-tree-a40a7c63 | It grows into a tree.
 it-is-sitting-in-a-dark-corner-e1ba9265 | It is sitting in a dark corner.
 it-is-very-late-and-your-eyes-keep-closi-a57a47b8 | It is very late and your eyes keep closing.
 it-looks-delicious-3f427c0d | It looks delicious!
+it-needs-two-different-towers-f2636ba0 | It needs two different towers.
 it-rests-as-a-pupa-173e5a2a | It rests as a pupa.
 it-rests-in-a-chrysalis-1a862473 | It rests in a chrysalis.
 it-sprouts-roots-and-a-shoot-dedff0b2 | It sprouts roots and a shoot.
@@ -3292,6 +3394,7 @@ kai-and-mia-both-want-to-be-the-team-cap-87718b0b | Kai and Mia both want to be 
 keep-going-all-the-way-to-the-end-04facc34 | Keep going all the way to the end.
 keep-holding-4d73a30b | Keep holding!
 keep-practicing-2372f2f2 | Keep practicing!
+keep-the-castle-safe-to-open-the-next-on-4a7828f3 | Keep the castle safe to open the next one.
 ketchup-c4085cbd | Ketchup.
 key-and-bee-rhyme-they-end-with-the-same-7c8a7c6d | key and bee rhyme: they end with the same sound.
 key-and-tree-rhyme-they-end-with-the-sam-943e41e7 | key and tree rhyme: they end with the same sound.
@@ -3351,6 +3454,7 @@ look-at-all-your-stickers-359dd7ed | Look at all your stickers!
 look-at-both-groups-and-tap-the-one-with-62ab521c | Look at both groups and tap the one with more.
 look-at-how-each-number-changes-to-get-t-5ff4bef1 | Look at how each number changes to get the next one.
 look-at-the-faces-d07a46d2 | Look at the faces.
+look-at-the-next-numbers-and-build-more-d8251dc3 | Look at the next numbers and build more towers.
 look-at-the-pattern-8f8e45d6 | Look at the pattern.
 look-at-the-stairs-2f5fdc7a | Look at the stairs.
 look-at-the-story-again-i-stayed-up-so-l-ffcbe461 | Look at the story again: I stayed up so late.
@@ -3444,6 +3548,7 @@ now-write-two-with-the-sauce-564173c2 | Now write two with the sauce.
 number-island-c239cfcd | Number Island
 nut-starts-with-nnn-eb96ade9 | nut starts with nnn!
 o-ea0c329e | O!
+oh-no-the-castle-fell-c29249f7 | Oh no, the castle fell!
 oh-no-the-tower-fell-375bc368 | Oh no, the tower fell!
 olive-oil-b1d682ac | Olive oil.
 one-more-cut-30d8a028 | One more cut.
@@ -3632,6 +3737,7 @@ penguin-starts-with-puh-4b41ac69 | penguin starts with puh!
 perfect-7459deae | Perfect!
 pick-a-game-to-play-febfc602 | Pick a game to play.
 pick-a-game-94598adb | Pick a game!
+pick-a-map-1e94f78d | Pick a map!
 pick-an-island-to-play-216702cd | Pick an island to play.
 pig-says-it-is-my-birthday-and-everyone-94bb796c | Pig says: It is my birthday and everyone came to my party!
 pig-starts-with-puh-a471f019 | pig starts with puh!
@@ -4363,6 +4469,7 @@ thank-you-3c694558 | Thank you!
 that-block-doesn-t-fit-there-6de3119d | That block doesn't fit there.
 that-block-is-too-big-403aafbf | That block is too big.
 that-part-repeats-again-and-again-4019f24c | That part repeats again and again.
+that-wave-is-over-d0ef51a3 | That wave is over!
 that-way-everyone-gets-a-fair-chance-b72c4edc | That way everyone gets a fair chance.
 that-would-help-4e8c18f4 | That would help!
 that-s-not-in-our-recipe-33aa386d | That’s not in our recipe.
@@ -4501,6 +4608,7 @@ the-answer-is-without-care-6a1f33d7 | The answer is without care.
 the-answer-is-without-fear-29b46f08 | The answer is without fear.
 the-answer-is-without-pain-8f05fe6a | The answer is without pain.
 the-answer-is-you-267e56ed | The answer is you.
+the-arrow-makes-a-tower-stronger-14e13350 | The arrow makes a tower stronger.
 the-baby-grows-into-a-child-14a792e7 | The baby grows into a child.
 the-bee-found-the-flower-3d060a2e | The bee found the flower!
 the-change-can-grow-or-switch-f87347da | The change can grow or switch!
@@ -4729,6 +4837,7 @@ too-soft-3067df1f | Too soft!
 tree-and-bee-rhyme-they-end-with-the-sam-a5a26772 | tree and bee rhyme: they end with the same sound.
 tree-and-key-rhyme-they-end-with-the-sam-bf7b891b | tree and key rhyme: they end with the same sound.
 try-a-slower-breath-in-ea6e73c8 | Try a slower breath in.
+try-again-5569785a | Try again.
 try-another-spot-cbe2aecf | Try another spot!
 try-to-stay-on-the-eight-43bf5435 | Try to stay on the eight.
 try-to-stay-on-the-five-5ee6324a | Try to stay on the five.
@@ -5732,6 +5841,7 @@ you-mastered-make-100-4fc95d58 | You mastered Make 100!
 you-mastered-make-twenty-7de4bf44 | You mastered Make 20!
 you-mastered-more-patterns-25a21def | You mastered More Patterns!
 you-mastered-my-amazing-body-6e7b62d0 | You mastered My Amazing Body!
+you-mastered-number-defense-64089640 | You mastered Number Defense!
 you-mastered-number-line-drop-100-506dc4b4 | You mastered Number Line Drop: 100!
 you-mastered-number-line-drop-1000-20cc5bcc | You mastered Number Line Drop: 1000!
 you-mastered-number-line-drop-957def3f | You mastered Number Line Drop!
@@ -5767,6 +5877,7 @@ you-mastered-subtract-within-twenty-20415e91 | You mastered Subtract within 20!
 you-mastered-take-away-within-ten-1540fa48 | You mastered Take Away within 10!
 you-mastered-tall-tower-c31cfe93 | You mastered Tall Tower!
 you-mastered-times-two-five-ten-cdf848ea | You mastered Times 2, 5 & 10!
+you-mastered-times-table-defense-e07315b5 | You mastered Times Table Defense!
 you-mastered-times-tables-to-ten-be866a78 | You mastered Times Tables to 10!
 you-mastered-tricky-patterns-0f4f2ed2 | You mastered Tricky Patterns!
 you-mastered-turkey-burgers-e0be8f65 | You mastered Turkey Burgers!

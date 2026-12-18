@@ -8,6 +8,9 @@
 // (ages 5-6: a drop that makes no pair, pairs that pop, a whole round) and
 // Make 20 (ages 7-8). Connect the Dots for ages 3-4 (a wrong dot, a finger
 // sliding from dot to dot, a whole round) and skip counting (ages 7-8).
+// Number Defense (ages 7-8: the map picker, building, a wave, an upgrade, a
+// bug that gets through, the speed button, the boss, stars, a whole round;
+// ages 9-10: the bigger tables).
 //   node e2e/numbers.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, drawAllDots, open, seedPlayers, sleep } from './helpers.mjs';
 
@@ -19,7 +22,7 @@ const results = () => waitFor(() => window.__mathplay.scene === 'Results' && win
 await seedPlayers(
   t,
   [{ name: 'Mia', age: 4, avatar: '🦁' }, { name: 'Leo', age: 6, avatar: '🐯' }, { name: 'Sam', age: 8, avatar: '🦊' }, { name: 'Ada', age: 10, avatar: '🦉' }],
-  { Mia: { 'math-more-less': PASSED, 'math-count-5': PASSED, 'math-write-1-5': PASSED }, Leo: { 'math-bigger-number': PASSED, 'math-add-10': PASSED }, Sam: { 'math-add-20': PASSED, 'math-skip-count': PASSED }, Ada: { 'math-mult-10': PASSED } },
+  { Mia: { 'math-more-less': PASSED, 'math-count-5': PASSED, 'math-write-1-5': PASSED }, Leo: { 'math-bigger-number': PASSED, 'math-add-10': PASSED }, Sam: { 'math-add-20': PASSED, 'math-skip-count': PASSED, 'math-mult-2-5-10': PASSED }, Ada: { 'math-mult-10': PASSED } },
   '?fast'
 );
 await t.waitScene('Profiles');
@@ -584,4 +587,90 @@ await openSkill('Sam', 'math-dots-skip', 'ConnectDots');
 await waitFor(() => window.__mathplay.state.step === 'play', null, 8000);
 s = await state();
 check('dots 7-8: the first picture counts by twos', s.labels.slice(0, 3).join(',') === '2,4,6' && s.labels.length === 15, s.labels.join(','));
+await tap('back');
+await t.waitScene('Island');
+await tap('back');
+await t.waitScene('WorldMap');
+
+// ---- Number Defense (ages 7-8) ----
+const waveEnded = (wave) => waitFor((w) => window.__mathplay.scene !== 'NumberDefense' || window.__mathplay.state.step === 'done' || (window.__mathplay.state.step === 'build' && window.__mathplay.state.wave === w), wave, 30000);
+async function buildTower(pad, tag) {
+  await tap(`pad:${pad}`);
+  await waitFor((p) => window.__mathplay.state.menu === p, pad, 4000);
+  await tap(tag);
+  await waitFor(() => window.__mathplay.state.menu === null, null, 4000);
+}
+await openSkill('Sam', 'math-defense', 'NumberDefense');
+await waitFor(() => window.__mathplay.state.step === 'maps', null, 8000);
+await sleep(300);
+await t.shot(dir, 'n-defense-maps');
+s = await state();
+check('defense: three maps, only the first open', JSON.stringify(s.open) === '[true,false,false]', JSON.stringify(s));
+await tap('map:1');
+await sleep(300);
+check('defense: a locked map does not open', (await state()).step === 'maps');
+await tap('map:0');
+await waitFor(() => window.__mathplay.state.step === 'build', null, 8000);
+await sleep(300);
+await t.shot(dir, 'n-defense');
+s = await state();
+check('defense 7-8: ×2, ×5 and ×10 towers, 6 coins, 10 hearts, the first wave all in the 2 times table', s.factors.join(',') === '2,5,10' && s.coins === 6 && s.hearts === 10 && s.towers.every((x) => x === null) && s.next.length === 6 && s.next.every((n) => n % 2 === 0), JSON.stringify(s));
+await buildTower(1, 'build:2');
+s = await state();
+check('defense: a tower costs 3 coins', s.towers[1] === 2 && s.coins === 3, JSON.stringify(s.towers));
+await tap('go');
+await waitFor(() => window.__mathplay.state.step === 'wave', null, 4000);
+await sleep(400);
+await t.shot(dir, 'n-defense-wave');
+await waveEnded(1);
+s = await state();
+check('defense: the ×2 tower stops the 2 times table and earns a coin for each', s.stopped === 6 && s.leaked === 0 && s.coins === 9 && s.wave === 1, JSON.stringify(s));
+// Upgrade: the ×2 tower becomes a ×4 (4 coins).
+await tap('pad:1');
+await waitFor(() => window.__mathplay.state.menu === 1, null, 4000);
+check('defense: a built tower offers the other kinds and its upgrade', JSON.stringify((await state()).options) === '[5,10,4]', JSON.stringify((await state()).options));
+await tap('upgrade');
+await waitFor(() => window.__mathplay.state.menu === null, null, 4000);
+s = await state();
+check('defense: the upgrade makes a strong ×4 tower', s.towers[1] === 4 && s.strong[1] && s.coins === 5, JSON.stringify(s));
+// Wave 2 is the 5 times table, with only the ×4 tower: most get through.
+await tap('go');
+await waveEnded(2);
+s = await state();
+{
+  const spoken = await t.spoken();
+  const fact = spoken.find((line) => /^\d+ is 5 times \d+!$/.test(line));
+  check('defense: a bug that gets through costs a heart and is said as the fact for the missing tower', s.leaked > 0 && s.hearts === 10 - s.leaked && Boolean(fact), `${s.leaked} ${s.hearts} | ${spoken.slice(-3).join(' | ')}`);
+}
+await buildTower(3, 'build:5');
+if ((await state()).coins >= 3) await buildTower(4, 'build:2');
+await tap('go');
+await waitFor(() => window.__mathplay.state.step === 'wave', null, 4000);
+await tap('speed');
+await waitFor(() => window.__mathplay.state.fast === true, null, 4000);
+check('defense: ⏩ speeds the wave up', true);
+await waitFor(() => window.__mathplay.state.boss || window.__mathplay.state.step === 'done', null, 30000);
+s = await state();
+check('defense: the last wave ends with a boss in two tables', s.step === 'done' || [2, 5, 10].filter((f) => s.boss % f === 0).length >= 2, `${s.boss}`);
+await waitFor(() => window.__mathplay.state.step === 'done', null, 30000);
+s = await state();
+check('defense: the round ends with stars for the hearts kept', s.roundStars === (s.hearts === 0 ? 0 : 1 + (s.hearts >= 7) + (s.hearts === 10)) && s.stars[0] === s.roundStars, JSON.stringify(s));
+await results();
+s = await state();
+check('defense: the round scores the bugs stopped out of 24', s.total === 24 && s.score < 24, `${s.score}/${s.total}`);
+await tap('map');
+await t.waitScene('Island');
+await tap('back');
+await t.waitScene('WorldMap');
+
+// ---- Times Table Defense (ages 9-10) ----
+await openSkill('Ada', 'math-defense-tables', 'NumberDefense');
+await waitFor(() => window.__mathplay.state.step === 'maps', null, 8000);
+await tap('map:0');
+await waitFor(() => window.__mathplay.state.step === 'build', null, 8000);
+s = await state();
+check('defense 9-10: towers for the 3, 4, 7 and 9 times tables', s.factors.join(',') === '3,4,7,9' && s.next.every((n) => n % 3 === 0 || n % 4 === 0), JSON.stringify(s));
+await tap('pad:2');
+await waitFor(() => window.__mathplay.state.menu === 2, null, 4000);
+check('defense 9-10: the stone offers all four towers', JSON.stringify((await state()).options) === '[3,4,7,9]', '');
 process.exit(await t.finish());

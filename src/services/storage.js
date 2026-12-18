@@ -10,6 +10,7 @@ const KEYS = {
   activeProfile: 'active-profile',
   progress: (id) => `progress:${id}`,
   garden: (id) => `garden:${id}`,
+  defense: (id) => `defense:${id}`,
   playTime: 'play-time',
   playLog: (id) => `play-log:${id}`,
   adventure: (id) => `adventure:${id}`,
@@ -49,6 +50,9 @@ export const loadProgress = (id) => readJson(KEYS.progress(id), {});
 export const saveProgress = (id, progress) => writeJson(KEYS.progress(id), progress);
 export const loadGarden = (id) => readJson(KEYS.garden(id), null);
 export const saveGarden = (id, garden) => writeJson(KEYS.garden(id), garden);
+// Number Defense: stars per map, per level ({ [levelId]: { stars } }).
+export const loadDefense = (id) => readJson(KEYS.defense(id), {});
+export const saveDefense = (id, record) => writeJson(KEYS.defense(id), record);
 export const loadPlayTime = () => readJson(KEYS.playTime, {});
 export const savePlayTime = (playTime) => writeJson(KEYS.playTime, playTime);
 export const loadPlayLog = (id) => readJson(KEYS.playLog(id), []);
@@ -73,5 +77,5 @@ export function clearPlayLog(id) {
 }
 
 export async function deleteProgress(id) {
-  await Promise.all([KEYS.progress(id), KEYS.garden(id), KEYS.playLog(id), KEYS.adventure(id)].map(remove));
+  await Promise.all([KEYS.progress(id), KEYS.garden(id), KEYS.defense(id), KEYS.playLog(id), KEYS.adventure(id)].map(remove));
 }

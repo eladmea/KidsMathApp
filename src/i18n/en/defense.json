@@ -1,0 +1,13 @@
+{
+  "introTwoFive": "Bugs are marching to the castle! Tap a stone to build a tower. A times 2 tower stops every number in the 2 times table. Look at the numbers coming, then tap Go!",
+  "introTables": "Bugs are marching to the castle! Tap a stone to build a tower. A times 3 tower stops every number in the 3 times table. Look at the numbers coming, then tap Go!",
+  "instructions": "Build towers that stop the numbers coming, then tap Go.",
+  "waveStart": "Here they come!",
+  "waveDone": "That wave is over! Look at the next numbers and build more towers.",
+  "sayFact": "{number} is {a} times {b}!",
+  "pickMap": "Pick a map! Keep the castle safe to open the next one.",
+  "upgrade": "The arrow makes a tower stronger. A times 4 tower stops fewer numbers, but it hits twice as hard!",
+  "boss": "A big bug! It needs two different towers.",
+  "castleFell": "Oh no, the castle fell! Try again.",
+  "newMap": "A new map is open!"
+}

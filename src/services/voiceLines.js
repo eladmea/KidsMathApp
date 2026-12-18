@@ -24,6 +24,7 @@ import { STEP_INFO } from '../logic/adventure';
 import { DIGIT_SHAPES } from '../logic/blockFit';
 import { LEVELS as TEN_LEVELS, allPairs } from '../logic/makeTen';
 import { LEVELS as DOT_LEVELS, allLabels } from '../logic/connectDots';
+import { LEVELS as DEFENSE_LEVELS, allFacts } from '../logic/numberDefense';
 import { allLines as letterCatcherLines } from '../logic/letterCatcher';
 import { allLines as letterHideLines } from '../logic/letterHide';
 import { CLEANUP_JOBS, LEVELS, TIMED, isMeasured, levelRecipe } from '../logic/kitchen';
@@ -73,6 +74,7 @@ const SHOWN = new Set([
   'blockFit.instructions',
   'makeTen.instructions',
   'dots.instructions',
+  'defense.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
@@ -98,6 +100,7 @@ function templateValues() {
     'results.sayMastered': titles.map((title) => ({ titles: title })),
     'island.firstPlay': [...new Set(prereqSets)].map((skills) => ({ skills })),
     'roboPath.introLoops': range(1, 5).map((limit) => ({ limit })),
+    'defense.sayFact': [...new Map(Object.values(DEFENSE_LEVELS).flatMap(allFacts).map((f) => [`${f.number}x${f.a}`, f])).values()],
     'makeTen.sayMerge': Object.values(TEN_LEVELS).flatMap((level) => allPairs(level).map(({ a, b }) => ({ a, b, total: level.target }))),
   };
 }
