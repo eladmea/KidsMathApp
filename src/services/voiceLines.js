@@ -25,6 +25,7 @@ import { DIGIT_SHAPES } from '../logic/blockFit';
 import { LEVELS as TEN_LEVELS, allPairs } from '../logic/makeTen';
 import { LEVELS as DOT_LEVELS, allLabels } from '../logic/connectDots';
 import { LEVELS as DEFENSE_LEVELS, allFacts } from '../logic/numberDefense';
+import { LEVELS as SNAKE_LEVELS, allLabels as snakeLabels } from '../logic/numberSnake';
 import { allLines as letterCatcherLines } from '../logic/letterCatcher';
 import { allLines as letterHideLines } from '../logic/letterHide';
 import { CLEANUP_JOBS, LEVELS, TIMED, isMeasured, levelRecipe } from '../logic/kitchen';
@@ -75,6 +76,7 @@ const SHOWN = new Set([
   'makeTen.instructions',
   'dots.instructions',
   'defense.instructions',
+  'snake.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
@@ -288,6 +290,10 @@ export function voiceLines(language, { samples = SAMPLES } = {}) {
       allLabels(level, ALPHABET).forEach((label) => add(level.kind === 'letters' ? say.dots.letter({ letter: label }) : say.dots.number({ number: label }), 'game: dots'))
     );
     PICTURES.forEach(([, name]) => add(say.dots.picture({ name }), 'game: dots'));
+    // Number Snake says the same labels.
+    Object.values(SNAKE_LEVELS).forEach((level) =>
+      snakeLabels(level, ALPHABET).forEach((label) => add(level.kind === 'letters' ? say.dots.letter({ letter: label }) : say.dots.number({ number: label }), 'game: dots'))
+    );
   }
 
   // ---- questions ----

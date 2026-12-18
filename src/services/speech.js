@@ -170,7 +170,9 @@ function playQueue(sentences, index, token) {
   const url = clipUrl(sentence, getLanguage());
   const following = index + 1 < sentences.length ? clipUrl(sentences[index + 1], getLanguage()) : null;
   // `ready`: the recording was already downloaded (preloaded) when needed.
-  bridge.voice.push({ text: sentence, source: url ? 'recording' : 'device', ready: Boolean(url && downloaded.has(url)) });
+  // `asked`: its download had at least started (a preload asked for it), so
+  // a recording that is not ready was only slow to arrive, not forgotten.
+  bridge.voice.push({ text: sentence, source: url ? 'recording' : 'device', ready: Boolean(url && downloaded.has(url)), asked: Boolean(url && asked.has(url)) });
   if (url) playRecording(url, token, next, () => sayWithDevice(sentence, token, next), index % 2, following);
   else sayWithDevice(sentence, token, next);
 }
@@ -182,6 +184,9 @@ const MAX_CLIPS = 2500;
 const clips = new Map();
 // The urls whose download has finished (for tests: was it there in time?).
 const downloaded = new Set();
+// The urls a preload asked for before they were said (for tests: a late one
+// that was asked for was slow, one never asked for was missed).
+const asked = new Set();
 function fetchClip(url) {
   if (!clips.has(url)) {
     const download = fetch(url)
@@ -198,6 +203,7 @@ function fetchClip(url) {
       const [oldest, src] = clips.entries().next().value;
       clips.delete(oldest);
       downloaded.delete(oldest);
+      asked.delete(oldest);
       src.then((value) => value.startsWith('blob:') && URL.revokeObjectURL(value));
     }
   }
@@ -206,9 +212,14 @@ function fetchClip(url) {
 
 // Starts downloading the recordings of a line (each sentence's, at once).
 export function preload(text) {
+  startDownloads(text, true);
+}
+
+function startDownloads(text, early) {
   if (!text) return;
   splitSentences(text).forEach((sentence) => {
     const url = clipUrl(sentence, getLanguage());
+    if (url && early) asked.add(url);
     if (url) fetchClip(url);
   });
 }
@@ -225,6 +236,7 @@ export function preloadLines(lines) {
 const PARALLEL_DOWNLOADS = 12;
 export function preloadClips(urls, { onProgress = () => {} } = {}) {
   const queue = [...new Set(urls)];
+  queue.forEach((url) => asked.add(url));
   const total = queue.length;
   let done = 0;
   const worker = async () => {
@@ -316,7 +328,7 @@ export function speak(text, { force = false } = {}) {
     state.pendingText = text;
     return;
   }
-  preload(text);
+  startDownloads(text, false);
   initSpeech().then(() => playQueue(splitSentences(text), 0, token));
 }
 

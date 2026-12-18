@@ -1,5 +1,5 @@
 import Phaser from 'phaser';
-import { reportScene, reportState, tag } from '../services/testBridge';
+import { reportScene, reportState, reportTap, tag } from '../services/testBridge';
 import { stop as stopSpeech } from '../services/speech';
 import { preloadScene } from '../services/voicePreload';
 import { glyph } from './Art';
@@ -74,10 +74,14 @@ export default class BaseScene extends Phaser.Scene {
     this.view = new Phaser.Geom.Rectangle(0, 0, SAFE.width, SAFE.height);
     this.scale.on('resize', this.fitCamera, this);
     this.input.on('pointerdown', this.sparkAt, this);
+    this.input.on('pointerdown', reportTap);
+    this.input.on('pointerup', reportTap);
     this.events.on('sfx', this.feedback, this);
     this.events.once('shutdown', () => {
       this.scale.off('resize', this.fitCamera, this);
       this.input.off('pointerdown', this.sparkAt, this);
+      this.input.off('pointerdown', reportTap);
+      this.input.off('pointerup', reportTap);
       this.events.off('sfx', this.feedback, this);
       stopSpeech();
     });

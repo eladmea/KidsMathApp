@@ -1,0 +1,10 @@
+{
+  "introCount": "Steer the snake! Tap where you want it to go. Eat the numbers in order: 1, 2, 3!",
+  "introBy2": "Steer the snake! Tap where you want it to go. Eat the numbers counting by twos: 2, 4, 6!",
+  "introBy5": "Steer the snake! Tap where you want it to go. Eat the numbers counting by fives: 5, 10, 15!",
+  "introBy10": "Steer the snake! Tap where you want it to go. Eat the numbers counting by tens: 10, 20, 30!",
+  "introLetters": "Steer the snake! Tap where you want it to go. Eat the letters in alphabet order!",
+  "instructions": "Tap where the snake should go. Eat them in order!",
+  "bump": "Bump! Tap to go again.",
+  "over": "Out of hearts! Good try."
+}

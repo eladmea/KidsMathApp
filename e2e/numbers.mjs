@@ -10,7 +10,8 @@
 // sliding from dot to dot, a whole round) and skip counting (ages 7-8).
 // Number Defense (ages 7-8: the map picker, building, a wave, an upgrade, a
 // bug that gets through, the speed button, the boss, stars, a whole round;
-// ages 9-10: the bigger tables).
+// ages 9-10: the bigger tables). Skip Count Snake (ages 7-8: it waits for a
+// tap, the arrow keys steer it, the next number makes it longer and is said).
 //   node e2e/numbers.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, drawAllDots, open, seedPlayers, sleep } from './helpers.mjs';
 
@@ -48,8 +49,11 @@ const settled = (count) => waitFor((n) => window.__mathplay.state.step === 'buil
 const towerReady = (index) => waitFor((i) => window.__mathplay.state.step === 'build' && window.__mathplay.state.tower === i && window.__mathplay.state.stack.length === 0, index, 8000);
 
 // Taps the blocks still in the tray from the biggest down.
+// The tower is finished once it says 'done' or the next tower is up (at test
+// speed 'done' can pass between two looks).
 async function buildRest() {
   const s = await state();
+  const tower = s.tower;
   const left = s.blocks.filter((b) => b.place === 'tray').sort((a, b) => b.length - a.length);
   let count = s.stack.length;
   for (const block of left) {
@@ -57,13 +61,13 @@ async function buildRest() {
     count += 1;
     // A tap lost on a busy machine: tap again, but only if the block is
     // still in the tray (a second tap on a placed block would lift it off).
-    const placed = (n) => waitFor(([id, k]) => window.__mathplay.state.step === 'done' || (window.__mathplay.state.step === 'build' && window.__mathplay.state.stack.length === k && window.__mathplay.state.blocks.find((b) => b.id === id).place === 'tower'), [block.id, n], 3000);
+    const placed = (n) => waitFor(([id, k, i]) => window.__mathplay.state.step === 'done' || window.__mathplay.state.tower !== i || window.__mathplay.scene !== 'BlockTower' || (window.__mathplay.state.step === 'build' && window.__mathplay.state.stack.length === k && window.__mathplay.state.blocks.find((b) => b.id === id).place === 'tower'), [block.id, n, tower], 3000);
     await placed(count).catch(async () => {
       if ((await state()).blocks.find((b) => b.id === block.id).place === 'tray') await tap(`block:${block.id}`);
       await placed(count).catch(() => settled(count));
     });
   }
-  await waitFor(() => window.__mathplay.state.step === 'done', null, 8000);
+  await waitFor((i) => window.__mathplay.state.step === 'done' || window.__mathplay.state.tower !== i || window.__mathplay.scene !== 'BlockTower', tower, 8000);
 }
 
 // Plays a tower that starts biggest, smallest, then a middle one: wrong.
@@ -260,10 +264,24 @@ const partnerOf = (s, card) => s.cards.find((c) => c.id !== card.id && c.value =
 // Turns over two cards and waits for the answer (and the next turn).
 // Waits on the count of judged turns, not the 'pair' step: that lasts half a
 // second, which a busy machine can miss.
+// Each card is tapped until the game shows it turned up (a tap the game
+// ignored, as it finished the last turn, is tapped again; a card already up
+// ignores taps, so a second tap is safe).
+async function turnUp(id, count) {
+  for (let tries = 0; tries < 3; tries++) {
+    await tap(`card:${id}`);
+    const up = await t.page
+      .waitForFunction(([card, n]) => (window.__mathplay.state.up || []).length === n && window.__mathplay.state.up.includes(card), [id, count], { timeout: 2000 })
+      .then(() => true, () => false);
+    if (up) return;
+  }
+  await waitFor(([card, n]) => (window.__mathplay.state.up || []).length === n && window.__mathplay.state.up.includes(card), [id, count], 2000);
+}
+
 async function flip(a, b) {
   const before = (await state()).judged || 0;
-  await tap(`card:${a}`);
-  await tap(`card:${b}`);
+  await turnUp(a, 1);
+  await turnUp(b, 2);
   await waitFor((before) => (window.__mathplay.state.judged || 0) > before, before, 8000);
   const { result } = await state();
   await turnReady();
@@ -673,4 +691,54 @@ check('defense 9-10: towers for the 3, 4, 7 and 9 times tables', s.factors.join(
 await tap('pad:2');
 await waitFor(() => window.__mathplay.state.menu === 2, null, 4000);
 check('defense 9-10: the stone offers all four towers', JSON.stringify((await state()).options) === '[3,4,7,9]', '');
+
+// ---- Skip Count Snake (ages 7-8) ----
+await tap('back');
+await t.waitScene('Island');
+await tap('back');
+await t.waitScene('WorldMap');
+await openSkill('Sam', 'math-snake-skip', 'NumberSnake');
+await waitFor(() => window.__mathplay.state.step === 'ready', null, 8000);
+s = await state();
+check('snake: ten numbers counting by 2s, 5s or 10s', [2, 5, 10].includes(s.by) && s.targets.length === 10 && Number(s.targets[9]) === s.by * 10, JSON.stringify(s.targets));
+check('snake: the next number is on the board with two others', s.foods.length === 3 && s.foods.some((f) => f.value === s.next), JSON.stringify(s.foods));
+await sleep(300);
+await t.shot(dir, 'n-snake-ready');
+await sleep(600);
+check('snake: it waits for a tap before it moves', (await state()).head.x === 3);
+await tap('board');
+await waitFor(() => window.__mathplay.state.step === 'play', null, 4000);
+// Steers toward the next number with the arrow keys: up or down to its row,
+// then along it. A missed cell is just steered again; the game turns on its
+// next step, so a slow machine only makes the path longer.
+const firstNumber = s.next;
+const keyFor = { up: 'ArrowUp', down: 'ArrowDown', left: 'ArrowLeft', right: 'ArrowRight' };
+for (let guard = 0; guard < 400; guard++) {
+  const now = await state();
+  if (now.index >= 1 || now.step !== 'play') break;
+  const food = now.foods.find((f) => f.value === now.next);
+  const { head, dir: going } = now;
+  let want = null;
+  if (head.y !== food.y) want = ['left', 'right'].includes(going) ? (food.y < head.y ? 'up' : 'down') : null;
+  else if (['up', 'down'].includes(going)) want = food.x < head.x ? 'left' : 'right';
+  else if ((going === 'right' && food.x < head.x) || (going === 'left' && food.x > head.x)) want = head.y > 0 ? 'up' : 'down';
+  // Not into a wall while going along a row or column.
+  if (!want && going === 'right' && head.x === now.cols - 1) want = head.y > 0 ? 'up' : 'down';
+  if (!want && going === 'left' && head.x === 0) want = head.y > 0 ? 'up' : 'down';
+  if (!want && going === 'down' && head.y === now.rows - 1) want = food.x < head.x ? 'left' : 'right';
+  if (!want && going === 'up' && head.y === 0) want = food.x < head.x ? 'left' : 'right';
+  if (want) await t.page.keyboard.press(keyFor[want]);
+  await sleep(60);
+}
+s = await state();
+// A wrong bite first makes it one shorter (never under 2); a bump starts it again at 3.
+const before = s.crashes ? 3 : Math.max(2, 3 - s.wrong);
+check('snake: the next number makes it one longer', s.index >= 1 && (s.crashes > 0 || s.length === before + 1), JSON.stringify({ index: s.index, length: s.length, wrong: s.wrong, crashes: s.crashes }));
+check('snake: the number eaten is said', (await t.spoken()).includes(String(firstNumber)), JSON.stringify((await t.spoken()).slice(-3)));
+await sleep(200);
+await t.shot(dir, 'n-snake-ate');
+await tap('back');
+await t.waitScene('Island');
+check('snake: ← leaves the game', true);
+
 process.exit(await t.finish());

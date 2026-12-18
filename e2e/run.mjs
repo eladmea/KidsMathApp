@@ -89,6 +89,9 @@ async function runOne(entry) {
     fails = out.filter((l) => l.startsWith('FAIL'));
     console.log(`${count()} ✗ ${script} ${[label, ...extra].join(' ')}: crashed (${seconds()}s)`);
     console.log(fails.join('\n'));
+    // What the game was doing when a wait ran out (helpers.mjs waitFor).
+    const stuck = out.findIndex((l) => l.startsWith('STUCK'));
+    if (stuck >= 0) console.log(out.slice(stuck, stuck + 3).join('\n'));
     console.log(String(error.stderr || error.message).split('\n').slice(0, 8).join('\n'));
   }
   const ok = !crashed && !fails.length;

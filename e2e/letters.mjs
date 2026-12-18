@@ -114,7 +114,11 @@ async function aimAndThrow(pick, { buttons = false, bottom = false } = {}) {
       const time = (618 - 112 - b.y) / 900 + 0.4;
       const ahead = b.x + b.speed * time;
       if (ahead < BUBBLE_MIN + 8 || ahead > BUBBLE_MAX - 8) return false;
-      return !s.bubbles.some((o) => o !== b && Math.abs(o.y - b.y) < 30 && Math.abs(o.x + o.speed * time - ahead) < BUBBLE_GAP + 8);
+      // Only a neighbour closing in can bump it: one drifting along beside it
+      // at the same speed never touches it (and would otherwise block this
+      // bubble until it reached a wall).
+      const closing = (o) => (o.x - b.x) * (b.speed - o.speed) > 0;
+      return !s.bubbles.some((o) => o !== b && Math.abs(o.y - b.y) < 30 && closing(o) && Math.abs(o.x + o.speed * time - ahead) < BUBBLE_GAP + 8);
     };
     const target = s.bubbles.filter((b) => pick(b.tile, s) && clear(b) && steady(b) && (!bottom || b.y >= BOTTOM_ROW)).sort((a, b) => b.y - a.y)[0];
     if (!target) {

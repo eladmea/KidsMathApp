@@ -186,7 +186,12 @@ export default class LetterHideScene extends BaseScene {
   look(picture, { dragged = false } = {}) {
     if (this.busy || picture.away) return;
     picture.away = true;
-    if (!dragged) this.moveAside(picture);
+    // Moved aside, it slides over its neighbour: it lets taps through until
+    // it is home again, so a tap on the neighbour reaches the neighbour.
+    if (!dragged) {
+      picture.disableInteractive();
+      this.moveAside(picture);
+    }
     if (picture === this.target) return this.found(picture, { dragged });
     this.wrong += 1;
     oops(this, picture.home.x, picture.home.y, { shake: false });
@@ -218,6 +223,7 @@ export default class LetterHideScene extends BaseScene {
     const done = () => {
       picture.away = false;
       picture.setDepth(2);
+      picture.setInteractive();
     };
     if (now) {
       picture.setPosition(picture.home.x, picture.home.y).setAngle(0).setScale(picture.restScale);
