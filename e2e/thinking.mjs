@@ -1,6 +1,7 @@
 // Walkthrough: the island games that aren't quizzes or writing: Bunny Pop,
 // Freeze Zoo, Robo Path (and Robot Loops), Push & Roll, Feelings Friends,
-// Crate Push (follow the hint, take a push back, finish the round).
+// Crate Push (follow the hint, take a push back, finish the round), Rule
+// Blocks (build a sentence, take it apart, finish the round).
 // Runs at normal speed: the go/no-go games are timed.
 //   node e2e/thinking.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, open, seedPlayers, sleep } from './helpers.mjs';
@@ -247,4 +248,44 @@ for (let i = 0; i < 300; i++) {
 await results();
 s = await state();
 check('crates: three puzzles solved, 6 of 6', s.score === 6 && s.total === 6, `${s.score}/${s.total}`);
+await toMap();
+
+// ---- Rule Blocks (ages 9-10): push word blocks into sentences ----
+await openSkill('logic', 'logic-rule-blocks', 'masters');
+await t.waitScene('RuleBlocks');
+const rulesHint = () => waitFor(() => window.__mathplay.scene !== 'RuleBlocks' || (window.__mathplay.state.step === 'play' && window.__mathplay.state.tap) || window.__mathplay.state.step === 'done', null, 8000);
+await rulesHint();
+s = await state();
+check('rules: 3 puzzles, no sentence on the board yet', s.puzzles === 3 && s.rules.length === 0 && s.blocks.some((b) => b.kind === 'word'), JSON.stringify(s.rules));
+
+// One tap along the hint: walk to where it says, or push the block there.
+async function followRule() {
+  const { tap: next, pushes, puzzle } = await state();
+  await tap(`cell:${next.x}:${next.y}`);
+  if (next.push) await waitFor(([p, n]) => window.__mathplay.state.pushes > p || window.__mathplay.state.puzzle !== n || window.__mathplay.state.step !== 'play', [pushes, puzzle], 4000);
+  else await waitFor(({ x, y }) => window.__mathplay.state.player.x === x && window.__mathplay.state.player.y === y || window.__mathplay.state.step !== 'play', next, 8000);
+}
+
+// Up to the first sentence; it is read out, and undo takes it apart.
+while ((await state()).rules.length === 0) {
+  await followRule();
+  await rulesHint();
+}
+s = await state();
+check('rules: a pushed word makes a sentence, and it is read out', s.rules.length === 1 && (await t.spoken()).some((line) => / is (light|goal)\./.test(line)), `${s.rules} / ${(await t.spoken()).at(-1)}`);
+await sleep(400);
+await t.shot(dir, 't10-rules');
+await tap('undo');
+await waitFor(() => window.__mathplay.state.rules.length === 0, null, 4000);
+check('rules: undo takes the sentence apart', (await state()).rules.length === 0);
+
+for (let i = 0; i < 300; i++) {
+  await rulesHint();
+  if ((await t.scene()) !== 'RuleBlocks' || (await state()).step === 'done') break;
+  if ((await state()).step !== 'play') continue;
+  await followRule();
+}
+await results();
+s = await state();
+check('rules: three puzzles solved, 6 of 6', s.score === 6 && s.total === 6, `${s.score}/${s.total}`);
 process.exit(await t.finish());

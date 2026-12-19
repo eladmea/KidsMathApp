@@ -135,6 +135,9 @@ export const SKILLS = [
   { id: 'logic-grids', subject: 'logic', band: 'masters', emoji: '🕵️', generator: 'logic-grids', prereqs: [] },
   { id: 'logic-pattern-position', subject: 'logic', band: 'masters', emoji: '🔢', generator: 'pattern-position', prereqs: [] },
   { id: 'logic-crates-times', subject: 'logic', band: 'masters', emoji: '🏗️', screen: 'CratePush', crateLevel: 'masters', prereqs: ['logic-crates'] },
+  // Rule Blocks: push word blocks into sentences (ROCK IS LIGHT, POND IS NOT
+  // SOLID) that change what things do (logic/ruleBlocks.js).
+  { id: 'logic-rule-blocks', subject: 'logic', band: 'masters', emoji: '🧱', screen: 'RuleBlocks', prereqs: [] },
   { id: 'logic-number-rules', subject: 'logic', band: 'masters', emoji: '🧮', generator: 'number-rules', prereqs: ['logic-pattern-position'] },
 
   // ---- Feelings Garden (CASEL 5: name feelings -> feelings in situations,
@@ -163,7 +166,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush', 'RuleBlocks'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));

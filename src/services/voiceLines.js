@@ -80,6 +80,7 @@ const SHOWN = new Set([
   'snake.instructions',
   'battle.instructions',
   'crates.instructions',
+  'rules.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',

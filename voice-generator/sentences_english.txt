@@ -621,6 +621,7 @@ rhyme-time-73c363a9 | Rhyme Time.
 robo-path-42855d24 | Robo Path.
 robot-ce1430df | robot
 robot-loops-ab263970 | Robot Loops.
+rule-blocks-911fb337 | Rule Blocks.
 s-f60c4582 | S!
 same-pattern-new-look-4f7a0ac6 | Same Pattern, New Look.
 scale-master-bafbe3c1 | Scale Master.
@@ -777,6 +778,7 @@ take-away-within-ten-04513ffc | Take Away within 10.
 tall-tower-a7a532d7 | Tall Tower.
 tap-a-stone-to-build-a-tower-f67f1c1b | Tap a stone to build a tower.
 tap-the-animals-d6a6c0f0 | Tap the animals!
+tap-undo-be4c2814 | Tap undo!
 tap-where-one-goes-on-the-line-fe7ae549 | Tap where 1 goes on the line.
 tap-where-two-goes-on-the-line-7404c13f | Tap where 2 goes on the line.
 tap-where-three-goes-on-the-line-e517c369 | Tap where 3 goes on the line.
@@ -1027,6 +1029,7 @@ write-one-to-five-58ad5f3b | Write 1 to 5.
 write-six-to-nine-and-zero-2c656898 | Write 6 to 9 and 0.
 x-fd0c5087 | X!
 yellow-05bf6449 | Yellow.
+you-did-it-a0ac0e8a | You did it!
 you-found-the-treasure-f7521a98 | You found the treasure!
 yuh-697850a1 | yuh
 z-ff0c53ad | Z!
@@ -2810,6 +2813,10 @@ get-a-big-ice-cream-d3cbacdb | Get a big ice cream.
 get-dressed-8e1bcf41 | Get dressed.
 get-out-the-paints-3bb03379 | Get out the paints.
 get-some-popcorn-0dd34528 | Get some popcorn.
+get-to-a-rock-5247bb54 | Get to a rock!
+get-to-a-tree-85b7a575 | Get to a tree!
+get-to-the-honey-c96d6d8c | Get to the honey!
+get-to-the-pond-0b14b942 | Get to the pond!
 get-two-slices-of-bread-c0e42d77 | Get two slices of bread.
 give-her-a-turn-dfed33d7 | Give her a turn.
 give-it-a-big-hug-d713f61c | Give it a big hug.
@@ -2835,6 +2842,7 @@ great-job-972cd96d | Great job.
 great-planning-8d46ab33 | Great planning!
 great-playing-today-2e12519d | Great playing today!
 great-spelling-631db2e4 | Great spelling!
+great-thinking-6f56efda | Great thinking!
 great-tossing-557f9f1b | Great tossing!
 great-work-f03f2f8f | Great work!
 green-011decbc | Green!
@@ -2858,6 +2866,7 @@ hat-and-bat-rhyme-they-end-with-the-same-a158ed76 | hat and bat rhyme: they end 
 hat-and-cat-rhyme-they-end-with-the-same-3e81acc3 | hat and cat rhyme: they end with the same sound.
 hat-and-rat-rhyme-they-end-with-the-same-ed53f786 | hat and rat rhyme: they end with the same sound.
 have-a-party-3d849004 | Have a party!
+help-the-bear-get-to-the-honey-92a881b6 | Help the bear get to the honey!
 help-the-bee-fly-a-circle-to-the-flower-2db0b8e8 | Help the bee fly a circle to the flower.
 help-the-bee-fly-a-cross-to-the-flower-498566ee | Help the bee fly a cross to the flower.
 help-the-bee-fly-a-rainbow-to-the-flower-c1bb0518 | Help the bee fly a rainbow to the flower.
@@ -2869,6 +2878,7 @@ here-they-come-908c55c5 | Here they come!
 high-five-your-team-d1c36287 | High-five your team.
 hill-37cc676a | Hill!
 hit-02d2b8aa | Hit!
+hmm-that-way-is-closed-now-3a562635 | Hmm, that way is closed now.
 hmm-that-s-not-a-word-in-my-book-ab98db7d | Hmm, that's not a word in my book.
 hmm-those-don-t-make-it-e7f9f1aa | Hmm, those don't make it.
 hold-the-button-and-breathe-in-813f20d4 | Hold the button and breathe in.
@@ -2876,6 +2886,13 @@ hold-the-button-to-push-the-ball-59fab80e | Hold the button to push the ball.
 hold-the-button-b6ae2b6d | Hold the button.
 hold-to-breathe-in-0eb4a437 | Hold to breathe in
 home-d2c8c28e | Home!
+honey-blocks-the-way-2aafc97e | Honey blocks the way.
+honey-is-goal-c38dc9d7 | Honey is goal.
+honey-is-light-9b7086b0 | Honey is light.
+honey-is-not-goal-eea917f8 | Honey is not goal.
+honey-is-not-light-c079ba11 | Honey is not light.
+honey-is-not-solid-71ef4522 | Honey is not solid.
+honey-is-solid-36070503 | Honey is solid.
 honey-never-goes-bad-f6f0c3f7 | Honey never goes bad.
 hop-two-squares-8849cd82 | Hop 2 squares.
 hop-three-squares-210b42e4 | Hop 3 squares.
@@ -3681,6 +3698,13 @@ now-write-seven-with-the-sauce-55526efb | Now write seven with the sauce.
 now-write-six-with-the-sauce-d743e558 | Now write six with the sauce.
 now-write-three-with-the-sauce-2a8a2fb0 | Now write three with the sauce.
 now-write-two-with-the-sauce-564173c2 | Now write two with the sauce.
+now-you-can-push-rocks-db39c244 | Now you can push rocks!
+now-you-can-push-the-honey-e010e7ca | Now you can push the honey!
+now-you-can-push-the-pond-75cf310c | Now you can push the pond!
+now-you-can-push-trees-c87e716b | Now you can push trees!
+now-you-can-walk-over-the-pond-e4d9fdff | Now you can walk over the pond!
+now-you-can-walk-through-rocks-498706c8 | Now you can walk through rocks!
+now-you-can-walk-through-trees-672c5adf | Now you can walk through trees!
 number-island-c239cfcd | Number Island
 nut-starts-with-nnn-eb96ade9 | nut starts with nnn!
 oh-no-a-crate-is-stuck-7a51adff | Oh no, a crate is stuck!
@@ -3898,6 +3922,12 @@ play-one-more-learning-round-to-earn-a-f-c8ca180e | Play 1 more learning round t
 play-one-more-learning-round-to-earn-a-t-34ac251c | Play 1 more learning round to earn a ticket.
 play-two-more-learning-rounds-to-earn-a-0f8ee9b1 | Play 2 more learning rounds to earn a Fun Break!
 play-two-more-learning-rounds-to-earn-a-67ca1695 | Play 2 more learning rounds to earn a ticket.
+pond-is-goal-f6cca7e9 | Pond is goal.
+pond-is-light-1a53627a | Pond is light.
+pond-is-not-goal-d4258492 | Pond is not goal.
+pond-is-not-light-5939c443 | Pond is not light.
+pond-is-not-solid-44630d28 | Pond is not solid.
+pond-is-solid-13f35279 | Pond is solid.
 pop-as-many-bubbles-as-you-can-ff8481b5 | Pop as many bubbles as you can!
 pot-5533661c | Pot!
 present-1e801cec | Present!
@@ -3905,6 +3935,7 @@ puh-eh-nnn-de4ce6cd | puh, eh, nnn…
 puh-ih-guh-042c5b7b | puh, ih, guh…
 push-harder-f06551b5 | Push harder.
 push-softer-ddf2fda8 | Push softer.
+push-the-words-to-make-a-new-sentence-an-96d5ba73 | Push the words to make a new sentence, and the world changes.
 put-blocks-on-the-empty-side-until-both-081cfe84 | Put blocks on the empty side until both sides weigh the same.
 put-candles-on-the-cake-66370b6a | Put candles on the cake.
 put-eight-corn-on-the-pizza-2f148173 | Put eight corn on the pizza.
@@ -3977,6 +4008,14 @@ ring-and-king-rhyme-they-end-with-the-sa-e6ad76ed | ring and king rhyme: they en
 road-3d1fcc9b | Road!
 rock-and-clock-rhyme-they-end-with-the-s-910578e7 | rock and clock rhyme: they end with the same sound.
 rock-and-sock-rhyme-they-end-with-the-sa-c5ef38e3 | rock and sock rhyme: they end with the same sound.
+rock-is-goal-eb679fc7 | Rock is goal.
+rock-is-light-7333ad60 | Rock is light.
+rock-is-not-goal-a11f8788 | Rock is not goal.
+rock-is-not-light-e5a7be61 | Rock is not light.
+rock-is-not-solid-be6f4972 | Rock is not solid.
+rock-is-solid-d8736033 | Rock is solid.
+rocks-block-the-way-23d0b650 | Rocks block the way.
+rocks-can-t-be-pushed-4ab9e6d5 | Rocks can't be pushed.
 rope-4044a22d | Rope!
 rrr-aah-tuh-28c0c8b2 | rrr, aah, tuh…
 rrr-ay-nnn-7ab292b7 | rrr, ay, nnn…
@@ -4134,6 +4173,7 @@ soft-push-6f8a5e2b | soft push
 soil-0a6a3b02 | Soil.
 solids-keep-their-shape-liquids-pour-and-774cf3a7 | Solids keep their shape, liquids pour, and gases float around.
 some-colours-add-and-some-multiply-b847d022 | Some colours add and some multiply.
+some-rules-are-word-blocks-a57e138e | Some rules are word blocks.
 some-tiles-have-two-letters-that-make-on-8119b7fb | Some tiles have two letters that make one sound.
 someone-grabs-your-crayon-without-asking-cbf012ee | Someone grabs your crayon without asking.
 someone-knocks-down-your-tower-on-purpos-f133be91 | Someone knocks down your tower on purpose.
@@ -4559,7 +4599,6 @@ tap-the-star-fb08295b | Tap the star.
 tap-the-triangle-1064700b | Tap the triangle.
 tap-to-go-again-6151216f | Tap to go again.
 tap-to-toss-the-chip-into-the-cup-6333f80e | Tap to toss the chip into the cup!
-tap-undo-be4c2814 | Tap undo.
 tap-what-happens-first-8a72eb07 | Tap what happens first.
 tap-where-ten-goes-on-the-line-f34d248c | Tap where 10 goes on the line.
 tap-where-eleven-goes-on-the-line-5eb5ad10 | Tap where 11 goes on the line.
@@ -4820,6 +4859,7 @@ the-dog-rolls-in-the-mud-c752aa6c | The dog rolls in the mud.
 the-dog-shakes-off-the-water-9d7f4860 | The dog shakes off the water.
 the-forest-2e34fc9d | The forest.
 the-heart-of-a-blue-whale-is-as-big-as-a-6b3fc9ad | The heart of a blue whale is as big as a small car.
+the-honey-won-t-end-the-puzzle-now-6d076217 | The honey won't end the puzzle now.
 the-ice-cream-truck-arrives-3daa14da | The ice cream truck arrives.
 the-icy-cold-0cceafe7 | The icy cold.
 the-leaves-look-pale-and-the-soil-is-wor-222d19a0 | The leaves look pale and the soil is worn out.
@@ -4924,6 +4964,8 @@ the-pattern-repeats-every-two-49196cef | The pattern repeats every 2.
 the-pattern-repeats-every-three-f6e0e825 | The pattern repeats every 3.
 the-plane-takes-off-13e584f7 | The plane takes off.
 the-plant-grows-leaves-9ec21fa7 | The plant grows leaves.
+the-pond-blocks-the-way-7f181cc3 | The pond blocks the way.
+the-pond-can-t-be-pushed-a08f6fdb | The pond can't be pushed.
 the-recipe-says-fifteen-minutes-8a7018a2 | The recipe says 15 minutes.
 the-recipe-says-twenty-minutes-d9b29a5e | The recipe says 20 minutes.
 the-recipe-says-four-minutes-06eb5f3b | The recipe says 4 minutes.
@@ -5046,6 +5088,14 @@ top-a710dc3c | Top!
 toy-b010ea67 | Toy!
 tree-and-bee-rhyme-they-end-with-the-sam-a5a26772 | tree and bee rhyme: they end with the same sound.
 tree-and-key-rhyme-they-end-with-the-sam-bf7b891b | tree and key rhyme: they end with the same sound.
+tree-is-goal-65c09802 | Tree is goal.
+tree-is-light-d49e33f3 | Tree is light.
+tree-is-not-goal-265835b5 | Tree is not goal.
+tree-is-not-light-42e5ef9e | Tree is not light.
+tree-is-not-solid-7878a7dd | Tree is not solid.
+tree-is-solid-60eeef18 | Tree is solid.
+trees-block-the-way-c68b54f7 | Trees block the way.
+trees-can-t-be-pushed-759ba90e | Trees can't be pushed.
 trick-c2738484 | Trick!
 truck-f542bdc8 | Truck!
 try-a-new-one-9fdc1523 | Try a new one!
@@ -5908,7 +5958,6 @@ you-already-used-that-word-d40af74e | You already used that word.
 you-beat-the-monster-81b6c985 | You beat the monster!
 you-both-want-the-red-crayon-22e8e747 | You both want the red crayon.
 you-can-do-this-any-time-you-need-to-fee-5076505d | You can do this any time you need to feel calm.
-you-did-it-a0ac0e8a | You did it!
 you-earned-a-fun-break-ticket-4f878542 | You earned a Fun Break ticket!
 you-fall-off-b750843c | You fall off.
 you-feel-hot-and-sick-8855dc60 | You feel hot and sick.
@@ -6090,6 +6139,7 @@ you-mastered-race-track-numbers-04602225 | You mastered Race Track Numbers!
 you-mastered-rhyme-time-18ca1b45 | You mastered Rhyme Time!
 you-mastered-robo-path-aaafe448 | You mastered Robo Path!
 you-mastered-robot-loops-44506b1c | You mastered Robot Loops!
+you-mastered-rule-blocks-40fb698b | You mastered Rule Blocks!
 you-mastered-same-pattern-new-look-7f6c0442 | You mastered Same Pattern, New Look!
 you-mastered-scale-master-9c6ff29d | You mastered Scale Master!
 you-mastered-sh-ch-th-wh-a06df87e | You mastered sh ch th wh!
