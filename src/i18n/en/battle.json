@@ -1,0 +1,13 @@
+{
+  "introBuilders": "Battle the monster with words! Tap letters to spell a word, then tap the sword. Longer words hit harder!",
+  "introMasters": "This monster wears armour, so every hit does one less. Spell long words to win!",
+  "instructions": "Spell a word, then tap ⚔️. Long words, gold tiles and letter pairs like sh hit harder!",
+  "notWord": "Hmm, that's not a word in my book.",
+  "used": "You already used that word. Try a new one!",
+  "short": "Use 3 letters or more!",
+  "bonk": "Bonk! The monster hit back.",
+  "heal": "A heart came back!",
+  "shuffle": "New letters!",
+  "won": "You beat the monster! Great spelling!",
+  "lost": "Out of hearts! Good try."
+}

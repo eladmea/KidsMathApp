@@ -2,7 +2,8 @@
 // is steered under a bubble (with the arrow keys, and once with the
 // on-screen arrows) and throws when lined up. One letter for ages 3-4 (with
 // a wrong hit first), words for 5-6, letter pairs for 7-8. Block Fit with
-// letters for 5-6, and for 7-8 with blocks to turn.
+// letters for 5-6, and for 7-8 with blocks to turn. Word Battle for 7-8:
+// a made-up word misses, then real words beat the monster.
 //   node e2e/letters.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, drawAllDots, open, seedPlayers, sleep } from './helpers.mjs';
 
@@ -391,6 +392,69 @@ await drawAllDots(t);
 await results();
 s = await state();
 check('letter dots: both pictures drawn', s.score === 2 && s.total === 2, `${s.score}/${s.total}`);
+
+// ---- Word Battle (ages 7-8): spell words from the tiles to beat the monster ----
+await toMap();
+await tap('player:Sam');
+await t.waitScene('WorldMap');
+await tap('island:literacy');
+await t.waitScene('Island');
+await sleep(200);
+check('lit-battle is open on Word Woods', (await state()).skills.find((x) => x.id === 'lit-battle').status === 'ready');
+await tap('skill:lit-battle');
+await t.waitScene('WordBattle');
+await waitFor(() => window.__mathplay.state.step === 'play' && window.__mathplay.state.tiles, null, 8000);
+s = await state();
+check('battle: 16 letter tiles with a word in them', s.tiles.length === 16 && Boolean(s.hint), JSON.stringify(s.hint));
+check('battle: the monster starts full', s.monsterHp === 20 && s.hearts === 5, `${s.monsterHp} ${s.hearts}`);
+
+// Taps the tiles of a word (each tile once, by its place in the grid).
+async function spellWord(letters) {
+  const now = await state();
+  const free = now.tiles.map((tile, i) => ({ ...tile, i }));
+  for (let j = 0; j < letters.length; j++) {
+    const k = free.findIndex((tile) => tile.letter === letters[j]);
+    await tap(`tile:${free[k].i}`);
+    free.splice(k, 1);
+    await waitFor((n) => window.__mathplay.state.picked.length === n, j + 1, 3000);
+  }
+}
+
+// Something that isn't a word: three tiles that spell nothing.
+const notWord = s.tiles.slice(0, 3).map((tile) => tile.letter);
+if (!s.hint || notWord.join('') !== s.hint) {
+  await spellWord(notWord);
+  await tap('attack');
+  await waitFor(() => window.__mathplay.state.last && window.__mathplay.state.last.type, null, 4000);
+  s = await state();
+  if (s.last.type === 'notWord') check('battle: a made-up word misses and uses a turn', s.monsterHp === 20 && s.countdown === 2, `${s.monsterHp} ${s.countdown}`);
+  await tap('clear');
+  await waitFor(() => window.__mathplay.state.picked.length === 0, null, 3000);
+}
+
+// Then real words until the monster is beaten.
+s = await state();
+const word = s.hintTiles;
+await spellWord(word);
+await sleep(200);
+await t.shot(dir, 'l-battle-spelled');
+await tap('attack');
+await waitFor((hp) => window.__mathplay.state.monsterHp < hp && window.__mathplay.state.step === 'play', s.monsterHp, 8000);
+s = await state();
+check('battle: a word hits the monster and is said', s.used.length === 1 && (await t.spoken()).some((line) => line.toLowerCase() === `${s.used[0]}!`), JSON.stringify(s.used));
+await sleep(300);
+await t.shot(dir, 'l-battle-hit');
+for (let guard = 0; guard < 12 && (await t.scene()) === 'WordBattle'; guard++) {
+  s = await state();
+  if (s.step !== 'play' || s.done) break;
+  await spellWord(s.hintTiles);
+  await tap('attack');
+  await waitFor((n) => window.__mathplay.scene !== 'WordBattle' || window.__mathplay.state.used.length > n || window.__mathplay.state.done, s.used.length, 8000);
+  await waitFor(() => window.__mathplay.scene !== 'WordBattle' || window.__mathplay.state.step !== 'busy', null, 8000);
+}
+await results();
+s = await state();
+check('battle: the monster is beaten with hearts left', s.score > 0 && s.total === 5, `${s.score}/${s.total}`);
 
 
 process.exit(await t.finish());

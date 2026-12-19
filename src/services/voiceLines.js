@@ -26,6 +26,7 @@ import { LEVELS as TEN_LEVELS, allPairs } from '../logic/makeTen';
 import { LEVELS as DOT_LEVELS, allLabels } from '../logic/connectDots';
 import { LEVELS as DEFENSE_LEVELS, allFacts } from '../logic/numberDefense';
 import { LEVELS as SNAKE_LEVELS, allLabels as snakeLabels } from '../logic/numberSnake';
+import { allWords as battleWords } from '../logic/wordBattle';
 import { allLines as letterCatcherLines } from '../logic/letterCatcher';
 import { allLines as letterHideLines } from '../logic/letterHide';
 import { CLEANUP_JOBS, LEVELS, TIMED, isMeasured, levelRecipe } from '../logic/kitchen';
@@ -77,6 +78,7 @@ const SHOWN = new Set([
   'dots.instructions',
   'defense.instructions',
   'snake.instructions',
+  'battle.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
@@ -163,6 +165,7 @@ const GAME_GROUPS = {
   'game: letter catcher': 'say:letterCatcher',
   'game: letter hide': 'say:letterHide',
   'game: dots': 'say:dots',
+  'game: word battle': 'say:battle',
   'island name': 'islands',
   number: 'numbers',
   'letter sound': 'letters',
@@ -294,6 +297,12 @@ export function voiceLines(language, { samples = SAMPLES } = {}) {
     Object.values(SNAKE_LEVELS).forEach((level) =>
       snakeLabels(level, ALPHABET).forEach((label) => add(level.kind === 'letters' ? say.dots.letter({ letter: label }) : say.dots.number({ number: label }), 'game: dots'))
     );
+  }
+
+  // Word Battle reads every word a child can spell.
+  if (hasContent('battle', language)) {
+    const battle = content('battle', language);
+    battleWords(battle).forEach((word) => add(battle.say.battle.word({ word }), 'game: word battle'));
   }
 
   // ---- questions ----

@@ -94,10 +94,13 @@ export const SKILLS = [
   { id: 'lit-word-builder', subject: 'literacy', band: 'explorers', emoji: '🧱', generator: 'word-builder', prereqs: ['lit-letter-sounds'] },
   { id: 'lit-digraphs', subject: 'literacy', band: 'builders', emoji: '🚢', generator: 'digraph-starts', prereqs: [] },
   { id: 'lit-digraph-builder', subject: 'literacy', band: 'builders', emoji: '🧩', generator: 'digraph-builder', prereqs: ['lit-digraphs'] },
+  // Word Battle: spell words from letter tiles to battle a monster (`battleLevel`, logic/wordBattle.js).
+  { id: 'lit-battle', subject: 'literacy', band: 'builders', emoji: '⚔️', screen: 'WordBattle', battleLevel: 'builders', prereqs: ['lit-digraphs'] },
   { id: 'lit-catch-sounds', subject: 'literacy', band: 'builders', emoji: '🥎', screen: 'LetterCatcher', catchLevel: 'pairs', prereqs: ['lit-digraphs'] },
   { id: 'lit-block-fit-turn', subject: 'literacy', band: 'builders', emoji: '🔄', screen: 'BlockFit', fitLevel: 'turn', prereqs: [] },
   { id: 'lit-story-strip', subject: 'literacy', band: 'builders', emoji: '📖', generator: 'story-strip', prereqs: [] },
   { id: 'lit-compound-words', subject: 'literacy', band: 'masters', emoji: '🌻', generator: 'compound-words', prereqs: [] },
+  { id: 'lit-battle-armor', subject: 'literacy', band: 'masters', emoji: '🛡️', screen: 'WordBattle', battleLevel: 'masters', prereqs: ['lit-battle'] },
   { id: 'lit-word-parts', subject: 'literacy', band: 'masters', emoji: '🔍', generator: 'word-parts', prereqs: ['lit-compound-words'] },
 
   // ---- Nature Bay (NGSS K-2 core ideas, then life science and matter) ----
@@ -156,7 +159,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));
