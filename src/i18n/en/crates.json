@@ -1,0 +1,8 @@
+{
+  "introBuilders": "Push the number crates onto the marks! The crates on each colour must add up to its number. Tap where to walk, and tap a crate next to you to push it.",
+  "introMasters": "Push the number crates onto the marks! Some colours add and some multiply. Plan ahead, so no crate gets stuck in a corner!",
+  "instructions": "Push crates onto the marks so each colour makes its number. ↩️ takes a push back.",
+  "wrong": "Hmm, those don't make it. Undo, and try another crate!",
+  "stuck": "Oh no, a crate is stuck! Tap undo.",
+  "solved": "Puzzle done! Great planning!"
+}

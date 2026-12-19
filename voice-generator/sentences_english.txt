@@ -480,6 +480,7 @@ count-them-one-by-one-one-two-three-four-83ef9a4f | Count them one by one: 1, 2,
 count-them-one-by-one-one-two-three-8b6ba989 | Count them one by one: 1, 2, 3.
 count-to-ten-97c1cba6 | Count to 10.
 count-to-five-59abb74f | Count to 5.
+crate-push-11e09144 | Crate Push.
 d-e10c2473 | D!
 divide-within-100-d304db3c | Divide within 100.
 donut-567b2a4f | donut
@@ -609,6 +610,7 @@ pig-feels-happy-9a2d7600 | Pig feels happy.
 pizza-shop-aa087413 | Pizza Shop.
 push-roll-ea423db8 | Push & Roll.
 push-or-pull-820c8e71 | Push or Pull?.
+push-the-number-crates-onto-the-marks-b997dcaa | Push the number crates onto the marks!
 q-f40c425c | Q!
 quick-look-ten-frame-fdffd821 | Quick Look: Ten Frame.
 quick-look-eadd01ef | Quick Look.
@@ -819,6 +821,7 @@ there-were-three-dots-825eed8a | There were 3 dots.
 there-were-four-dots-8a5e322a | There were 4 dots.
 there-were-five-dots-8982b652 | There were 5 dots.
 times-two-five-ten-4dc56156 | Times 2, 5 & 10.
+times-crate-push-11b50002 | Times Crate Push.
 times-means-groups-of-57f1c97e | Times means groups of.
 times-table-defense-61606c99 | Times Table Defense.
 times-tables-to-ten-61b291e4 | Times Tables to 10.
@@ -2753,6 +2756,7 @@ first-play-bigger-number-d5ec0a3c | First, play Bigger Number.
 first-play-compound-words-4039437b | First, play Compound Words.
 first-play-count-to-ten-b78adcd8 | First, play Count to 10.
 first-play-count-to-five-0770a2a1 | First, play Count to 5.
+first-play-crate-push-0f776606 | First, play Crate Push.
 first-play-divide-within-100-and-big-tim-d2cae9d8 | First, play Divide within 100 and Big Times Tables.
 first-play-divide-within-100-ca98e992 | First, play Divide within 100.
 first-play-how-would-you-feel-2d3efda7 | First, play How Would You Feel?.
@@ -2828,6 +2832,7 @@ grain-grows-in-a-field-8a4c0acc | Grain grows in a field.
 grass-uses-sunlight-to-grow-8805a9eb | Grass uses sunlight to grow.
 great-catching-a9961623 | Great catching!
 great-job-972cd96d | Great job.
+great-planning-8d46ab33 | Great planning!
 great-playing-today-2e12519d | Great playing today!
 great-spelling-631db2e4 | Great spelling!
 great-tossing-557f9f1b | Great tossing!
@@ -2865,6 +2870,7 @@ high-five-your-team-d1c36287 | High-five your team.
 hill-37cc676a | Hill!
 hit-02d2b8aa | Hit!
 hmm-that-s-not-a-word-in-my-book-ab98db7d | Hmm, that's not a word in my book.
+hmm-those-don-t-make-it-e7f9f1aa | Hmm, those don't make it.
 hold-the-button-and-breathe-in-813f20d4 | Hold the button and breathe in.
 hold-the-button-to-push-the-ball-59fab80e | Hold the button to push the ball.
 hold-the-button-b6ae2b6d | Hold the button.
@@ -3677,6 +3683,7 @@ now-write-three-with-the-sauce-2a8a2fb0 | Now write three with the sauce.
 now-write-two-with-the-sauce-564173c2 | Now write two with the sauce.
 number-island-c239cfcd | Number Island
 nut-starts-with-nnn-eb96ade9 | nut starts with nnn!
+oh-no-a-crate-is-stuck-7a51adff | Oh no, a crate is stuck!
 oh-no-the-castle-fell-c29249f7 | Oh no, the castle fell!
 oh-no-the-tower-fell-375bc368 | Oh no, the tower fell!
 olive-oil-b1d682ac | Olive oil.
@@ -3881,6 +3888,7 @@ pig-starts-with-puh-a471f019 | pig starts with puh!
 pin-6f410694 | Pin!
 pirate-b462c8e0 | Pirate!
 pizza-starts-with-puh-0ec9b957 | pizza starts with puh!
+plan-ahead-so-no-crate-gets-stuck-in-a-c-e026dba3 | Plan ahead, so no crate gets stuck in a corner!
 plant-a-new-seed-when-you-are-ready-b4b12a96 | Plant a new seed when you are ready.
 plant-bbcae592 | Plant!
 plants-don-t-eat-candy-2de0e8d9 | Plants don't eat candy!
@@ -3948,6 +3956,7 @@ put-two-mushrooms-on-the-pizza-b24003ed | Put two mushrooms on the pizza.
 put-two-olive-slices-on-the-pizza-921b4fc6 | Put two olive slices on the pizza.
 put-two-pineapples-on-the-pizza-51399cfd | Put two pineapples on the pizza.
 put-up-the-tent-276d3c95 | Put up the tent.
+puzzle-done-afd59543 | Puzzle done!
 puzzle-peak-e9702408 | Puzzle Peak
 queen-0fb740c9 | Queen!
 quick-f739c3bc | Quick!
@@ -4124,6 +4133,7 @@ sock-starts-with-sss-dfee0605 | sock starts with sss!
 soft-push-6f8a5e2b | soft push
 soil-0a6a3b02 | Soil.
 solids-keep-their-shape-liquids-pour-and-774cf3a7 | Solids keep their shape, liquids pour, and gases float around.
+some-colours-add-and-some-multiply-b847d022 | Some colours add and some multiply.
 some-tiles-have-two-letters-that-make-on-8119b7fb | Some tiles have two letters that make one sound.
 someone-grabs-your-crayon-without-asking-cbf012ee | Someone grabs your crayon without asking.
 someone-knocks-down-your-tower-on-purpos-f133be91 | Someone knocks down your tower on purpose.
@@ -4549,6 +4559,7 @@ tap-the-star-fb08295b | Tap the star.
 tap-the-triangle-1064700b | Tap the triangle.
 tap-to-go-again-6151216f | Tap to go again.
 tap-to-toss-the-chip-into-the-cup-6333f80e | Tap to toss the chip into the cup!
+tap-undo-be4c2814 | Tap undo.
 tap-what-happens-first-8a72eb07 | Tap what happens first.
 tap-where-ten-goes-on-the-line-f34d248c | Tap where 10 goes on the line.
 tap-where-eleven-goes-on-the-line-5eb5ad10 | Tap where 11 goes on the line.
@@ -4640,6 +4651,7 @@ tap-where-96-goes-on-the-line-396746e6 | Tap where 96 goes on the line.
 tap-where-97-goes-on-the-line-8394d027 | Tap where 97 goes on the line.
 tap-where-98-goes-on-the-line-1ae8d9b4 | Tap where 98 goes on the line.
 tap-where-99-goes-on-the-line-6bba2895 | Tap where 99 goes on the line.
+tap-where-to-walk-and-tap-a-crate-next-t-f472da1a | Tap where to walk, and tap a crate next to you to push it.
 tap-who-gets-eaten-first-up-to-the-top-h-83134938 | Tap who gets eaten first, up to the top hunter.
 tap-your-picture-d3f6840b | Tap your picture.
 tea-b401e629 | Tea!
@@ -4801,6 +4813,7 @@ the-chick-grows-feathers-4ca3bbf4 | The chick grows feathers.
 the-child-grows-into-an-adult-e34d2ad3 | The child grows into an adult.
 the-chips-go-to-the-other-player-b2ed6af2 | The chips go to the other player.
 the-clean-dog-takes-a-nap-207f0167 | The clean dog takes a nap.
+the-crates-on-each-colour-must-add-up-to-a6963075 | The crates on each colour must add up to its number.
 the-desert-164e84f5 | The desert.
 the-doctor-listens-to-your-chest-ee10027e | The doctor listens to your chest.
 the-dog-rolls-in-the-mud-c752aa6c | The dog rolls in the mud.
@@ -5060,6 +5073,7 @@ two-numbers-that-touch-and-make-100-toge-09b426bc | Two numbers that touch and m
 two-numbers-that-touch-and-make-twenty-t-3b6fb882 | Two numbers that touch and make 20 together pop!
 two-slices-ab9ea610 | Two slices!
 umbrella-f590e1e5 | Umbrella!
+undo-and-try-another-crate-3d9a5c3b | Undo, and try another crate!
 use-three-letters-or-more-3d3bb50b | Use 3 letters or more!
 use-repeat-blocks-you-can-use-one-blocks-ffb73381 | Use repeat blocks: you can use 1 blocks.
 use-repeat-blocks-you-can-use-two-blocks-d91ede23 | Use repeat blocks: you can use 2 blocks.
@@ -6027,6 +6041,7 @@ you-mastered-compound-words-45084f89 | You mastered Compound Words!
 you-mastered-connect-the-dots-8d8a8f9a | You mastered Connect the Dots!
 you-mastered-count-to-ten-767585b2 | You mastered Count to 10!
 you-mastered-count-to-five-5e60d703 | You mastered Count to 5!
+you-mastered-crate-push-e3da9a50 | You mastered Crate Push!
 you-mastered-divide-within-100-7f8f6510 | You mastered Divide within 100!
 you-mastered-dots-to-twenty-3ca42ed3 | You mastered Dots to 20!
 you-mastered-dress-for-weather-09923e67 | You mastered Dress for Weather!
@@ -6092,6 +6107,7 @@ you-mastered-subtract-within-twenty-20415e91 | You mastered Subtract within 20!
 you-mastered-take-away-within-ten-1540fa48 | You mastered Take Away within 10!
 you-mastered-tall-tower-c31cfe93 | You mastered Tall Tower!
 you-mastered-times-two-five-ten-cdf848ea | You mastered Times 2, 5 & 10!
+you-mastered-times-crate-push-b0ad58c6 | You mastered Times Crate Push!
 you-mastered-times-table-defense-e07315b5 | You mastered Times Table Defense!
 you-mastered-times-tables-to-ten-be866a78 | You mastered Times Tables to 10!
 you-mastered-tricky-patterns-0f4f2ed2 | You mastered Tricky Patterns!

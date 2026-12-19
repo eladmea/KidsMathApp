@@ -1,5 +1,6 @@
 // Walkthrough: the island games that aren't quizzes or writing: Bunny Pop,
-// Freeze Zoo, Robo Path (and Robot Loops), Push & Roll, Feelings Friends.
+// Freeze Zoo, Robo Path (and Robot Loops), Push & Roll, Feelings Friends,
+// Crate Push (follow the hint, take a push back, finish the round).
 // Runs at normal speed: the go/no-go games are timed.
 //   node e2e/thinking.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, open, seedPlayers, sleep } from './helpers.mjs';
@@ -200,4 +201,50 @@ for (let i = 0; i < 4; i++) {
 await results();
 s = await state();
 check('feelings: 7 of 8 (one wrong face)', s.score === 7 && s.total === 8, `${s.score}/${s.total}`);
+await toMap();
+
+// ---- Crate Push (ages 7-8): push numbered crates onto marks that add up ----
+await openSkill('logic', 'logic-crates', 'builders');
+await t.waitScene('CratePush');
+await waitFor(() => window.__mathplay.state.step === 'play' && window.__mathplay.state.tap, null, 8000);
+s = await state();
+check('crates: 3 puzzles, each colour has a target', s.puzzles === 3 && s.groups.length >= 1 && s.groups.every((g) => g.target >= 7), JSON.stringify(s.groups));
+check('crates: there is a spare crate to choose from', s.crates.length > s.groups.reduce((n, g) => n + g.on.length, 0));
+
+// One tap along the hint: walk to where it says, or push the crate there.
+async function followHint() {
+  const now = await state();
+  const { tap: next, pushes, puzzle } = now;
+  await tap(`cell:${next.x}:${next.y}`);
+  if (next.push) await waitFor(([p, n]) => window.__mathplay.state.pushes > p || window.__mathplay.state.puzzle !== n || window.__mathplay.state.step !== 'play', [pushes, puzzle], 4000);
+  else await waitFor(({ x, y }) => window.__mathplay.state.player.x === x && window.__mathplay.state.player.y === y, next, 6000);
+}
+async function waitForHint() {
+  await waitFor(() => window.__mathplay.scene !== 'CratePush' || (window.__mathplay.state.step === 'play' && window.__mathplay.state.tap) || window.__mathplay.state.step === 'done', null, 8000);
+}
+
+// The first push, then take it back.
+while ((await state()).pushes === 0) {
+  await followHint();
+  await waitForHint();
+}
+const pushed = await state();
+await tap('undo');
+await waitFor(() => window.__mathplay.state.undo === 0 && window.__mathplay.state.pushes === 1, null, 4000);
+s = await state();
+check('crates: undo puts the crate back', JSON.stringify(s.crates) !== JSON.stringify(pushed.crates), JSON.stringify(s.crates));
+
+let shot = false;
+for (let i = 0; i < 300; i++) {
+  await waitForHint();
+  if ((await t.scene()) !== 'CratePush' || (await state()).step === 'done') break;
+  await followHint();
+  if (!shot && (await state()).groups.some((g) => g.on.some((v) => v !== null))) {
+    await t.shot(dir, 't9-crates');
+    shot = true;
+  }
+}
+await results();
+s = await state();
+check('crates: three puzzles solved, 6 of 6', s.score === 6 && s.total === 6, `${s.score}/${s.total}`);
 process.exit(await t.finish());

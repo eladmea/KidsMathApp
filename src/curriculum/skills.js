@@ -127,10 +127,14 @@ export const SKILLS = [
   { id: 'logic-patterns-hard', subject: 'logic', band: 'explorers', emoji: '🧩', generator: 'patterns-hard', prereqs: ['logic-patterns-more'] },
   { id: 'logic-pattern-match', subject: 'logic', band: 'explorers', emoji: '🎭', generator: 'pattern-match', prereqs: ['logic-patterns-hard'] },
   { id: 'logic-loops', subject: 'logic', band: 'builders', emoji: '🔁', screen: 'RoboPath', prereqs: [] },
+  // Crate Push: push numbered crates onto marks that must add (or multiply)
+  // to a target (`crateLevel`, logic/cratePush.js).
+  { id: 'logic-crates', subject: 'logic', band: 'builders', emoji: '📦', screen: 'CratePush', crateLevel: 'builders', prereqs: [] },
   { id: 'logic-pattern-unit', subject: 'logic', band: 'builders', emoji: '🔍', generator: 'pattern-unit', prereqs: [] },
   { id: 'logic-growing', subject: 'logic', band: 'builders', emoji: '📈', generator: 'growing-patterns', prereqs: ['logic-pattern-unit'] },
   { id: 'logic-grids', subject: 'logic', band: 'masters', emoji: '🕵️', generator: 'logic-grids', prereqs: [] },
   { id: 'logic-pattern-position', subject: 'logic', band: 'masters', emoji: '🔢', generator: 'pattern-position', prereqs: [] },
+  { id: 'logic-crates-times', subject: 'logic', band: 'masters', emoji: '🏗️', screen: 'CratePush', crateLevel: 'masters', prereqs: ['logic-crates'] },
   { id: 'logic-number-rules', subject: 'logic', band: 'masters', emoji: '🧮', generator: 'number-rules', prereqs: ['logic-pattern-position'] },
 
   // ---- Feelings Garden (CASEL 5: name feelings -> feelings in situations,
@@ -159,7 +163,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));
