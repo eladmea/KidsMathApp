@@ -2,18 +2,18 @@ import BaseScene from '../ui/BaseScene';
 import Button from '../ui/Button';
 import Narrator from '../ui/Narrator';
 import { IdleHint } from '../ui/HintArrow';
-import { glyph } from '../ui/Art';
+import { art, glyph } from '../ui/Art';
 import { celebrate, popIn, pulse } from '../ui/Juice';
-import { COLORS, popStyle, textStyle } from '../ui/theme';
+import { COLORS, textStyle } from '../ui/theme';
 import { play } from '../services/audio';
 import { DIRS, PUZZLES, TOTAL, cellOf, indexOf, knownPlan, move, newPuzzle, newRound, nextTap, points, qualities, readRules, restart, solve, startPlan, undo, walkTo } from '../logic/ruleBlocks';
 import { getSkill } from '../curriculum/skills';
 import { isRtl, t } from '../i18n/index';
 
 // Rule Blocks (ages 9-10): help the bear to the honey on a grid where some
-// rules are word blocks. Push them into sentences (ROCK IS LIGHT, POND IS
-// NOT SOLID) and things change what they do; the voice reads each new
-// sentence. Tap a cell to walk there, tap a block next to the bear to push
+// rules are picture blocks. Push them into sentences (rock = feather is
+// ROCK IS LIGHT, pond ⊘ wall is POND IS NOT SOLID) and things change what
+// they do; the voice reads each new sentence. Tap a cell to walk there, tap a block next to the bear to push
 // it, or swipe or use the arrow keys. ↩️ takes a push back, 🔄 starts the
 // puzzle again. Three puzzles, each worth 2 points (1 if the hint had to
 // show the way). The outer wall of a map is drawn as a frame, not as cells.
@@ -21,7 +21,10 @@ import { isRtl, t } from '../i18n/index';
 const AREA = { x: 470, y: 452, width: 860, height: 500 };
 const PANEL = { x: 1100, y: 238, row: 46 };
 const STEP_MS = 120;
-const THINGS = { rock: '🪨', tree: '🌳', pond: '🌊', honey: '🍯' };
+// Each block is a picture (src/assets/images/rules/), with the emoji as a
+// fallback. IS and NOT are drawn as signs: = and a crossed circle.
+const PICTURES = { rock: '🪨', tree: '🌳', pond: '🌊', honey: '🍯', solid: '🧱', light: '🪶', goal: '⭐' };
+const PANEL_TILE = 54;
 const WORD_COLOURS = { rock: 0x4a6fe3, tree: 0x4a6fe3, pond: 0x4a6fe3, honey: 0x4a6fe3, is: 0x2d3142, not: 0xe53935, solid: 0x8d6e63, light: 0xf29b0f, goal: 0x2e9e47 };
 const capital = (word) => word[0].toUpperCase() + word.slice(1);
 const sayKey = (rule) => `rules.say.${rule.noun}${rule.not ? 'Not' : ''}${capital(rule.quality)}`;
@@ -144,14 +147,12 @@ export default class RuleBlocksScene extends BaseScene {
       const sprite = this.keep(this.add.container(this.cellX(p.at[b]), this.cellY(p.at[b])).setDepth(block.kind === 'word' ? 5 : 3));
       if (block.kind === 'word') {
         sprite.box = this.add.rectangle(0, 0, size - 8, size - 8, WORD_COLOURS[block.id]).setRounded(12).setStrokeStyle(4, 0xffffff, 0.5);
-        const label = this.add.text(0, 1, t(`rules.words.${block.id}`), popStyle(Math.round(size * 0.3), COLORS.white, { strokeThickness: 0 })).setOrigin(0.5);
-        if (label.width > size - 16) label.setScale((size - 16) / label.width);
-        sprite.label = label;
-        sprite.add([sprite.box, label]);
+        sprite.label = this.blockFace(block.id, size - 8);
+        sprite.add([sprite.box, sprite.label]);
       } else {
         sprite.ring = this.add.circle(0, 0, size * 0.44, COLORS.yellow, 0.35).setStrokeStyle(4, 0xf0a800).setVisible(false);
-        if (block.id === 'pond') sprite.add(this.add.rectangle(0, 0, size - 4, size - 4, 0x6bc2ec).setRounded(10));
-        sprite.picture = glyph(this, 0, 0, THINGS[block.id], Math.round(size * 0.7));
+        // A pond fills its cell; the others stand in it.
+        sprite.picture = art(this, 0, 0, { key: `rules/${block.id}`, emoji: PICTURES[block.id], size: Math.round(size * (block.id === 'pond' ? 0.84 : 0.7)) });
         sprite.add([sprite.ring, sprite.picture]);
       }
       return sprite;
@@ -178,14 +179,41 @@ export default class RuleBlocksScene extends BaseScene {
       sprite.ring.setVisible(goal);
       sprite.setAlpha(goal || now[block.id].has('solid') || now[block.id].has('light') ? 1 : 0.5);
     });
+    // Each sentence is a row of small blocks, read in the reading direction.
     this.panelLines.forEach((line) => line.destroy());
-    const words = (rule) => [rule.noun, 'is', ...(rule.not ? ['not'] : []), rule.quality].map((w) => t(`rules.words.${w}`)).join(' ');
-    const lines = rules.length ? rules.map(words) : [t('rules.none')];
-    this.panelLines = lines.map((line, k) => {
-      const text = this.add.text(PANEL.x, PANEL.y + 56 + k * PANEL.row, line, textStyle(rules.length ? 26 : 22, rules.length ? COLORS.greenDark : COLORS.gray)).setOrigin(0.5);
-      if (text.width > 270) text.setScale(270 / text.width);
-      return text;
+    if (!rules.length) {
+      this.panelLines = [this.add.text(PANEL.x, PANEL.y + 56, t('rules.none'), textStyle(22, COLORS.gray)).setOrigin(0.5)];
+      return;
+    }
+    const gap = 6;
+    this.panelLines = rules.map((rule, k) => {
+      const ids = [rule.noun, 'is', ...(rule.not ? ['not'] : []), rule.quality];
+      const width = ids.length * PANEL_TILE + (ids.length - 1) * gap;
+      const row = this.add.container(PANEL.x, PANEL.y + 70 + k * (PANEL_TILE + 12));
+      ids.forEach((id, i) => {
+        const x = -width / 2 + PANEL_TILE / 2 + i * (PANEL_TILE + gap);
+        const tile = this.add.container(this.puzzle.rtl ? -x : x, 0);
+        tile.add([this.add.rectangle(0, 0, PANEL_TILE, PANEL_TILE, WORD_COLOURS[id]).setRounded(10), this.blockFace(id, PANEL_TILE)]);
+        row.add(tile);
+      });
+      return row;
     });
+  }
+
+  // What a rule block shows: the thing's or quality's picture, = for IS,
+  // and a crossed circle for NOT. `size` is the block's width.
+  blockFace(id, size) {
+    const face = this.add.container(0, 0);
+    const bar = Math.max(4, Math.round(size * 0.09));
+    if (id === 'is') {
+      face.add([-1, 1].map((side) => this.add.rectangle(0, side * bar * 1.2, size * 0.5, bar, 0xffffff).setRounded(bar / 2)));
+    } else if (id === 'not') {
+      const r = size * 0.3;
+      face.add([this.add.circle(0, 0, r).setStrokeStyle(bar, 0xffffff), this.add.rectangle(0, 0, r * 2, bar, 0xffffff).setRotation(-Math.PI / 4)]);
+    } else {
+      face.add(art(this, 0, 0, { key: `rules/${id}`, emoji: PICTURES[id], size: Math.round(size * 0.68) }));
+    }
+    return face;
   }
 
   updateButtons() {

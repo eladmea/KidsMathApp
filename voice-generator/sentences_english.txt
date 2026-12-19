@@ -3935,7 +3935,7 @@ puh-eh-nnn-de4ce6cd | puh, eh, nnn…
 puh-ih-guh-042c5b7b | puh, ih, guh…
 push-harder-f06551b5 | Push harder.
 push-softer-ddf2fda8 | Push softer.
-push-the-words-to-make-a-new-sentence-an-96d5ba73 | Push the words to make a new sentence, and the world changes.
+push-them-into-a-new-rule-and-the-world-6b495a55 | Push them into a new rule, and the world changes.
 put-blocks-on-the-empty-side-until-both-081cfe84 | Put blocks on the empty side until both sides weigh the same.
 put-candles-on-the-cake-66370b6a | Put candles on the cake.
 put-eight-corn-on-the-pizza-2f148173 | Put eight corn on the pizza.
@@ -4173,7 +4173,7 @@ soft-push-6f8a5e2b | soft push
 soil-0a6a3b02 | Soil.
 solids-keep-their-shape-liquids-pour-and-774cf3a7 | Solids keep their shape, liquids pour, and gases float around.
 some-colours-add-and-some-multiply-b847d022 | Some colours add and some multiply.
-some-rules-are-word-blocks-a57e138e | Some rules are word blocks.
+some-rules-are-picture-blocks-db2f1998 | Some rules are picture blocks.
 some-tiles-have-two-letters-that-make-on-8119b7fb | Some tiles have two letters that make one sound.
 someone-grabs-your-crayon-without-asking-cbf012ee | Someone grabs your crayon without asking.
 someone-knocks-down-your-tower-on-purpos-f133be91 | Someone knocks down your tower on purpose.

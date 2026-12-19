@@ -1,6 +1,6 @@
 {
-  "intro": "Help the bear get to the honey! Some rules are word blocks. Push the words to make a new sentence, and the world changes.",
-  "instructions": "Push word blocks to make a sentence like ROCK IS LIGHT. ↩️ takes a push back.",
+  "intro": "Help the bear get to the honey! Some rules are picture blocks. Push them into a new rule, and the world changes.",
+  "instructions": "Line up blocks: a thing, =, and what it does. ↩️ takes a push back.",
   "now": "Rules now:",
   "none": "No sentences yet",
   "lost": "Hmm, that way is closed now. Tap undo!",

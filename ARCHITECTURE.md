@@ -138,6 +138,13 @@ node scripts/comfy-picture.mjs <image key> "<subject>" [--kind food|object|place
 | backdrop `Games` (wash 0.35) | a sunny beach playground with colourful toy blocks, balls and a little slide along the edges, smooth pale sand in the middle, soft blue sky | 3 |
 | backdrop `StickerBook` (wash 0.55) | a cosy wooden treehouse room with warm golden light, wooden shelves with little toys along the edges, a plain soft yellow wall in the middle | 2 |
 | backdrop `FunBreak` (wash 0.5) | a bright party lawn with balloons and colourful bunting along the edges, soft pink and blue sky | 2 |
+| `rules/rock` (kind `object`; Rule Blocks, on the board and on its block) | smooth round grey boulder rock | 2 |
+| `rules/tree` (kind `object`) | round green leafy tree with a short brown trunk | 4 |
+| `rules/pond` (kind `object`) | small round pond of clear blue water with a green lily pad, seen from above | 3 |
+| `rules/honey` (kind `object`; a honey pot came out as a white pot every time) | round amber glass jar full of golden yellow honey with a wooden lid | 2 |
+| `rules/solid` (kind `object`; the SOLID block) | solid block of grey stone bricks, a small piece of brick wall | 2 |
+| `rules/light` (kind `object`; the LIGHT block) | single soft white feather | 1 |
+| `rules/goal` (kind `object`; the GOAL block) | shiny golden star | 4 |
 | backdrop `Adventure` (wash 0.55) | a sunny calm sea with a sailing ship and a small island far away on the horizon, soft blue sky with a few clouds | 4 |
 | `kitchen/grater` (kind `object`) | metal box grater with rows of small sharp holes and a black handle on top, standing upright | 4 |
 | `kitchen/knife` (kind `object`) | small kitchen knife with a shiny silver blade and a wooden handle, lying flat sideways | 1 |
