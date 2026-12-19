@@ -42,9 +42,10 @@ describe('crate push maps', () => {
     const rng = seeded(11);
     for (const level of Object.values(LEVELS)) {
       for (const entry of allMaps(level)) {
-        for (let k = 0; k < 2; k++) {
+        for (let k = 0; k < 4; k++) {
           const puzzle = newPuzzle(entry, level, rng);
           expect(play(puzzle)).toBe(true);
+          expect(puzzle.wrong).toBe(0); // the hint never fills a colour wrongly
         }
       }
     }

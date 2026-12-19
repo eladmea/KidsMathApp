@@ -375,6 +375,11 @@ function heap() {
   };
 }
 
+function wrongFill(puzzle, group, crates) {
+  const state = groupState({ ...puzzle, crates }, group);
+  return state.full && !state.right;
+}
+
 // Pushes every crate of `plan` onto its mark: a best-first search that
 // tries the pushes bringing crates closest to their marks first.
 function solvePlan(puzzle, plan, limit) {
@@ -403,6 +408,9 @@ function solvePlan(puzzle, plan, limit) {
         const crates = [...node.crates];
         crates[c] = to;
         if (plan.has(c) && to !== plan.get(c) && frozen(puzzle, crates, c)) continue;
+        // Never through a colour full of the wrong numbers: that costs a point.
+        const landed = puzzle.groups.find((g) => g.marks.includes(to));
+        if (landed && wrongFill(puzzle, landed, crates)) continue;
         const key = keyOf(crates, reach(puzzle, at, crates));
         if (parents.has(key)) continue;
         parents.set(key, { key: node.key, push: { crate: c, dir } });
