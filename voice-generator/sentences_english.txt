@@ -4,23 +4,24 @@ next-new-skill-a517f063 | Next: New skill.
 too-many-0ce5291c | Too many!
 into-the-oven-727355be | Into the oven.
 yes-4e9f3590 | Yes!
-it-bloomed-8288b91a | It bloomed!
-rub-round-and-round-94a63d33 | Rub round and round.
 five-aeb44395 | 5
 six-ca3007ab | 6
 nine-16266f55 | 9
+it-bloomed-8288b91a | It bloomed!
+rub-round-and-round-94a63d33 | Rub round and round.
+four-2f69f5a5 | 4
+eight-d4fa8470 | 8
 two-be248829 | 2
 three-888603c3 | 3
-four-2f69f5a5 | 4
 tap-each-one-45dd122b | Tap each one.
-eight-d4fa8470 | 8
+ten-bd01f454 | 10
 tap-it-4ebd030b | Tap it.
 one-ba2719ef | 1
-ten-bd01f454 | 10
 zero-8b6fe763 | Zero!
+seven-3583acfe | 7
 cat-06745c07 | Cat.
 dog-e668bd09 | Dog.
-seven-3583acfe | 7
+twelve-f5352bb4 | 12
 come-back-tomorrow-to-help-it-grow-more-c5cfa6c8 | Come back tomorrow to help it grow more.
 cut-the-onion-a8b806d1 | Cut the onion.
 fox-b6f3934e | fox
@@ -37,17 +38,19 @@ we-need-six-7eefbbf3 | We need 6.
 we-need-seven-d7e9bdf6 | We need 7.
 we-need-eight-0c0d6818 | We need 8.
 we-need-nine-7709d65d | We need 9.
+fifteen-07cc2b2a | 15
 frog-9bcd89e7 | frog
 start-at-the-traffic-light-9d51eeca | Start at the traffic light.
-twelve-f5352bb4 | 12
-fifteen-07cc2b2a | 15
+sixteen-c5d13fab | 16
+eighteen-a57e9c10 | 18
+twenty-00500da8 | 20
 fff-b3095351 | fff.
 fun-fact-09e4ef50 | Fun fact!
 moon-f184ae40 | Moon.
 puh-55727a72 | puh.
 star-d13b2f71 | Star.
 watch-me-then-start-at-the-green-dot-433801e9 | Watch me, then start at the green dot.
-twenty-00500da8 | 20
+fourteen-01a53a61 | 14
 add-one-more-3139b991 | Add 1 more!
 apple-10bc2abf | Apple.
 banana-d9889f50 | Banana.
@@ -88,8 +91,8 @@ take-three-off-af166943 | Take 3 off.
 tap-each-candle-c8768db4 | Tap each candle!
 we-have-zero-5c5fdfb9 | We have 0.
 what-comes-next-f0d3bd57 | What comes next?
-sixteen-c5d13fab | 16
-eighteen-a57e9c10 | 18
+25-88f291a0 | 25
+30-87f05176 | 30
 add-two-more-cf38f0eb | Add 2 more!
 bear-8a524c53 | bear
 eight-candles-today-441ee2bf | Eight candles today!
@@ -130,9 +133,7 @@ write-seven-on-the-cake-with-icing-abcc2f71 | Write seven on the cake with icing
 write-six-on-the-cake-with-icing-84c0478e | Write six on the cake with icing.
 write-three-on-the-cake-with-icing-e434b2a6 | Write three on the cake with icing.
 write-two-on-the-cake-with-icing-088e4c6c | Write two on the cake with icing.
-fourteen-01a53a61 | 14
-25-88f291a0 | 25
-30-87f05176 | 30
+eleven-8ff53680 | 11
 add-three-more-f79f3f25 | Add 3 more!
 cake-8aea8859 | cake
 crack-two-eggs-into-the-bowl-33e2d63c | Crack 2 eggs into the bowl.
@@ -144,7 +145,9 @@ sss-c33f0730 | sss.
 start-at-the-honey-pot-ef043acb | Start at the honey pot.
 take-five-off-2541b31b | Take 5 off.
 we-have-two-b9e699ff | We have 2.
-eleven-8ff53680 | 11
+thirteen-63374a36 | 13
+seventeen-a4c6ff66 | 17
+24-89f29333 | 24
 add-four-more-13c0c591 | Add 4 more!
 bee-51ae487f | bee
 boat-dcb746fb | boat
@@ -159,10 +162,16 @@ rabbit-cb619ce5 | rabbit
 take-six-off-59c20a53 | Take 6 off.
 tree-6d8b34d5 | tree
 we-have-three-b2980c75 | We have 3.
-thirteen-63374a36 | 13.
-seventeen-a4c6ff66 | 17.
 nineteen-e21ee631 | 19.
-24-89f29333 | 24.
+22-8ff29ca5 | 22.
+26-8bf29659 | 26.
+35-8cf05955 | 35
+40-89e388a9 | 40
+45-8ce38d62 | 45
+50-83e140a0 | 50
+60-15e8e23b | 60
+70-8fe5d0b2 | 70
+80-9201aa55 | 80
 add-five-more-48f36875 | Add 5 more!
 bat-70b773a8 | bat
 book-c1948a38 | book
@@ -195,16 +204,8 @@ turtle-b5bda71f | turtle
 we-have-four-78a873c3 | We have 4.
 100-6733d49c | 100
 two-tablespoons-9bd5b7d7 | 2 tablespoons.
-22-8ff29ca5 | 22.
-26-8bf29659 | 26.
 28-95f2a617 | 28.
-35-8cf05955 | 35
-40-89e388a9 | 40
-45-8ce38d62 | 45
-50-83e140a0 | 50
-60-15e8e23b | 60
-70-8fe5d0b2 | 70
-80-9201aa55 | 80
+55-88e1487f | 55
 90-0bfe98cc | 90
 aah-3d45e18d | aah
 add-six-more-fc49c9ad | Add 6 more!
@@ -245,13 +246,19 @@ ten-groups-of-nine-make-90-f6a12f74 | 10 groups of 9 make 90.
 23-8ef29b12 | 23.
 27-8af294c6 | 27.
 29-94f2a484 | 29.
+32-85f04e50 | 32.
+33-86f04fe3 | 33.
+34-8bf057c2 | 34.
+36-89f0549c | 36.
+37-8af0562f | 37.
+38-8ff05e0e | 38.
+39-90f05fa1 | 39.
 five-groups-of-ten-make-50-fd4aae20 | 5 groups of 10 make 50.
 five-groups-of-five-make-25-da751813 | 5 groups of 5 make 25.
 five-groups-of-six-make-30-b5d0758d | 5 groups of 6 make 30.
 five-groups-of-seven-make-35-f8d9a77b | 5 groups of 7 make 35.
 five-groups-of-eight-make-40-907872a5 | 5 groups of 8 make 40.
 five-groups-of-nine-make-45-f160f7a1 | 5 groups of 9 make 45.
-55-88e1487f | 55.
 65-18e8e6f4 | 65.
 75-8ce5cbf9 | 75.
 a-e40c292c | A!
@@ -353,13 +360,6 @@ two-groups-of-seven-make-fourteen-ff27c407 | 2 groups of 7 make 14.
 two-groups-of-eight-make-sixteen-4aa97bf3 | 2 groups of 8 make 16.
 two-groups-of-nine-make-eighteen-51af6bbb | 2 groups of 9 make 18.
 31-88f05309 | 31.
-32-85f04e50 | 32.
-33-86f04fe3 | 33.
-34-8bf057c2 | 34.
-36-89f0549c | 36.
-37-8af0562f | 37.
-38-8ff05e0e | 38.
-39-90f05fa1 | 39.
 41-88e38716 | 41.
 42-87e38583 | 42.
 43-86e383f0 | 43.
@@ -548,6 +548,7 @@ i-ec0c35c4 | I!
 ih-43387dc4 | ih
 in-their-shoes-66d0a08a | In Their Shoes.
 juh-dbbc27d0 | juh
+jump-quest-6e26b5c7 | Jump Quest.
 k-ee0c38ea | K!
 key-6815c86c | key
 ks-563d18db | ks
@@ -668,6 +669,7 @@ share-90-into-nine-equal-groups-ten-in-e-cfd480a0 | Share 90 into 9 equal groups
 shh-e42df202 | shh
 sight-words-ff0df757 | Sight Words.
 skip-count-dots-11ee60fb | Skip Count Dots.
+skip-count-quest-f249a14f | Skip Count Quest.
 skip-count-runner-e4ffb325 | Skip Count Runner.
 skip-count-snake-71899865 | Skip Count Snake.
 skip-counting-e066464b | Skip Counting.
@@ -2617,6 +2619,7 @@ cover-the-whole-three-40d439e0 | Cover the whole three.
 cover-the-whole-two-d03790f2 | Cover the whole two.
 cows-have-best-friends-dcedd194 | Cows have best friends.
 crack-eight-eggs-into-the-bowl-6dcef56b | Crack 8 eggs into the bowl.
+crack-3d749c61 | Crack!
 crash-1a4d55d8 | Crash!
 crown-34ea9c90 | Crown!
 cut-the-lemons-c1072ce8 | Cut the lemons.
@@ -2686,6 +2689,7 @@ eli-has-the-fish-af2205f2 | Eli has the fish.
 eli-has-the-rabbit-65466088 | Eli has the rabbit.
 eli-has-the-turtle-eb97cfda | Eli has the turtle.
 energy-starts-with-the-sun-9f2f148f | Energy starts with the sun.
+every-bridge-is-missing-a-number-433e1c2d | Every bridge is missing a number.
 everyone-cheers-8943139a | Everyone cheers.
 eye-8ba8ed1a | Eye!
 fair-means-everyone-gets-a-chance-bdc9c920 | Fair means everyone gets a chance.
@@ -2885,6 +2889,7 @@ help-the-bee-fly-straight-down-to-the-fl-d4d641cf | Help the bee fly straight do
 hen-08b4ad08 | Hen!
 here-comes-the-sun-a257e6ef | Here comes the sun.
 here-they-come-908c55c5 | Here they come!
+here-s-a-plank-to-help-you-over-b1cb8254 | Here's a plank to help you over.
 high-five-your-team-d1c36287 | High-five your team.
 hill-37cc676a | Hill!
 hit-02d2b8aa | Hit!
@@ -3523,6 +3528,8 @@ jump-three-at-a-time-number-nine-lands-o-40c2b797 | Jump 3 at a time: number 9 l
 jump-three-at-a-time-number-nine-lands-o-390bb93a | Jump 3 at a time: number 9 lands on sun.
 jump-three-at-a-time-number-nine-lands-o-c0b83c14 | Jump 3 at a time: number 9 lands on yellow.
 jump-on-the-numbers-you-count-3bb77133 | Jump on the numbers you count!
+jump-onto-it-e9951790 | Jump onto it!
+jump-onto-the-number-that-belongs-there-525a2d44 | Jump onto the number that belongs there.
 jump-over-every-cactus-and-count-along-485c974e | Jump over every cactus, and count along!
 jump-that-many-at-a-time-to-reach-the-nu-1385c854 | Jump that many at a time to reach the number.
 jump-a73f5c0d | Jump!
@@ -3606,6 +3613,7 @@ look-at-both-groups-and-tap-the-one-with-62ab521c | Look at both groups and tap 
 look-at-how-each-number-changes-to-get-t-5ff4bef1 | Look at how each number changes to get the next one.
 look-at-the-faces-d07a46d2 | Look at the faces.
 look-at-the-next-numbers-and-build-more-d8251dc3 | Look at the next numbers and build more towers.
+look-at-the-numbers-on-the-bridge-814262d9 | Look at the numbers on the bridge.
 look-at-the-pattern-8f8e45d6 | Look at the pattern.
 look-at-the-stairs-2f5fdc7a | Look at the stairs.
 look-at-the-story-again-i-stayed-up-so-l-ffcbe461 | Look at the story again: I stayed up so late.
@@ -4041,6 +4049,7 @@ rub-your-finger-all-over-the-pizza-to-sp-fb489a93 | Rub your finger all over the
 rug-23cd43c5 | Rug!
 run-into-the-wind-1742cbcb | Run into the wind.
 run-to-the-beat-2d781a9c | Run to the beat!
+run-jump-and-collect-coins-aa48da93 | Run, jump and collect coins!
 run-2acd4eca | Run!
 sad-e61cac07 | Sad!
 sail-c40341b4 | Sail!
@@ -4586,6 +4595,7 @@ take-the-kite-to-the-park-f77e3d02 | Take the kite to the park.
 take-the-medicine-9bf6fa33 | Take the medicine.
 take-the-second-number-away-from-the-fir-88e83e87 | Take the second number away from the first.
 take-turns-46c54806 | Take turns.
+take-your-time-eb739486 | Take your time.
 tall-112cdf96 | Tall!
 tap-one-then-two-then-three-and-see-what-38666901 | Tap 1, then 2, then 3, and see what you draw.
 tap-a-block-to-turn-it-then-drag-it-wher-4c2c7c2f | Tap a block to turn it, then drag it where it fits.
@@ -4719,6 +4729,7 @@ thank-you-chef-265ea294 | Thank you, chef!
 thank-you-3c694558 | Thank you!
 that-block-doesn-t-fit-there-6de3119d | That block doesn't fit there.
 that-block-is-too-big-403aafbf | That block is too big.
+that-number-doesn-t-fit-feeeb38f | That number doesn't fit.
 that-part-repeats-again-and-again-4019f24c | That part repeats again and again.
 that-wave-is-over-d0ef51a3 | That wave is over!
 that-way-everyone-gets-a-fair-chance-b72c4edc | That way everyone gets a fair chance.
@@ -4898,6 +4909,7 @@ the-numbers-go-up-by-ten-each-time-f788d1d7 | The numbers go up by 10 each time.
 the-numbers-go-up-by-two-each-time-bbac62da | The numbers go up by 2 each time.
 the-numbers-go-up-by-five-each-time-fc2349f8 | The numbers go up by 5 each time.
 the-numbers-jump-by-the-same-amount-each-94556ab4 | The numbers jump by the same amount each time.
+the-numbers-will-stay-still-now-fa99345d | The numbers will stay still now.
 the-ocean-7e2b8272 | The ocean.
 the-pattern-adds-one-then-two-then-three-82a7f577 | The pattern adds 1, then 2, then 3, then 4, then 5, so next is 16.
 the-pattern-adds-one-then-two-then-three-9c8d1df2 | The pattern adds 1, then 2, then 3, then 4, then 5, so next is 17.
@@ -5919,6 +5931,7 @@ which-letter-says-tuh-like-in-tiger-c6ce3b36 | Which letter says tuh, like in ti
 which-letter-says-tuh-like-in-tomato-614cdced | Which letter says tuh, like in tomato?
 which-letter-says-tuh-like-in-turtle-56ddfa2d | Which letter says tuh, like in turtle?
 which-number-is-bigger-f4d1cc6b | Which number is bigger?
+which-number-is-missing-from-the-bridge-b2b08571 | Which number is missing from the bridge?
 which-part-helps-you-breathe-7b01acdd | Which part helps you breathe?
 which-part-helps-you-think-and-remember-ed8f1884 | Which part helps you think and remember?
 which-part-of-the-pattern-keeps-repeatin-828937fe | Which part of the pattern keeps repeating?
@@ -6124,6 +6137,7 @@ you-mastered-half-beat-runner-607be23e | You mastered Half Beat Runner!
 you-mastered-hot-dogs-663d392b | You mastered Hot Dogs!
 you-mastered-how-would-you-feel-a18b474d | You mastered How Would You Feel?!
 you-mastered-in-their-shoes-eecab8f6 | You mastered In Their Shoes!
+you-mastered-jump-quest-fac76173 | You mastered Jump Quest!
 you-mastered-letter-catcher-07241271 | You mastered Letter Catcher!
 you-mastered-letter-dots-2958835f | You mastered Letter Dots!
 you-mastered-letter-hide-and-seek-59740e76 | You mastered Letter Hide and Seek!
@@ -6164,6 +6178,7 @@ you-mastered-scale-master-9c6ff29d | You mastered Scale Master!
 you-mastered-sh-ch-th-wh-a06df87e | You mastered sh ch th wh!
 you-mastered-sight-words-7a7c7adb | You mastered Sight Words!
 you-mastered-skip-count-dots-89fe3f4f | You mastered Skip Count Dots!
+you-mastered-skip-count-quest-4cf1853b | You mastered Skip Count Quest!
 you-mastered-skip-count-runner-1b9829b1 | You mastered Skip Count Runner!
 you-mastered-skip-count-snake-3c52d959 | You mastered Skip Count Snake!
 you-mastered-skip-counting-3f9714b7 | You mastered Skip Counting!

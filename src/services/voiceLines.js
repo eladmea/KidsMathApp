@@ -27,6 +27,7 @@ import { LEVELS as DOT_LEVELS, allLabels } from '../logic/connectDots';
 import { LEVELS as DEFENSE_LEVELS, allFacts } from '../logic/numberDefense';
 import { LEVELS as SNAKE_LEVELS, allLabels as snakeLabels } from '../logic/numberSnake';
 import { LEVELS as BEAT_LEVELS, allValues as beatValues } from '../logic/beatRunner';
+import { LEVELS as JUMP_LEVELS, allValues as jumpValues } from '../logic/jumpQuest';
 import { allWords as battleWords } from '../logic/wordBattle';
 import { allLines as letterCatcherLines } from '../logic/letterCatcher';
 import { allLines as letterHideLines } from '../logic/letterHide';
@@ -83,6 +84,7 @@ const SHOWN = new Set([
   'crates.instructions',
   'rules.instructions',
   'beat.instructions',
+  'jump.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
@@ -308,6 +310,8 @@ export function voiceLines(language, { samples = SAMPLES } = {}) {
         .filter((value) => value === Math.floor(value))
         .forEach((number) => add(say.dots.number({ number }), 'game: beat runner'))
     );
+    // Jump Quest says each missing number once it is in place.
+    Object.values(JUMP_LEVELS).forEach((level) => jumpValues(level).forEach((number) => add(say.dots.number({ number }), 'game: jump quest')));
   }
 
   // Word Battle reads every word a child can spell.

@@ -795,4 +795,66 @@ await results();
 s = await state();
 check('beat: the round ends at results with 5 of 6', s.score === 5 && s.total === 6, JSON.stringify({ score: s.score, total: s.total }));
 
+// ---- Skip Count Quest (ages 7-8) ----
+// The course's clock is real time, so the walkthrough runs it with the arrow
+// keys, reading where the runner is.
+for (let i = 0; i < 4 && !['WorldMap', 'Profiles'].includes(await t.scene()); i++) {
+  await tap((await t.scene()) === 'Results' ? 'map' : 'back');
+  await sleep(600);
+}
+await openSkill('Sam', 'math-jump-quest-skip', 'JumpQuest');
+s = await state();
+check('jump: four number bridges, the first counting by 2s', s.gaps.length === 4 && s.gap.before[1] - s.gap.before[0] === 2 && s.gap.choices.includes(s.gap.answer) && s.picks.length === 3, JSON.stringify(s.gap));
+await t.shot(dir, 'n-jump-start');
+const jq = (test, arg, ms = 15000) => waitFor(test, arg, ms);
+// Hold → until the runner reaches x (or falls).
+async function runTo(x) {
+  await t.page.keyboard.down('ArrowRight');
+  await jq((to) => window.__mathplay.state.x >= to || window.__mathplay.state.step !== 'run', x);
+}
+// Jump the first pit.
+const pit = s.pit;
+check('jump: the course starts with a pit', pit.kind === 'pit', JSON.stringify(pit));
+await runTo(pit.x - 40);
+await t.page.keyboard.press('Space');
+await jq((end) => window.__mathplay.state.grounded && window.__mathplay.state.x > end, pit.x + pit.w);
+check('jump: jumped the pit without falling', (await state()).falls === 0, JSON.stringify(await state()));
+// Jump onto the platform with `value` in the first gap; returns the state
+// once the runner has landed on it, or fallen.
+async function jumpOnto(value) {
+  const gap = (await state()).gap;
+  await runTo(gap.x - 20);
+  await t.page.keyboard.press('Space');
+  await jq(([v]) => {
+    const st = window.__mathplay.state;
+    const pick = st.picks.find((p) => p.value === v);
+    return st.step !== 'run' || !pick || st.x >= pick.x + pick.w / 2 - 12;
+  }, [value]);
+  await t.page.keyboard.up('ArrowRight');
+  await jq(() => window.__mathplay.state.grounded || window.__mathplay.state.step !== 'run');
+  return state();
+}
+const firstGap = s.gap;
+const wrongValue = firstGap.choices.find((v) => v !== firstGap.answer);
+s = await jumpOnto(wrongValue);
+check('jump: a wrong number cracks under the runner', s.gaps[0].tries === 1 && !s.gaps[0].solved, JSON.stringify(s.gaps[0]));
+await sleep(100);
+await t.shot(dir, 'n-jump-crack');
+await jq(() => window.__mathplay.state.step === 'fallen');
+await jq(() => window.__mathplay.state.step === 'run');
+s = await state();
+check('jump: falling goes back to the flag before the bridge, the wrong number gone', s.falls === 1 && s.x < firstGap.x && s.picks.length === 2 && !s.picks.some((p) => p.value === wrongValue), JSON.stringify(s));
+s = await jumpOnto(firstGap.answer);
+await jq(() => window.__mathplay.state.gaps[0].solved);
+s = await state();
+check('jump: the right number mends the bridge (no point after a wrong try)', s.gaps[0].solved && s.score === 0 && s.gap.index === 1, JSON.stringify(s.gaps));
+check('jump: the missing number is said', (await t.spoken()).includes(String(firstGap.answer)), JSON.stringify((await t.spoken()).slice(-3)));
+await runTo(firstGap.x + 520);
+await t.page.keyboard.up('ArrowRight');
+await sleep(300);
+await t.shot(dir, 'n-jump-mended');
+// The on-screen jump button works too.
+await tap('jump');
+await jq(() => !window.__mathplay.state.grounded, null, 3000).then(() => check('jump: the ⬆️ button jumps', true)).catch(() => check('jump: the ⬆️ button jumps', false));
+
 process.exit(await t.finish());

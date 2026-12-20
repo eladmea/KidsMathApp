@@ -1,0 +1,10 @@
+{
+  "intro": "Run, jump and collect coins! Every bridge is missing a number. Jump onto the number that belongs there.",
+  "instructions": "Hold ◀️ ▶️ to run. Tap ⬆️ to jump.",
+  "say": {
+    "gap": "Which number is missing from the bridge? Jump onto it!",
+    "wrong": "Crack! That number doesn't fit. Look at the numbers on the bridge.",
+    "help": "Here's a plank to help you over.",
+    "calm": "The numbers will stay still now. Take your time."
+  }
+}
