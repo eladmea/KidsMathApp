@@ -12,6 +12,8 @@
 // bug that gets through, the speed button, the boss, stars, a whole round;
 // ages 9-10: the bigger tables). Skip Count Snake (ages 7-8: it waits for a
 // tap, the arrow keys steer it, the next number makes it longer and is said).
+// Half Beat Runner (ages 9-10: jumping on the beat, halves said out loud, a
+// night part, bumps back to the flag, the night lifting, a whole round).
 //   node e2e/numbers.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, drawAllDots, open, seedPlayers, sleep } from './helpers.mjs';
 
@@ -740,5 +742,57 @@ await t.shot(dir, 'n-snake-ate');
 await tap('back');
 await t.waitScene('Island');
 check('snake: ← leaves the game', true);
+
+// ---- Half Beat Runner (ages 9-10) ----
+// The run's clock is real time, so the walkthrough jumps when the game says
+// a jump would clear the next cactus (jumpNow).
+await tap('back');
+await t.waitScene('WorldMap');
+await openSkill('Ada', 'math-beat-runner-halves', 'BeatRunner');
+s = await state();
+check('beat: three parts counting by halves, the second at night', s.parts === 3 && s.by === 1.5 && s.cacti.join() === '1.5,3,4.5,6,7.5,9' && s.shown, JSON.stringify(s));
+await t.shot(dir, 'n-beat-day');
+const beatState = () => waitFor(() => window.__mathplay.scene !== 'BeatRunner' || window.__mathplay.state.step !== 'run' || window.__mathplay.state.jumpNow, null, 20000);
+// Runs one part: jumps over every cactus (tapping the course for the first
+// one), or doesn't jump at all. Returns the state when it stops.
+async function beatPart({ jumps = true, tapFirst = false } = {}) {
+  await waitFor(() => window.__mathplay.state.step === 'run', null, 10000);
+  for (let guard = 0; guard < 40; guard++) {
+    await beatState();
+    const now = await state();
+    if (now.step !== 'run' || !jumps) {
+      if (now.step === 'run') await waitFor(() => window.__mathplay.state.step !== 'run', null, 20000);
+      return state();
+    }
+    if (tapFirst && guard === 0) await tap('track');
+    else await t.page.keyboard.press('Space');
+    await waitFor(() => !window.__mathplay.state.jumpNow || window.__mathplay.state.step !== 'run', null, 4000);
+  }
+  return state();
+}
+s = await beatPart({ tapFirst: true });
+check('beat: jumping on the beat clears every cactus, counted out loud', s.step === 'between' && s.results.length === 1 && s.results[0].points === 2, JSON.stringify(s.results));
+check('beat: halves are said as halves', (await t.spoken()).includes('1 and a half'), JSON.stringify((await t.spoken()).slice(-4)));
+await waitFor(() => window.__mathplay.state.part === 1 && window.__mathplay.state.step === 'ready', null, 8000);
+s = await state();
+check('beat: the second part is at night, its cacti hidden', s.night && !s.shown, JSON.stringify(s));
+await sleep(500);
+await t.shot(dir, 'n-beat-night');
+s = await beatPart({ jumps: false });
+check('beat: no jump bumps into the first cactus', s.step === 'fallen' && s.bumps === 1, JSON.stringify(s));
+await waitFor(() => window.__mathplay.state.step === 'ready', null, 8000);
+s = await state();
+check('beat: a bump starts the part again from its flag', s.part === 1 && s.cleared.length === 0 && !s.shown, JSON.stringify(s));
+s = await beatPart({ jumps: false });
+await waitFor(() => window.__mathplay.state.step === 'ready', null, 8000);
+check('beat: after two bumps the night lifts', (await state()).shown && (await state()).bumps === 2);
+s = await beatPart();
+check('beat: the part after bumps scores 1', s.results.length === 2 && s.results[1].points === 1, JSON.stringify(s.results));
+await waitFor(() => window.__mathplay.state.part === 2 && window.__mathplay.state.step === 'ready', null, 8000);
+check('beat: the last part counts by 2½ at night', (await state()).by === 2.5 && (await state()).night);
+s = await beatPart();
+await results();
+s = await state();
+check('beat: the round ends at results with 5 of 6', s.score === 5 && s.total === 6, JSON.stringify({ score: s.score, total: s.total }));
 
 process.exit(await t.finish());

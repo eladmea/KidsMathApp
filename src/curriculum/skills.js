@@ -45,6 +45,7 @@ export const SKILLS = [
   { id: 'math-dots-20', subject: 'math', band: 'explorers', emoji: '⭐', screen: 'ConnectDots', dotsLevel: 'twenty', prereqs: ['math-next-number'] },
   // Number Snake: steer a snake to eat numbers (or letters) in order (`snakeLevel`, logic/numberSnake.js).
   { id: 'math-snake', subject: 'math', band: 'explorers', emoji: '🐍', screen: 'NumberSnake', snakeLevel: 'count', prereqs: ['math-next-number'] },
+  { id: 'math-beat-runner', subject: 'math', band: 'explorers', emoji: '🥁', screen: 'BeatRunner', beatLevel: 'twos', prereqs: ['math-next-number'] },
   { id: 'math-make-10', subject: 'math', band: 'explorers', emoji: '🔟', screen: 'MakeTen', tenLevel: 'ten', prereqs: ['math-add-10'] },
   { id: 'math-block-tower-10', subject: 'math', band: 'explorers', emoji: '🗼', screen: 'BlockTower', towerLevel: 'big', prereqs: ['math-bigger-number'] },
 
@@ -60,6 +61,7 @@ export const SKILLS = [
   { id: 'math-pairs-words', subject: 'math', band: 'builders', emoji: '🔠', screen: 'NumberPairs', pairsLevel: 'words', prereqs: [] },
   { id: 'math-dots-skip', subject: 'math', band: 'builders', emoji: '🌟', screen: 'ConnectDots', dotsLevel: 'skip', prereqs: ['math-skip-count'] },
   { id: 'math-snake-skip', subject: 'math', band: 'builders', emoji: '🐉', screen: 'NumberSnake', snakeLevel: 'skip', prereqs: ['math-skip-count'] },
+  { id: 'math-beat-runner-steps', subject: 'math', band: 'builders', emoji: '🎵', screen: 'BeatRunner', beatLevel: 'steps', prereqs: ['math-skip-count'] },
   { id: 'math-make-20', subject: 'math', band: 'builders', emoji: '🫙', screen: 'MakeTen', tenLevel: 'twenty', prereqs: ['math-add-20'] },
   { id: 'math-make-100', subject: 'math', band: 'builders', emoji: '💯', screen: 'MakeTen', tenLevel: 'hundred', prereqs: ['math-add-100'] },
   // Number Defense: build times-table towers to stop numbered bugs (`defenseLevel`, logic/numberDefense.js).
@@ -74,6 +76,7 @@ export const SKILLS = [
   { id: 'math-number-line-1000', subject: 'math', band: 'masters', emoji: '🪂', generator: 'number-line-1000', prereqs: ['math-number-line-100'] },
   { id: 'math-defense-tables', subject: 'math', band: 'masters', emoji: '🛡️', screen: 'NumberDefense', defenseLevel: 'tables', prereqs: ['math-mult-10'] },
   { id: 'math-balance-times', subject: 'math', band: 'masters', emoji: '🏋️', screen: 'BalanceScale', scaleLevel: 'times', prereqs: ['math-mult-10'] },
+  { id: 'math-beat-runner-halves', subject: 'math', band: 'masters', emoji: '🎶', screen: 'BeatRunner', beatLevel: 'halves', prereqs: [] },
 
   // ---- Word Woods ----
   // Order follows the National Reading Panel progression: hear sounds first
@@ -166,7 +169,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush', 'RuleBlocks'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush', 'RuleBlocks', 'BeatRunner'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));

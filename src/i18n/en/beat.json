@@ -1,0 +1,12 @@
+{
+  "intro": "Run to the beat! Tap to jump over each cactus, and count along.",
+  "instructions": "Tap anywhere to jump.",
+  "countBy": "Count by {by}",
+  "say": {
+    "day": "Jump over every cactus, and count along!",
+    "night": "Night time! The cacti are hidden. Jump on the numbers you count!",
+    "lifted": "Here comes the sun. Now you can see the cacti.",
+    "bump": "Bump! Back to the flag.",
+    "half": "{whole} and a half"
+  }
+}

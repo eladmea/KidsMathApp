@@ -26,6 +26,7 @@ import { LEVELS as TEN_LEVELS, allPairs } from '../logic/makeTen';
 import { LEVELS as DOT_LEVELS, allLabels } from '../logic/connectDots';
 import { LEVELS as DEFENSE_LEVELS, allFacts } from '../logic/numberDefense';
 import { LEVELS as SNAKE_LEVELS, allLabels as snakeLabels } from '../logic/numberSnake';
+import { LEVELS as BEAT_LEVELS, allValues as beatValues } from '../logic/beatRunner';
 import { allWords as battleWords } from '../logic/wordBattle';
 import { allLines as letterCatcherLines } from '../logic/letterCatcher';
 import { allLines as letterHideLines } from '../logic/letterHide';
@@ -81,6 +82,7 @@ const SHOWN = new Set([
   'battle.instructions',
   'crates.instructions',
   'rules.instructions',
+  'beat.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
@@ -107,6 +109,7 @@ function templateValues() {
     'island.firstPlay': [...new Set(prereqSets)].map((skills) => ({ skills })),
     'roboPath.introLoops': range(1, 5).map((limit) => ({ limit })),
     'defense.sayFact': [...new Map(Object.values(DEFENSE_LEVELS).flatMap(allFacts).map((f) => [`${f.number}x${f.a}`, f])).values()],
+    'beat.say.half': [...new Set(Object.values(BEAT_LEVELS).flatMap(beatValues).filter((v) => v !== Math.floor(v)).map((v) => Math.floor(v)))].map((whole) => ({ whole })),
     'makeTen.sayMerge': Object.values(TEN_LEVELS).flatMap((level) => allPairs(level).map(({ a, b }) => ({ a, b, total: level.target }))),
   };
 }
@@ -298,6 +301,12 @@ export function voiceLines(language, { samples = SAMPLES } = {}) {
     // Number Snake says the same labels.
     Object.values(SNAKE_LEVELS).forEach((level) =>
       snakeLabels(level, ALPHABET).forEach((label) => add(level.kind === 'letters' ? say.dots.letter({ letter: label }) : say.dots.number({ number: label }), 'game: dots'))
+    );
+    // Beat Runner counts each cactus: whole numbers here, halves below.
+    Object.values(BEAT_LEVELS).forEach((level) =>
+      beatValues(level)
+        .filter((value) => value === Math.floor(value))
+        .forEach((number) => add(say.dots.number({ number }), 'game: beat runner'))
     );
   }
 

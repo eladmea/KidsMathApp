@@ -145,6 +145,7 @@ node scripts/comfy-picture.mjs <image key> "<subject>" [--kind food|object|place
 | `rules/solid` (kind `object`; the SOLID block) | solid block of grey stone bricks, a small piece of brick wall | 2 |
 | `rules/light` (kind `object`; the LIGHT block) | single soft white feather | 1 |
 | `rules/goal` (kind `object`; the GOAL block) | shiny golden star | 4 |
+| backdrop `BeatRunner` (wash 0.35; a desert with cacti in it had one right on the course, looking like an obstacle, so no cacti) | a sunny desert with smooth soft orange sand dunes and red rock mesas far away on the horizon, a wide clear pale blue sky with a few small white clouds | 2 |
 | backdrop `Adventure` (wash 0.55) | a sunny calm sea with a sailing ship and a small island far away on the horizon, soft blue sky with a few clouds | 4 |
 | `kitchen/grater` (kind `object`) | metal box grater with rows of small sharp holes and a black handle on top, standing upright | 4 |
 | `kitchen/knife` (kind `object`) | small kitchen knife with a shiny silver blade and a wooden handle, lying flat sideways | 1 |
