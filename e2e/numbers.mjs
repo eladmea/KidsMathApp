@@ -16,6 +16,7 @@
 // night part, bumps back to the flag, the night lifting, a whole round).
 //   node e2e/numbers.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, drawAllDots, open, seedPlayers, sleep } from './helpers.mjs';
+import { SLING, TOWERS, aimAt } from '../src/logic/flingFort.js';
 
 const [dir, width, height, label] = [process.argv[2] || '.', Number(process.argv[3] || 844), Number(process.argv[4] || 390), process.argv[5] || 'phone'];
 const t = await open({ width, height, label });
@@ -856,5 +857,47 @@ await t.shot(dir, 'n-jump-mended');
 // The on-screen jump button works too.
 await tap('jump');
 await jq(() => !window.__mathplay.state.grounded, null, 3000).then(() => check('jump: the ⬆️ button jumps', true)).catch(() => check('jump: the ⬆️ button jumps', false));
+
+// ---- Fling Fort (ages 5-6) ----
+// Aims with the game's own sums (logic/flingFort.js), then drags the sling.
+await t.page.keyboard.up('ArrowRight');
+for (let i = 0; i < 4 && !['WorldMap', 'Profiles'].includes(await t.scene()); i++) {
+  await tap((await t.scene()) === 'Results' ? 'map' : 'back');
+  await sleep(600);
+}
+await openSkill('Leo', 'math-fling-fort', 'FlingFort');
+s = await state();
+check('fling: a question and four numbers on the fort, the answer among them', s.slots.length === 4 && s.slots.includes(s.answer) && s.guide === 1, JSON.stringify(s));
+await sleep(400);
+await t.shot(dir, 'n-fling-start');
+// Pulls the sling back and lets go; resolves with the state once judged.
+async function fling(pull) {
+  await waitFor(() => window.__mathplay.state.step === 'aim', null, 10000);
+  await t.drag([[SLING.x, SLING.y], [SLING.x + pull.dx / 2, SLING.y + pull.dy / 2], [SLING.x + pull.dx, SLING.y + pull.dy]], 6);
+  await waitFor(() => window.__mathplay.state.step !== 'fly' && window.__mathplay.state.step !== 'aim', null, 10000);
+  return state();
+}
+const towerTop = (slot) => ({ x: TOWERS[slot].x, y: 600 - 35 - (TOWERS[slot].height - 1) * 71 });
+const aimSlot = (slot) => {
+  const top = towerTop(slot);
+  return aimAt(top.x - 20, top.y - 10);
+};
+const first = s;
+const wrongSlot = first.slots.findIndex((v) => v !== first.answer);
+s = await fling(aimSlot(wrongSlot));
+check('fling: hitting another number is wrong, and it is blank on the next try', s.result === 'wrong' && s.tries === 1 && s.slots[wrongSlot] === null, JSON.stringify(s));
+await sleep(300);
+await t.shot(dir, 'n-fling-wrong');
+s = await fling({ dx: -60, dy: 10 });
+check('fling: a weak pull falls short and says so', s.result === 'short' && s.misses === 1, JSON.stringify(s));
+s = await fling(aimSlot(first.slots.indexOf(first.answer)));
+check('fling: the answer bursts off the fort (no point after a wrong try)', s.result === 'right' && s.score === 0, JSON.stringify(s));
+check('fling: the sum is explained', (await t.spoken()).some((line) => line.includes(String(first.answer))), JSON.stringify((await t.spoken()).slice(-3)));
+await waitFor(() => window.__mathplay.state.index === 1 && window.__mathplay.state.step === 'aim', null, 10000);
+s = await state();
+s = await fling(aimSlot(s.slots.indexOf(s.answer)));
+check('fling: right first time scores', s.result === 'right' && s.score === 1, JSON.stringify(s));
+await sleep(150);
+await t.shot(dir, 'n-fling-right');
 
 process.exit(await t.finish());

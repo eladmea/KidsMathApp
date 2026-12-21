@@ -47,6 +47,8 @@ export const SKILLS = [
   { id: 'math-snake', subject: 'math', band: 'explorers', emoji: '🐍', screen: 'NumberSnake', snakeLevel: 'count', prereqs: ['math-next-number'] },
   // Jump Quest: a platformer whose bridges are number lines (`jumpLevel`, logic/jumpQuest.js).
   { id: 'math-jump-quest', subject: 'math', band: 'explorers', emoji: '🐇', screen: 'JumpQuest', jumpLevel: 'ones', prereqs: ['math-next-number'] },
+  // Fling Fort: sling a stone at the block with the answer (`flingLevel`, logic/flingFort.js).
+  { id: 'math-fling-fort', subject: 'math', band: 'explorers', emoji: '🪨', screen: 'FlingFort', flingLevel: 'add', prereqs: ['math-add-10'] },
   { id: 'math-beat-runner', subject: 'math', band: 'explorers', emoji: '🥁', screen: 'BeatRunner', beatLevel: 'twos', prereqs: ['math-next-number'] },
   { id: 'math-make-10', subject: 'math', band: 'explorers', emoji: '🔟', screen: 'MakeTen', tenLevel: 'ten', prereqs: ['math-add-10'] },
   { id: 'math-block-tower-10', subject: 'math', band: 'explorers', emoji: '🗼', screen: 'BlockTower', towerLevel: 'big', prereqs: ['math-bigger-number'] },
@@ -64,6 +66,7 @@ export const SKILLS = [
   { id: 'math-dots-skip', subject: 'math', band: 'builders', emoji: '🌟', screen: 'ConnectDots', dotsLevel: 'skip', prereqs: ['math-skip-count'] },
   { id: 'math-snake-skip', subject: 'math', band: 'builders', emoji: '🐉', screen: 'NumberSnake', snakeLevel: 'skip', prereqs: ['math-skip-count'] },
   { id: 'math-jump-quest-skip', subject: 'math', band: 'builders', emoji: '🌉', screen: 'JumpQuest', jumpLevel: 'tens', prereqs: ['math-skip-count'] },
+  { id: 'math-fling-fort-times', subject: 'math', band: 'builders', emoji: '🎯', screen: 'FlingFort', flingLevel: 'times', prereqs: ['math-mult-2-5-10'] },
   { id: 'math-beat-runner-steps', subject: 'math', band: 'builders', emoji: '🎵', screen: 'BeatRunner', beatLevel: 'steps', prereqs: ['math-skip-count'] },
   { id: 'math-make-20', subject: 'math', band: 'builders', emoji: '🫙', screen: 'MakeTen', tenLevel: 'twenty', prereqs: ['math-add-20'] },
   { id: 'math-make-100', subject: 'math', band: 'builders', emoji: '💯', screen: 'MakeTen', tenLevel: 'hundred', prereqs: ['math-add-100'] },
@@ -79,6 +82,7 @@ export const SKILLS = [
   { id: 'math-number-line-1000', subject: 'math', band: 'masters', emoji: '🪂', generator: 'number-line-1000', prereqs: ['math-number-line-100'] },
   { id: 'math-defense-tables', subject: 'math', band: 'masters', emoji: '🛡️', screen: 'NumberDefense', defenseLevel: 'tables', prereqs: ['math-mult-10'] },
   { id: 'math-balance-times', subject: 'math', band: 'masters', emoji: '🏋️', screen: 'BalanceScale', scaleLevel: 'times', prereqs: ['math-mult-10'] },
+  { id: 'math-fling-fort-tables', subject: 'math', band: 'masters', emoji: '🏹', screen: 'FlingFort', flingLevel: 'big', prereqs: ['math-mult-10'] },
   { id: 'math-beat-runner-halves', subject: 'math', band: 'masters', emoji: '🎶', screen: 'BeatRunner', beatLevel: 'halves', prereqs: [] },
 
   // ---- Word Woods ----
@@ -172,7 +176,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush', 'RuleBlocks', 'BeatRunner', 'JumpQuest'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush', 'RuleBlocks', 'BeatRunner', 'JumpQuest', 'FlingFort'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));

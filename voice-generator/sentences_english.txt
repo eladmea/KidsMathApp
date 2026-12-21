@@ -89,6 +89,7 @@ take-one-off-a50efcab | Take 1 off.
 take-two-off-d13f3385 | Take 2 off.
 take-three-off-af166943 | Take 3 off.
 tap-each-candle-c8768db4 | Tap each candle!
+try-another-one-85ab0835 | Try another one.
 we-have-zero-5c5fdfb9 | We have 0.
 what-comes-next-f0d3bd57 | What comes next?
 25-88f291a0 | 25
@@ -119,7 +120,6 @@ take-four-off-36437043 | Take 4 off.
 tap-the-bowl-five-times-28f88da3 | Tap the bowl 5 times.
 three-candles-today-892fc9d0 | Three candles today!
 three-toppings-please-e8fbbb75 | Three toppings, please!
-try-another-one-85ab0835 | Try another one.
 tuh-9b28ce3e | tuh.
 two-candles-today-32f44106 | Two candles today!
 two-toppings-please-606c6c87 | Two toppings, please!
@@ -267,6 +267,7 @@ ball-348f1364 | ball
 bath-30cb3740 | bath
 bed-50ae46ec | bed
 bell-826e1638 | bell
+bonk-e190eb01 | Bonk!
 bug-73d58d75 | bug
 bump-623c0fb5 | Bump!
 c-e60c2c52 | C!
@@ -460,13 +461,13 @@ bear-feels-sad-cd95df66 | Bear feels sad.
 beat-runner-f41c74f5 | Beat Runner.
 bee-paths-487bec07 | Bee Paths.
 big-division-29bbf69c | Big Division.
+big-tables-fort-6b5e9013 | Big Tables Fort.
 big-times-tables-2e399a70 | Big Times Tables.
 bigger-number-b607edb6 | Bigger Number.
 bird-977128b2 | Bird!
 birthday-cake-9fa2cea0 | Birthday Cake.
 block-tower-be9b8973 | Block Tower.
 blue-square-f0bea580 | Blue square.
-bonk-e190eb01 | Bonk!
 boop-the-bunny-49622882 | Boop the bunny!
 bucket-f3788f37 | bucket
 bugs-are-marching-to-the-castle-b989af83 | Bugs are marching to the castle!
@@ -500,6 +501,7 @@ fill-the-letter-with-blocks-2a7dd5e7 | Fill the letter with blocks!
 fill-the-number-a99cee34 | Fill the Number.
 find-the-pairs-beddbee4 | Find the pairs!
 find-the-shape-9c6edc18 | Find the Shape.
+fling-fort-515b8fae | Fling Fort.
 food-chains-c7451b59 | Food Chains.
 fox-feels-angry-f2b7eb12 | Fox feels angry.
 freeze-zoo-5dd3d88a | Freeze Zoo.
@@ -831,6 +833,7 @@ times-two-five-ten-4dc56156 | Times 2, 5 & 10.
 times-crate-push-11b50002 | Times Crate Push.
 times-means-groups-of-57f1c97e | Times means groups of.
 times-table-defense-61606c99 | Times Table Defense.
+times-table-fort-6c5d5926 | Times Table Fort.
 times-tables-to-ten-61b291e4 | Times Tables to 10.
 to-build-a-stable-tower-put-the-big-bloc-50e4258e | To build a stable tower, put the big blocks at the bottom.
 tricky-patterns-27e0070e | Tricky Patterns.
@@ -3551,6 +3554,7 @@ kit-6cf7bb37 | Kit!
 kitchen-cove-b6f9281a | Kitchen Cove
 kite-dbfbe216 | Kite!
 kitten-33cfde0e | Kitten!
+knock-the-answer-off-the-fort-1905d04d | Knock the answer off the fort!
 koalas-sleep-up-to-twenty-hours-a-day-7dbe06ca | Koalas sleep up to 20 hours a day.
 kuh-aah-tuh-a6d6a27c | kuh, aah, tuh…
 kuh-uh-puh-1c47fc95 | kuh, uh, puh…
@@ -3724,6 +3728,7 @@ now-you-can-push-the-honey-e010e7ca | Now you can push the honey!
 now-you-can-push-the-pond-75cf310c | Now you can push the pond!
 now-you-can-push-trees-c87e716b | Now you can push trees!
 now-you-can-see-the-cacti-a0ae0f44 | Now you can see the cacti.
+now-you-can-see-where-the-stone-will-fly-16dc9cf5 | Now you can see where the stone will fly.
 now-you-can-walk-over-the-pond-e4d9fdff | Now you can walk over the pond!
 now-you-can-walk-through-rocks-498706c8 | Now you can walk through rocks!
 now-you-can-walk-through-trees-672c5adf | Now you can walk through trees!
@@ -3955,6 +3960,9 @@ pot-5533661c | Pot!
 present-1e801cec | Present!
 puh-eh-nnn-de4ce6cd | puh, eh, nnn…
 puh-ih-guh-042c5b7b | puh, ih, guh…
+pull-back-a-little-less-85b4e02b | Pull back a little less.
+pull-back-further-fa9c0227 | Pull back further.
+pull-the-stone-back-in-the-sling-aim-and-9dd2e5a1 | Pull the stone back in the sling, aim, and let go.
 push-harder-f06551b5 | Push harder.
 push-softer-ddf2fda8 | Push softer.
 push-them-into-a-new-rule-and-the-world-6b495a55 | Push them into a new rule, and the world changes.
@@ -4729,6 +4737,7 @@ thank-you-chef-265ea294 | Thank you, chef!
 thank-you-3c694558 | Thank you!
 that-block-doesn-t-fit-there-6de3119d | That block doesn't fit there.
 that-block-is-too-big-403aafbf | That block is too big.
+that-block-isn-t-the-answer-0585b13a | That block isn't the answer.
 that-number-doesn-t-fit-feeeb38f | That number doesn't fit.
 that-part-repeats-again-and-again-4019f24c | That part repeats again and again.
 that-wave-is-over-d0ef51a3 | That wave is over!
@@ -5108,9 +5117,11 @@ tin-bd0aeeb0 | Tin!
 tiny-ocean-plants-use-sunlight-c5c62eb0 | Tiny ocean plants use sunlight.
 tip-bb0aeb8a | Tip!
 tomato-starts-with-tuh-32a324d9 | tomato starts with tuh!
+too-far-a5d6ae78 | Too far!
 too-hard-5e089bc6 | Too hard!
 too-heavy-7b022fae | Too heavy!
 too-much-79ca1286 | Too much!
+too-short-df426e53 | Too short!
 too-soft-3067df1f | Too soft!
 tooth-0a0a25b5 | Tooth!
 top-a710dc3c | Top!
@@ -6112,6 +6123,7 @@ you-mastered-banana-muffins-c62a2d56 | You mastered Banana Muffins!
 you-mastered-beat-runner-fd3927b1 | You mastered Beat Runner!
 you-mastered-bee-paths-7a7ed76b | You mastered Bee Paths!
 you-mastered-big-division-98cd2a78 | You mastered Big Division!
+you-mastered-big-tables-fort-60a41a87 | You mastered Big Tables Fort!
 you-mastered-big-times-tables-0d1578fc | You mastered Big Times Tables!
 you-mastered-bigger-number-531fe69a | You mastered Bigger Number!
 you-mastered-birthday-cake-3b5e3614 | You mastered Birthday Cake!
@@ -6130,6 +6142,7 @@ you-mastered-feelings-faces-81d812ca | You mastered Feelings Faces!
 you-mastered-feelings-friends-376ef595 | You mastered Feelings Friends!
 you-mastered-fill-the-number-b37a3238 | You mastered Fill the Number!
 you-mastered-find-the-shape-43af52bc | You mastered Find the Shape!
+you-mastered-fling-fort-3eba606a | You mastered Fling Fort!
 you-mastered-food-chains-8867466d | You mastered Food Chains!
 you-mastered-freeze-zoo-7e4d501e | You mastered Freeze Zoo!
 you-mastered-growing-patterns-4b11635d | You mastered Growing Patterns!
@@ -6194,6 +6207,7 @@ you-mastered-tall-tower-c31cfe93 | You mastered Tall Tower!
 you-mastered-times-two-five-ten-cdf848ea | You mastered Times 2, 5 & 10!
 you-mastered-times-crate-push-b0ad58c6 | You mastered Times Crate Push!
 you-mastered-times-table-defense-e07315b5 | You mastered Times Table Defense!
+you-mastered-times-table-fort-bac45a02 | You mastered Times Table Fort!
 you-mastered-times-tables-to-ten-be866a78 | You mastered Times Tables to 10!
 you-mastered-tricky-patterns-0f4f2ed2 | You mastered Tricky Patterns!
 you-mastered-turkey-burgers-e0be8f65 | You mastered Turkey Burgers!

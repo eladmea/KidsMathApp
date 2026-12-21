@@ -1,0 +1,11 @@
+{
+  "intro": "Knock the answer off the fort! Pull the stone back in the sling, aim, and let go.",
+  "instructions": "Pull the stone back, aim at the answer, and let go.",
+  "aim": "{angle}°  ·  power {power}",
+  "say": {
+    "wrong": "Bonk! That block isn't the answer. Try another one.",
+    "short": "Too short! Pull back further.",
+    "long": "Too far! Pull back a little less.",
+    "help": "Now you can see where the stone will fly."
+  }
+}

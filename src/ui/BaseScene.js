@@ -53,8 +53,10 @@ export function voiceReady(key, data = {}, scenes = null, ms = MAX_VOICE_WAIT_MS
 // Each scene names itself with `static key = 'Quiz'` (the registry in
 // scenes/registry.js picks every scene up, so nothing else needs editing).
 export default class BaseScene extends Phaser.Scene {
+  // A scene that needs physics says so with `static physics = { ... }`
+  // (Phaser's scene physics config, e.g. Matter for Fling Fort).
   constructor() {
-    super(new.target.key);
+    super(new.target.physics ? { key: new.target.key, physics: new.target.physics } : new.target.key);
   }
 
   create(data) {

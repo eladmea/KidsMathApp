@@ -277,13 +277,18 @@ export default class BlockFitScene extends BaseScene {
   // `then`, ANSWER_PAUSE_MS after the narrator stops talking.
   afterSpeech(then) {
     let waited = 0;
+    let fired = false;
     const check = this.time.addEvent({
       delay: 100,
       loop: true,
       callback: () => {
+        // A looping timer can fire more than once in one frame (at test
+        // speed, or after a slow frame), even after remove(): go on once.
+        if (fired) return;
         waited += 100;
         // Speech starts a moment after it is asked for, so look after 300 ms.
         if (waited < 300 || (isSpeaking() && waited < ASK_MAX_MS)) return;
+        fired = true;
         check.remove();
         this.time.delayedCall(ANSWER_PAUSE_MS, then);
       },

@@ -85,6 +85,8 @@ const SHOWN = new Set([
   'rules.instructions',
   'beat.instructions',
   'jump.instructions',
+  'fling.instructions',
+  'fling.aim',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
