@@ -899,5 +899,9 @@ s = await fling(aimSlot(s.slots.indexOf(s.answer)));
 check('fling: right first time scores', s.result === 'right' && s.score === 1, JSON.stringify(s));
 await sleep(150);
 await t.shot(dir, 'n-fling-right');
+// ← leaves the game (Phaser tears the physics world down first).
+await tap('back');
+await waitFor(() => window.__mathplay.scene !== 'FlingFort', null, 8000).catch(() => {});
+check('fling: ← leaves the game', (await t.scene()) !== 'FlingFort', await t.scene());
 
 process.exit(await t.finish());

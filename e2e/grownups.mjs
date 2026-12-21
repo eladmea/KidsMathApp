@@ -11,7 +11,7 @@ const step = (name, timeout = 8000) => waitFor((n) => window.__mathplay.state.st
 const today = new Date();
 const dayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
 
-// Ava (7) has the game-screen skill of her band passed, so every learning
+// Ava (7) has the game-screen skills of her band's logic passed, so every learning
 // step is a quiz. Leo (6) has used up today's 20 minutes long ago: the game
 // was left open and counted 200 minutes.
 await seedPlayers(
@@ -20,7 +20,7 @@ await seedPlayers(
     { name: 'Ava', age: 7, avatar: '🦊', dailyLimit: 0 },
     { name: 'Leo', age: 6, avatar: '🐯' },
   ],
-  { Ava: { 'logic-loops': PASSED } },
+  { Ava: { 'logic-loops': PASSED, 'logic-crates': PASSED } },
   '?fast'
 );
 await t.mp((day) => localStorage.setItem('mathplay2:play-time', JSON.stringify({ p1: { [day]: 200 * 60 } })), dayKey);

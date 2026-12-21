@@ -73,7 +73,8 @@ export default class FlingFortScene extends BaseScene {
     this.input.on('pointerdown', (pointer) => this.startAim(pointer));
     this.input.on('pointermove', (pointer) => this.moveAim(pointer));
     this.input.on('pointerup', () => this.letGo());
-    this.events.once('shutdown', () => this.matter.world.off('collisionstart'));
+    // No 'shutdown' clean-up: Phaser destroys the Matter world (and its
+    // listeners) first, and touching it then throws, which breaks ←.
 
     this.narrator.say(t('fling.intro'), { show: t('fling.instructions'), force: true });
     this.time.delayedCall(2600, () => this.phase === 'aim' && this.askQuestion());

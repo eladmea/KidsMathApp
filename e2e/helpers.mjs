@@ -214,7 +214,10 @@ export async function answerQuestion(t, { wrong = false } = {}) {
   if (s.type === 'numberLine') {
     const { left, right, y, min, max } = s.line;
     const target = wrong ? (s.answer - min > (max - min) / 2 ? min : max) : s.answer;
-    const x = left + ((target - min) / (max - min)) * (right - left);
+    // A tap right on the end of the line can miss it: aim a third of a step
+    // inside (it still lands on the same number).
+    const inward = target === min ? 0.3 : target === max ? -0.3 : 0;
+    const x = left + ((target + inward - min) / (max - min)) * (right - left);
     const p = await t.mp(([x, y]) => window.__mathplay.toPage(x, y), [x, y]);
     await t.page.mouse.click(p.x, p.y);
   } else if (s.type === 'build') {
