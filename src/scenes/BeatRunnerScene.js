@@ -30,6 +30,10 @@ const RUNNER = '🐆';
 export default class BeatRunnerScene extends BaseScene {
   static key = 'BeatRunner';
   static plays = ['BeatRunner'];
+  // Its recordings for the numbers it counts along (services/voiceLines.js).
+  static voiceGroups() {
+    return ['game: beat runner'];
+  }
 
   build({ skillId = 'math-beat-runner' } = {}) {
     this.skill = getSkill(skillId);

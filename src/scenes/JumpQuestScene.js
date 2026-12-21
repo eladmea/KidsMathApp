@@ -29,6 +29,10 @@ const KEYS = { LEFT: 'left', A: 'left', RIGHT: 'right', D: 'right', SPACE: 'jump
 export default class JumpQuestScene extends BaseScene {
   static key = 'JumpQuest';
   static plays = ['JumpQuest'];
+  // Its recordings for the numbers it says as each bridge is mended (services/voiceLines.js).
+  static voiceGroups() {
+    return ['game: jump quest'];
+  }
 
   build({ skillId = 'math-jump-quest' } = {}) {
     this.skill = getSkill(skillId);
