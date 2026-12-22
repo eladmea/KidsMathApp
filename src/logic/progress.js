@@ -12,6 +12,7 @@
 import { SKILLS, getSkill, isPlayable, isQuizSkill } from '../curriculum/skills';
 import { calculateStars } from './scoring';
 import { devFlags } from '../dev/flags';
+import { isOpenAll } from './openAll';
 
 export const PASS_RATIO = 0.8;
 export const STRUGGLE_RATIO = 0.5;
@@ -129,7 +130,8 @@ export function missingPrereqs(skill, progress) {
 }
 
 export function isUnlocked(skill, progress) {
-  if (devFlags.openAll) return true;
+  // Open every game (grown-ups' Settings) or the DEV switch: no locks.
+  if (devFlags.openAll || isOpenAll()) return true;
   return missingPrereqs(skill, progress).length === 0;
 }
 

@@ -211,4 +211,28 @@ await tap('recipe-print:hotdogs');
 await waitFor(() => window.__mathplay.state.cardMade && window.__mathplay.state.cardMade.how === 'print');
 const frame = await t.mp(() => [...document.querySelectorAll('iframe')].map((f) => f.srcdoc).find((html) => html.includes('<ol>')) || '');
 check('printing opens the hot dog card, with the under-5 note', /under 5/.test(frame) && /15 minutes/.test(frame), String(frame.length));
+
+// ---- Open every game (Settings): no locks, until it is turned off ----
+await tap('settings:back');
+await waitFor(() => window.__mathplay.state.page === 'menu');
+s = await state();
+check('settings shows the version, and Open every game starts off', /^\d+\.\d+\.\d+$/.test(s.version) && s.openAll === false, JSON.stringify(s));
+await tap('settings:open-all');
+await waitFor(() => window.__mathplay.state.openAll === true);
+check('a grown-up turns Open every game on', true);
+await sleep(200);
+await t.shot(dir, 'a10-open-all');
+for (let i = 0; i < 4 && (await t.scene()) !== 'Profiles'; i++) {
+  await tap('back');
+  await sleep(500);
+}
+await t.waitScene('Profiles');
+await tap('player:Ava');
+await t.waitScene('WorldMap');
+await tap('island:math');
+await t.waitScene('Island');
+await tap('band:masters');
+await waitFor(() => window.__mathplay.scene === 'Island' && window.__mathplay.state.band === 'masters');
+s = await state();
+check('every stop on the island is open, nothing passed', s.skills.length > 5 && !s.skills.some((k) => k.status === 'locked'), s.skills.map((k) => k.status).join());
 process.exit(await t.finish());

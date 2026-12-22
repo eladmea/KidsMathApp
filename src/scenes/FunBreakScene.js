@@ -6,6 +6,7 @@ import { COLORS, textStyle } from '../ui/theme';
 import { session, spendTicket } from '../services/session';
 import { MINI_GAMES } from '../curriculum/games';
 import { roundsUntilNextTicket } from '../logic/funTickets';
+import { isOpenAll } from '../logic/openAll';
 import { miniGameDescription, miniGameTitle } from '../i18n/names';
 import { t } from '../i18n/index';
 
@@ -24,10 +25,11 @@ export default class FunBreakScene extends BaseScene {
     this.tickets = tickets;
     this.toGo = roundsUntilNextTicket(session.profile);
     this.add.text(1250, 150, t('hubs.tickets', { count: tickets }), textStyle(32)).setOrigin(1, 0.5);
-    this.narrator.say(tickets > 0 ? t('hubs.pick') : t('hubs.earn', { count: this.toGo }));
+    this.narrator.say(tickets > 0 || isOpenAll() ? t('hubs.pick') : t('hubs.earn', { count: this.toGo }));
     MINI_GAMES.forEach((game, i) => {
       const x = 640 + (i - (MINI_GAMES.length - 1) / 2) * 295;
-      const locked = tickets === 0 && !game.free;
+      // With Open every game on (grown-ups' Settings) nothing needs a ticket.
+      const locked = tickets === 0 && !game.free && !isOpenAll();
       const card = new Button(this, x, 430, { label: '', width: 270, height: 380, color: COLORS.white, onTap: () => this.start(game) });
       card.add(glyph(this, 0, -100, locked ? '🔒' : game.emoji, 100));
       card.add(this.add.text(0, 10, miniGameTitle(game), textStyle(30, COLORS.primary)).setOrigin(0.5));
@@ -40,7 +42,7 @@ export default class FunBreakScene extends BaseScene {
   }
 
   async start(game) {
-    if (game.free || (await spendTicket())) {
+    if (game.free || isOpenAll() || (await spendTicket())) {
       this.go(game.route);
       return;
     }

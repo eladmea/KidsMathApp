@@ -92,5 +92,9 @@
   "recipesIntro": "Print a Kitchen Cove recipe and cook it together for real. The amounts are the source's own, checked against its page.",
   "print": "🖨️ Print",
   "save": "💾 Save",
-  "cardSoon": "Card coming soon"
+  "cardSoon": "Card coming soon",
+  "openAllOff": "Open every game: off",
+  "openAllOn": "Open every game: on",
+  "openAllInfo": "On: every game on every island can be played straight away, without finishing the ones before it, and Fun Break games need no ticket. Turn it off to bring the learning order back.",
+  "version": "Version {version}"
 }

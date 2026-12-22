@@ -351,7 +351,11 @@ A small **DEV v0.0.1** button sits in the bottom-left corner (`src/dev/DevPanel.
 
 The switches are kept in the browser (`localStorage`, key `mathplay.dev`), and the screen redraws after each change. The browser walkthroughs don't see the button unless the address has `?dev`.
 
-**Version.** It starts at 0.0.1. Each time a new version is asked for, run `npm run bump` (0.0.1 → 0.0.2 → …), which updates `package.json` and `package-lock.json`, and commit it.
+**Version.** It started at 0.0.1. **Every push to main that adds or changes a feature (a game, a screen, a setting, a fix a child would notice) bumps the version:** run `npm run bump` (0.0.2 → 0.0.3 → …), which updates `package.json` and `package-lock.json`, and commit it with the feature, before pushing. Pushes that only touch tests, walkthroughs or docs don't bump it. Say the new version when you report the push. The version shows on the DEV button and at the bottom of the grown-ups' Settings page, so anyone can check which version the live site runs.
+
+## Open every game (grown-ups' Settings)
+
+Settings has an **Open every game** switch (`logic/openAll.js`, kept on the device in `localStorage`, key `mathplay2:open-all`; off at first). While it is on, every island stop is open whatever has been passed (`isUnlocked()` in `logic/progress.js`), and Fun Break games need no ticket (`FunBreakScene`). Turning it off brings the locks back; nothing a child played is lost. Unlike the DEV switch, it stays in production builds.
 
 **Turning it off for production.** Build with `VITE_DEV_TOOLS=off` (for example in `.github/workflows/deploy-pages.yml`, under the Build step's `env`). Every switch then stays off and the button isn't added. To remove it for good, delete `src/dev/`, `src/i18n/en/dev.json` and `tests/devFlags.test.js`, and the lines that import `dev/` (`grep -rn "dev/" src`: `main.js`, `logic/progress.js`, `services/session.js`).
 

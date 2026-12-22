@@ -15,6 +15,7 @@ import { content } from '../content/index';
 import { isOnlineVoice } from '../logic/voices';
 import { profileBand } from '../logic/profiles';
 import { getRecord, hasPassed, isMastered, toDayKey } from '../logic/progress';
+import { isOpenAll, setOpenAll } from '../logic/openAll';
 import { BONUS_MINUTES, LIMIT_OPTIONS, allowedMinutes, dailyLimitFor, minutesPlayed, recentDays } from '../logic/playTime';
 import { daysPlayed, notesOf, skillReport, toCsv } from '../logic/playLog';
 import { SUBJECTS } from '../curriculum/subjects';
@@ -321,7 +322,16 @@ export default class ParentDashboardScene extends BaseScene {
     [['language', 'parents.menuLanguage'], ['voice', 'parents.menuVoice'], ['recipes', 'parents.menuRecipes']].forEach(([page, key], i) => {
       this.button(`settings:${page}`, LEFT + 230, TOP + 90 + i * 90, t(key), () => this.openPage(page), { width: 460, height: 72, fontSize: 26 });
     });
-    this.report({ step: 'settings', page: 'menu' });
+    // Open every game: no locks on the islands, no tickets in Fun Break.
+    const open = isOpenAll();
+    this.button('settings:open-all', LEFT + 230, TOP + 360, t(open ? 'parents.openAllOn' : 'parents.openAllOff'), () => {
+      setOpenAll(!open);
+      this.show();
+    }, { width: 460, height: 72, fontSize: 26, color: open ? COLORS.green : COLORS.white, textColor: open ? COLORS.white : COLORS.ink });
+    this.text(LEFT + 490, TOP + 360, t('parents.openAllInfo'), 18, COLORS.gray, { wordWrap: { width: 640 } });
+    // Which version this is (package.json, `npm run bump`).
+    this.text(LEFT, TOP + 440, t('parents.version', { version: import.meta.env.VITE_APP_VERSION }), 18, COLORS.gray);
+    this.report({ step: 'settings', page: 'menu', openAll: open, version: import.meta.env.VITE_APP_VERSION });
   }
 
   openPage(page) {
