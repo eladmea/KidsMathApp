@@ -1,4 +1,4 @@
-import { islandComplete, islandOutline, pathStops, stopStatus } from '../src/logic/islandPath';
+import { islandComplete, islandOutline, pageOf, pathPages, pathStops, stopStatus } from '../src/logic/islandPath';
 import { awardStickers, CHEST_STICKERS } from '../src/logic/stickers';
 import { skillsFor } from '../src/curriculum/skills';
 
@@ -19,6 +19,34 @@ describe('island paths', () => {
       const all = [...stops, chest];
       for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) expect(Math.hypot(all[i].x - all[j].x, all[i].y - all[j].y)).toBeGreaterThan(120);
     });
+  });
+
+  it('splits a long path into even pages of at most 10 stops', () => {
+    expect(pathPages(0)).toEqual([{ start: 0, end: 0 }]);
+    expect(pathPages(10)).toEqual([{ start: 0, end: 10 }]);
+    expect(pathPages(17)).toEqual([{ start: 0, end: 9 }, { start: 9, end: 17 }]);
+    expect(pathPages(21).map(({ start, end }) => end - start)).toEqual([7, 7, 7]);
+    const pages = pathPages(17);
+    expect(pageOf(0, pages)).toBe(0);
+    expect(pageOf(8, pages)).toBe(0);
+    expect(pageOf(9, pages)).toBe(1);
+    expect(pageOf(16, pages)).toBe(1);
+  });
+
+  it('keeps the names under stops from crowding on every island page', () => {
+    ['math', 'literacy', 'logic', 'science', 'sel'].forEach((subject) =>
+      ['sprouts', 'builders', 'explorers', 'masters'].forEach((band) => {
+        const pages = pathPages(skillsFor({ subject, band }).length);
+        const options = pages.length > 1 ? { left: 190, right: 1090 } : {};
+        pages.forEach(({ start, end }) => {
+          expect(end - start).toBeLessThanOrEqual(10);
+          const { stops, chest } = pathStops(end - start, { top: 330, bottom: 540, ...options });
+          const all = [...stops, chest];
+          // Names are wrapped at 170 wide: stops on one row stay further apart.
+          for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) if (all[i].y === all[j].y) expect(Math.abs(all[i].x - all[j].x)).toBeGreaterThanOrEqual(150);
+        });
+      }),
+    );
   });
 
   it('winds back on the second row', () => {

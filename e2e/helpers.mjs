@@ -126,6 +126,15 @@ export async function open({ width, height, label }) {
     waitScene: (key, timeout = 8000) => page.waitForFunction((k) => window.__mathplay && window.__mathplay.scene === k, key, { timeout }),
     box: (name) => mp((n) => window.__mathplay.box(n), name),
     async tap(name) {
+      // A stop on another page of a long island path: turn to its page first.
+      if (name.startsWith('skill:') && !(await t.box(name)) && (await t.scene()) === 'Island') {
+        const stop = ((await t.state()).skills || []).find((s) => s.id === name.slice(6));
+        if (stop && stop.page !== undefined) {
+          await t.tap(`island:page:${stop.page}`);
+          await t.waitFor((p) => window.__mathplay.scene === 'Island' && window.__mathplay.state.page === p, stop.page);
+          await sleep(150);
+        }
+      }
       // Waits (up to about half a second) until the target stops moving, so a
       // button on a dialog that is still springing open is tapped where it ends up.
       let box = await t.box(name);

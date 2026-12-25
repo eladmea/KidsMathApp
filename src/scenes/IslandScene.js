@@ -8,7 +8,7 @@ import { earnStickers, session } from '../services/session';
 import { speak } from '../services/speech';
 import { play } from '../services/audio';
 import { getRecord, missingPrereqs, recommendNextSkill, skillStars } from '../logic/progress';
-import { islandComplete, pathStops, stopStatus } from '../logic/islandPath';
+import { islandComplete, pageOf, pathPages, pathStops, stopStatus } from '../logic/islandPath';
 import { profileBand } from '../logic/profiles';
 import { isAvailable, skillScene } from '../logic/skillRoutes';
 import { getSubject } from '../curriculum/subjects';
@@ -25,7 +25,9 @@ const ROAD = 0xe9cf96;
 // avatar waits at the next stop to play. Children start on their own band
 // and can peek at the others. A stop opens once its prerequisites are
 // passed. An open island (Kitchen Cove) has every skill for every age.
-//   data: { subjectId, bandId }
+// A long path is split into pages (logic/islandPath.js pathPages), turned
+// with big arrows at the sides; it opens on the page of the next stop.
+//   data: { subjectId, bandId, page }
 export default class IslandScene extends BaseScene {
   static key = 'Island';
 
@@ -34,7 +36,7 @@ export default class IslandScene extends BaseScene {
     return `Island-${subjectId}`;
   }
 
-  build({ subjectId, bandId }) {
+  build({ subjectId, bandId, page }) {
     if (this.timeUpGate()) return;
     this.subject = getSubject(subjectId);
     this.bandId = bandId || profileBand(session.profile).id;
@@ -63,19 +65,57 @@ export default class IslandScene extends BaseScene {
 
     this.skills = skillsFor({ subject: subjectId, band: this.bandId });
     const next = recommendNextSkill(this.skills.filter((skill) => isAvailable(skill)), session.progress);
-    const { stops, chest } = pathStops(this.skills.length, { top: 330, bottom: 540 });
-    this.drawRoad([...stops, chest]);
+    const pages = pathPages(this.skills.length);
+    const nextIndex = next ? this.skills.indexOf(next) : -1;
+    const nextPage = nextIndex < 0 ? pages.length - 1 : pageOf(nextIndex, pages);
+    this.page = Number.isInteger(page) && page >= 0 && page < pages.length ? page : nextPage;
+    const { start, end } = pages[this.page];
+    const last = this.page === pages.length - 1;
+    const paged = pages.length > 1;
+    // A paged island leaves room at the sides for the page arrows.
+    const { stops, chest } = pathStops(end - start, { top: 330, bottom: 540, ...(paged ? { left: 190, right: 1090 } : {}) });
+    this.drawRoad(last ? [...stops, chest] : stops);
     const report = this.skills.map((skill, i) => {
       const stop = stopStatus(skill, session.progress);
-      this.drawStop(skill, stops[i], stop, next && next.id === skill.id);
+      if (i >= start && i < end) this.drawStop(skill, stops[i - start], stop, next && next.id === skill.id);
       // `status` as a child can use it: 'ready' (open to play), 'locked' or 'soon'.
       const status = stop === 'passed' || stop === 'mastered' ? 'ready' : stop;
-      return { id: skill.id, status, stop, stars: skillStars(getRecord(session.progress, skill.id)) };
+      return { id: skill.id, status, stop, stars: skillStars(getRecord(session.progress, skill.id)), page: pageOf(i, pages) };
     });
     this.complete = islandComplete(this.skills, session.progress);
-    this.drawChest(chest);
-    if (!next) this.placeAvatar(chest);
-    this.report({ subject: subjectId, band: this.bandId, skills: report, next: next ? next.id : null, complete: this.complete });
+    if (last) this.drawChest(chest);
+    if (!next && last) this.placeAvatar(chest);
+    if (paged) this.drawPager(pages.length, nextPage);
+    this.report({ subject: subjectId, band: this.bandId, skills: report, next: next ? next.id : null, complete: this.complete, page: this.page, pages: pages.length });
+  }
+
+  // Big arrows at the sides and a dot per page under the age pills. The
+  // arrow towards the page with the next stop to play pulses.
+  drawPager(count, nextPage) {
+    const arrow = (x, emoji, to, name) => {
+      const disc = this.add.circle(x, 435, 46, COLORS.white, 0.95).setStrokeStyle(5, colorOf(this.subject.color));
+      const icon = glyph(this, x, 435, emoji, 46);
+      disc.setInteractive({ useHandCursor: true });
+      disc.on('pointerup', () => this.turnTo(to));
+      // Each grows from its own scale (a picture glyph isn't drawn at scale 1).
+      const scaleBy = (factor, more) => [disc, icon].forEach((target) => this.tweens.add({ targets: target, scale: target.scale * factor, ...more }));
+      disc.on('pointerdown', () => scaleBy(0.9, { duration: 70, yoyo: true }));
+      this.tag(name, disc);
+      if ((to < this.page && nextPage < this.page) || (to > this.page && nextPage > this.page)) scaleBy(1.12, { duration: 600, yoyo: true, repeat: -1 });
+    };
+    if (this.page > 0) arrow(64, '⬅️', this.page - 1, 'island:page-back');
+    if (this.page < count - 1) arrow(SAFE.width - 64, '➡️', this.page + 1, 'island:page-on');
+    for (let i = 0; i < count; i++) {
+      const dot = this.add.circle(SAFE.width / 2 + (i - (count - 1) / 2) * 44, 212, i === this.page ? 13 : 10, i === this.page ? colorOf(this.subject.color) : COLORS.white).setStrokeStyle(3, colorOf(this.subject.color));
+      dot.setInteractive({ useHandCursor: true });
+      dot.on('pointerup', () => this.turnTo(i));
+      this.tag(`island:page:${i}`, dot);
+    }
+  }
+
+  turnTo(page) {
+    play(this, 'tap');
+    this.swap('Island', { ...this.startData, page });
   }
 
   // A sandy road through the stops, with a dashed middle line. On a painted

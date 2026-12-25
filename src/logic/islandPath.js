@@ -23,6 +23,21 @@ export function pathStops(count, { left = 140, right = 1140, top = 320, bottom =
   return { stops: points.slice(0, count), chest: points[count] };
 }
 
+// A long island path is split into pages of at most `perPage` stops, as even
+// as can be (17 stops: 9 and 8), so the names under the stops never crowd
+// each other. Returns [{ start, end }] (end not included); always one page.
+export function pathPages(count, perPage = 10) {
+  const pages = Math.max(1, Math.ceil(count / perPage));
+  const size = Math.ceil(count / pages);
+  return Array.from({ length: pages }, (_, i) => ({ start: Math.min(count, i * size), end: Math.min(count, (i + 1) * size) }));
+}
+
+// The page a stop is on.
+export function pageOf(index, pages) {
+  const page = pages.findIndex(({ start, end }) => index >= start && index < end);
+  return page < 0 ? pages.length - 1 : page;
+}
+
 // A small seeded random generator, so an island keeps its shape.
 function seeded(seed) {
   let value = seed % 2147483647 || 1;

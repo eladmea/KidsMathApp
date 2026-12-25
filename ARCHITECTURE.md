@@ -322,6 +322,7 @@ Letter sounds for Word Builder (`soundSpeech` in the literacy pack: "mmm", "buh"
 4. **Pictures:** use `art()` / `glyph()`.
 5. **Rules:** put them in `src/logic/` with unit tests, free of Phaser.
 6. **Browser test:** `tag()` what a test must tap, `report()` the scene's state, and add a walkthrough under `e2e/`.
+7. **A full island:** an island band with more than 10 stops is split into even pages (`pathPages` in `logic/islandPath.js`; 17 stops become 9 + 8). Big ⬅️ / ➡️ arrows at the sides turn the page (tags `island:page-back`, `island:page-on`, and a dot per page `island:page:<n>`). The island opens on the page with the next stop to play, and the arrow towards it pulses. The chest is on the last page. The island's report gives `page`, `pages`, and each skill's `page`. A walkthrough's `tap('skill:<id>')` turns to that stop's page by itself. Nothing to do when you add a game: the pages follow the number of skills.
 
 ## Add a recipe (Kitchen Cove)
 
