@@ -3,7 +3,8 @@
 // on-screen arrows) and throws when lined up. One letter for ages 3-4 (with
 // a wrong hit first), words for 5-6, letter pairs for 7-8. Block Fit with
 // letters for 5-6, and for 7-8 with blocks to turn. Word Battle for 7-8:
-// a made-up word misses, then real words beat the monster.
+// a made-up word misses, then real words beat the monster. Rhyme Runner
+// (8x fast): a miss for ages 3-4 comes back at the end; three paths for 5-6.
 //   node e2e/letters.mjs <screenshotDir> <width> <height> <label>
 import { PASSED, drawAllDots, open, seedPlayers, sleep } from './helpers.mjs';
 
@@ -456,5 +457,73 @@ await results();
 s = await state();
 check('battle: the monster is beaten with hearts left', s.score > 0 && s.total === 5, `${s.score}/${s.total}`);
 
+// ---- Rhyme Runner (ages 3-6, 8x fast): run on the path whose picture rhymes ----
+await seedPlayers(
+  t,
+  [{ name: 'Mia', age: 4, avatar: '🦁' }, { name: 'Leo', age: 6, avatar: '🐯' }],
+  { Mia: { 'lit-rhymes': PASSED }, Leo: { 'lit-rhymes': PASSED, 'lit-rhyme-runner': PASSED } },
+  '?fast',
+);
+await t.waitScene('Profiles');
+const rhymeFrom = await voiceCount();
+async function openRhyme(player, skill) {
+  if ((await t.scene()) !== 'Profiles') {
+    await tap('switch-player');
+    await t.waitScene('Profiles');
+  }
+  await tap(`player:${player}`);
+  await t.waitScene('WorldMap');
+  await tap('island:literacy');
+  await t.waitScene('Island');
+  await sleep(200);
+  const status = (await state()).skills.find((x) => x.id === skill).status;
+  check(`${skill} is open on Word Woods`, status === 'ready', status);
+  await tap(`skill:${skill}`);
+  await t.waitScene('RhymeRunner');
+  await waitFor(() => window.__mathplay.state.step === 'play', null, 8000);
+}
+// Runs on `lane` for the wave on now, and waits for its catch.
+async function rhymeWave(pickLane) {
+  const now = await state();
+  await tap(`lane:${pickLane(now)}`);
+  await waitFor((n) => window.__mathplay.scene !== 'RhymeRunner' || window.__mathplay.state.results.length > n, now.results.length, 8000);
+  return now;
+}
+
+await openRhyme('Mia', 'lit-rhyme-runner');
+s = await state();
+check('rhyme: two paths and a word to rhyme with', s.lanes === 2 && Boolean(s.target) && s.waves === 8, JSON.stringify(s));
+check('rhyme: the question and the pictures are said', (await t.spoken()).some((line) => line.startsWith(`What rhymes with ${s.target}?`)));
+await sleep(150);
+await t.shot(dir, 'l-rhyme-runner');
+const missed = await rhymeWave((now) => 1 - now.answer);
+s = await state();
+check('rhyme: the wrong path catches the wrong picture, no point', s.results[0].correct === false && s.score === 0, JSON.stringify(s.results));
+check('rhyme: a miss says why the words rhyme', (await t.spoken()).some((line) => line.startsWith(`${missed.target} and `) && line.includes('rhyme')));
+for (let guard = 0; guard < 12 && (await t.scene()) === 'RhymeRunner'; guard++) {
+  await waitFor((n) => window.__mathplay.scene !== 'RhymeRunner' || (window.__mathplay.state.step === 'play' && window.__mathplay.state.results.length === n), (await state()).results.length, 8000);
+  if ((await t.scene()) !== 'RhymeRunner') break;
+  const now = await state();
+  if (now.step !== 'play') break;
+  if (now.retry) check('rhyme: the missed word comes back at the end', now.target === missed.target && now.wave === 8, `${now.target} ${now.wave}`);
+  await rhymeWave((w) => w.answer);
+}
+await results();
+s = await state();
+check('rhyme: every other catch is a point', s.score === 7 && s.total === 8, `${s.score}/${s.total}`);
+
+await tap('map');
+await t.waitScene('Island');
+await tap('back');
+await t.waitScene('WorldMap');
+await openRhyme('Leo', 'lit-rhyme-racer');
+s = await state();
+check('rhyme racer: three paths', s.lanes === 3, String(s.lanes));
+await rhymeWave((now) => now.answer);
+s = await state();
+check('rhyme racer: the rhyme on the right path is a point', s.results[0].correct === true && s.score === 1, JSON.stringify(s.results));
+await tap('back');
+await t.waitScene('Island');
+await checkRecorded('rhyme runner', rhymeFrom);
 
 process.exit(await t.finish());

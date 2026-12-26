@@ -148,6 +148,8 @@ node scripts/comfy-picture.mjs <image key> "<subject>" [--kind food|object|place
 | backdrop `BeatRunner` (wash 0.35; a desert with cacti in it had one right on the course, looking like an obstacle, so no cacti) | a sunny desert with smooth soft orange sand dunes and red rock mesas far away on the horizon, a wide clear pale blue sky with a few small white clouds | 2 |
 | `jump/hero` (kind `character`; Jump Quest's runner, drawn facing left and flipped to run right) | a cute little white bunny running, whole body seen from the side facing right, wearing a small red scarf | 2 |
 | backdrop `JumpQuest` (wash 0.15) | a bright sunny meadow with soft rolling green hills and a few round trees far away, a wide clear blue sky with a few small white clouds | 1 |
+| `rhyme/hero` (kind `character`; Rhyme Runner's runner) | a cute little brown hedgehog running, whole body seen from the side facing right, wearing small blue sneakers | 2 |
+| backdrop `RhymeRunner` (wash 0.2) | a sunny storybook forest clearing with soft round green trees and bushes around the edges, a few small mushrooms and flowers, a wide open flat light green meadow across the middle, soft blue sky at the top | 2 |
 | backdrop `FlingFort` (wash 0.2; crates for the fort came out in perspective or with faces, so its blocks are drawn shapes) | a sunny green grassy valley with soft round hills and a small stone castle on a far away hill, a wide clear blue sky with a few small white clouds | 1 |
 | backdrop `Adventure` (wash 0.55) | a sunny calm sea with a sailing ship and a small island far away on the horizon, soft blue sky with a few clouds | 4 |
 | `kitchen/grater` (kind `object`) | metal box grater with rows of small sharp holes and a black handle on top, standing upright | 4 |

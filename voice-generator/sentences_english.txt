@@ -622,6 +622,8 @@ quick-look-eadd01ef | Quick Look.
 r-f70c4715 | R!
 race-track-numbers-662d1fb1 | Race Track Numbers.
 rainbow-2b6ce2a9 | rainbow
+rhyme-racer-dc80c6c5 | Rhyme Racer.
+rhyme-runner-648d3dea | Rhyme Runner.
 rhyme-time-73c363a9 | Rhyme Time.
 robo-path-42855d24 | Robo Path.
 robot-ce1430df | robot
@@ -2788,6 +2790,8 @@ first-play-pattern-detective-8e669644 | First, play Pattern Detective.
 first-play-pattern-play-c86e0b5f | First, play Pattern Play.
 first-play-push-or-pull-efcaaa8b | First, play Push or Pull?.
 first-play-quick-look-a39befb9 | First, play Quick Look.
+first-play-rhyme-runner-827473fc | First, play Rhyme Runner.
+first-play-rhyme-time-7b609f53 | First, play Rhyme Time.
 first-play-sh-ch-th-wh-bbf90718 | First, play sh ch th wh.
 first-play-skip-counting-f1e159a9 | First, play Skip Counting.
 first-play-sound-snack-e9aca724 | First, play Sound Snack.
@@ -3585,6 +3589,7 @@ let-s-make-banana-oat-muffins-4a96e332 | Let’s make banana oat muffins!
 let-s-make-chicken-hot-dogs-e5debebe | Let’s make chicken hot dogs!
 let-s-make-turkey-burgers-93a08759 | Let’s make turkey burgers!
 let-s-make-your-player-d290952f | Let's make your player.
+let-s-try-that-one-again-d0150fcb | Let's try that one again.
 let-s-write-eight-03348e67 | Let's write eight!
 let-s-write-five-6af42b6c | Let's write five!
 let-s-write-four-fa491fe8 | Let's write four!
@@ -4057,6 +4062,7 @@ rub-your-finger-all-over-the-pizza-to-sp-fb489a93 | Rub your finger all over the
 rug-23cd43c5 | Rug!
 run-into-the-wind-1742cbcb | Run into the wind.
 run-to-the-beat-2d781a9c | Run to the beat!
+run-to-the-picture-that-rhymes-277ff129 | Run to the picture that rhymes!
 run-jump-and-collect-coins-aa48da93 | Run, jump and collect coins!
 run-2acd4eca | Run!
 sad-e61cac07 | Sad!
@@ -4607,6 +4613,7 @@ take-your-time-eb739486 | Take your time.
 tall-112cdf96 | Tall!
 tap-one-then-two-then-three-and-see-what-38666901 | Tap 1, then 2, then 3, and see what you draw.
 tap-a-block-to-turn-it-then-drag-it-wher-4c2c7c2f | Tap a block to turn it, then drag it where it fits.
+tap-a-path-to-run-on-it-8d9107e2 | Tap a path to run on it.
 tap-a-topping-you-like-51c85ce4 | Tap a topping you like.
 tap-its-home-5b30927f | Tap its home.
 tap-letters-to-spell-a-word-then-tap-the-a842246d | Tap letters to spell a word, then tap the sword.
@@ -6182,6 +6189,8 @@ you-mastered-push-or-pull-54de0f7d | You mastered Push or Pull?!
 you-mastered-quick-look-ten-frame-058e6a85 | You mastered Quick Look: Ten Frame!
 you-mastered-quick-look-1bd3ccc3 | You mastered Quick Look!
 you-mastered-race-track-numbers-04602225 | You mastered Race Track Numbers!
+you-mastered-rhyme-racer-061558f9 | You mastered Rhyme Racer!
+you-mastered-rhyme-runner-9ee368ee | You mastered Rhyme Runner!
 you-mastered-rhyme-time-18ca1b45 | You mastered Rhyme Time!
 you-mastered-robo-path-aaafe448 | You mastered Robo Path!
 you-mastered-robot-loops-44506b1c | You mastered Robot Loops!

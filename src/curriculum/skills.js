@@ -90,11 +90,14 @@ export const SKILLS = [
   // (rhyme, first sound), then link sounds to letters, then blend into words,
   // then read sentences and word parts.
   { id: 'lit-rhymes', subject: 'literacy', band: 'sprouts', emoji: '🎵', generator: 'rhymes', prereqs: [] },
+  // Rhyme Runner: run on the path whose picture rhymes (`rhymeLevel`, logic/rhymeRunner.js).
+  { id: 'lit-rhyme-runner', subject: 'literacy', band: 'sprouts', emoji: '🦔', screen: 'RhymeRunner', rhymeLevel: 'two', prereqs: ['lit-rhymes'] },
   { id: 'lit-first-sound', subject: 'literacy', band: 'sprouts', emoji: '👾', generator: 'sound-snack', prereqs: [] },
   // Letter Catcher: throw a ball at the letters of a word, in order (`catchLevel`, logic/letterCatcher.js).
   { id: 'lit-catch-letter', subject: 'literacy', band: 'sprouts', emoji: '🎩', screen: 'LetterCatcher', catchLevel: 'letter', prereqs: ['lit-first-sound'] },
   // Letter Hide and Seek: find the letter hidden in a thing whose name starts with it (logic/letterHide.js).
   { id: 'lit-letter-hide', subject: 'literacy', band: 'sprouts', emoji: '🙈', screen: 'LetterHide', prereqs: ['lit-first-sound'] },
+  { id: 'lit-rhyme-racer', subject: 'literacy', band: 'explorers', emoji: '🏃', screen: 'RhymeRunner', rhymeLevel: 'three', prereqs: ['lit-rhyme-runner'] },
   { id: 'lit-letter-sounds', subject: 'literacy', band: 'explorers', emoji: '🔤', generator: 'letter-sounds', prereqs: ['lit-first-sound'] },
   { id: 'lit-sight-words', subject: 'literacy', band: 'explorers', emoji: '👀', generator: 'sight-words', prereqs: [] },
   { id: 'lit-catch-word', subject: 'literacy', band: 'explorers', emoji: '⚾', screen: 'LetterCatcher', catchLevel: 'word', prereqs: ['lit-letter-sounds'] },
@@ -176,7 +179,7 @@ export function getSkill(skillId) {
 }
 
 // Game screens that play a skill (they receive { skillId }).
-export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush', 'RuleBlocks', 'BeatRunner', 'JumpQuest', 'FlingFort'];
+export const SKILL_SCREENS = ['TracePath', 'PizzaShop', 'BirthdayCake', 'BunnyPop', 'FreezeZoo', 'RoboPath', 'PushRoll', 'FeelingsFriends', 'TraceDigits', 'BlockTower', 'BalanceScale', 'NumberPairs', 'LetterCatcher', 'LetterHide', 'BlockFit', 'Kitchen', 'MakeTen', 'ConnectDots', 'NumberDefense', 'NumberSnake', 'WordBattle', 'CratePush', 'RuleBlocks', 'BeatRunner', 'JumpQuest', 'FlingFort', 'RhymeRunner'];
 
 export function isPlayable(skill) {
   return Boolean(skill && (skill.generator || skill.screen));

@@ -87,6 +87,7 @@ const SHOWN = new Set([
   'jump.instructions',
   'fling.instructions',
   'fling.aim',
+  'rhyme.instructions',
   'blockFit.instructionsTurn',
   'pushRoll.hold',
   'pushRoll.pushing',
@@ -282,6 +283,20 @@ export function voiceLines(language, { samples = SAMPLES } = {}) {
   if (literacy && literacy.listWords) {
     const pictures = [...Object.values(literacy.FIRST_SOUND_WORDS || {}).flat(), ...(literacy.RHYME_FAMILIES || []).flat()];
     pictures.forEach(([, word]) => add(literacy.listWords([word]), 'answer word'));
+  }
+  // Rhyme Runner: Rhyme Time's question for every word, each picture named
+  // first or last, and why every pair in a family rhymes.
+  if (literacy && literacy.RHYME_FAMILIES && literacy.say.rhymes) {
+    const { RHYME_FAMILIES, say, listWords } = literacy;
+    const all = RHYME_FAMILIES.flat().map(([, word]) => word);
+    const sentences = (line) => splitSentences(line).forEach((sentence) => add(sentence, 'game: rhyme runner'));
+    RHYME_FAMILIES.forEach((family) =>
+      family.forEach(([, target]) => {
+        sentences(say.rhymes.speech({ target, names: listWords([all[0], target]) }));
+        sentences(say.rhymes.speech({ target, names: listWords([target, all[0]]) }));
+        family.forEach(([, match]) => match !== target && sentences(say.rhymes.explain({ target, match })));
+      }),
+    );
   }
   // Letter Catcher: its words and the sound of every letter in a bubble.
   if (literacy && literacy.CVC_WORDS) letterCatcherLines(literacy).forEach((line) => add(line, 'game: letter catcher'));
